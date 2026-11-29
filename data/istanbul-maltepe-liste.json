@@ -1,22 +1,28 @@
 {
   "eczaneler": [
     {
-      "id": 64430,
-      "ad": "CEMRE ECZANESİ",
-      "tel": "2166296699",
-      "adres": "Aydınevler Mah. Selçukbey Cad., 32/A"
+      "id": 41791,
+      "ad": "AYNA ECZANESİ",
+      "tel": "2163527886",
+      "adres": "Feyzullah Mah. Serap Cad. Örnek Sok. No:2A"
     },
     {
-      "id": 53194,
-      "ad": "MARMARAY ECZANESİ",
-      "tel": "2163520067",
-      "adres": "Bağlarbaşı Mah. İnönü Cad. No:2/A"
+      "id": 42344,
+      "ad": "DAMLA ECZANESİ",
+      "tel": "2163705270",
+      "adres": "CEVİZLİ MAH. TOROS CAD. NO:69A"
     },
     {
-      "id": 15773,
-      "ad": "ÖRNEK ECZANESİ",
-      "tel": "2165890498",
-      "adres": "ZÜMRÜTEVLER MAH.ÇIGDEM SK.BIRLIK APT.22/2-3 MALTEPE"
+      "id": 40828,
+      "ad": "GÜLAY ÖNER ECZANESİ",
+      "tel": "2164899232",
+      "adres": "Çınar Mah. Bağdat Cad. No:154/C"
+    },
+    {
+      "id": 54018,
+      "ad": "İREM ECZANESİ",
+      "tel": "2164915858",
+      "adres": "Zümrütevler Mah. Tülin Cad. No:4/A"
     }
   ]
 }
