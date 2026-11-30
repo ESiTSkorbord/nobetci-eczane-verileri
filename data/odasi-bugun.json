@@ -1,71 +1,71 @@
 {
- "zaman": "2026-11-30 08:02",
+ "zaman": "2026-11-30 09:01",
  "adet": 8,
- "gecerli_kadar": "2026-11-30T09:00:00+03:00",
+ "gecerli_kadar": "2026-12-01T09:00:00+03:00",
  "eczaneler": [
   {
-   "sicil": 10675,
-   "ad": "ANATOLİUM ECZANESİ",
-   "tel": "2164515151",
+   "sicil": 12425,
+   "ad": "BİZİM ECZANESİ",
+   "tel": "2163096957",
    "ilce": "Kartal",
-   "adres": "Soğanlık Yeni Mahallesi, Soğanlık E-5 Yanyol Caddesi, 72/185",
-   "bitis": "2026-11-30T09:00:00+03:00"
+   "adres": "Çarşı Mahallesi, Çam Sokak, 43A",
+   "bitis": "2026-12-01T09:00:00+03:00"
   },
   {
-   "sicil": 14265,
-   "ad": "AYŞEGÜL ECZANESİ",
-   "tel": "2163094050",
+   "sicil": 10585,
+   "ad": "GÜMÜŞPINAR ECZANESİ",
+   "tel": "2166719444",
    "ilce": "Kartal",
-   "adres": "Cumhuriyet Mahallesi, Erzincan Sokak, 30/B",
-   "bitis": "2026-11-30T09:00:00+03:00"
+   "adres": "Gümüşpınar Mahallesi, Defneli Caddesi, 10/1",
+   "bitis": "2026-12-01T09:00:00+03:00"
   },
   {
-   "sicil": 13899,
-   "ad": "ONUR ECZANESİ",
-   "tel": "2163052202",
+   "sicil": 17516,
+   "ad": "RÜYA ECZANESİ",
+   "tel": "2164881521",
    "ilce": "Kartal",
-   "adres": "Orhantepe Mahallesi, Bankalar Caddesi, 33/A",
-   "bitis": "2026-11-30T09:00:00+03:00"
+   "adres": "Yalı Mahallesi, Topel Sokak, No:3/A",
+   "bitis": "2026-12-01T09:00:00+03:00"
   },
   {
-   "sicil": 10621,
-   "ad": "YENİ İNCİ ECZANESİ",
-   "tel": "2165177749",
+   "sicil": 11496,
+   "ad": "TAMİRHANE ECZANESİ",
+   "tel": "2163525055",
    "ilce": "Kartal",
-   "adres": "Karlıktepe Mahallesi, Huzurtepe Sokak, 10/A",
-   "bitis": "2026-11-30T09:00:00+03:00"
+   "adres": "Orhantepe Mahallesi, Bankalar Caddesi, 14A",
+   "bitis": "2026-12-01T09:00:00+03:00"
   },
   {
-   "sicil": 11264,
-   "ad": "AYNA ECZANESİ",
-   "tel": "2163527886",
-   "ilce": "Maltepe",
-   "adres": "Bağlarbaşı Mahallesi, Cemal Bey Caddesi, 17/B",
-   "bitis": "2026-11-30T09:00:00+03:00"
+   "sicil": 13041,
+   "ad": "ZEYNEPNUR ECZANESİ",
+   "tel": "2163062725",
+   "ilce": "Kartal",
+   "adres": "Karlıktepe Mahallesi, Tecerdağı Caddesi, 2A",
+   "bitis": "2026-12-01T09:00:00+03:00"
   },
   {
-   "sicil": 12023,
-   "ad": "DAMLA ECZANESİ",
-   "tel": "2163705270",
+   "sicil": 9525,
+   "ad": "BOĞAZİÇİ ECZANESİ",
+   "tel": "2164571188",
    "ilce": "Maltepe",
-   "adres": "Cevizli Mahallesi, Toros Caddesi, 69A",
-   "bitis": "2026-11-30T09:00:00+03:00"
+   "adres": "Altayçeşme Mahallesi, Atatürk Caddesi, 81/C",
+   "bitis": "2026-12-01T09:00:00+03:00"
   },
   {
-   "sicil": 12659,
-   "ad": "GÜLAY ÖNER ECZANESİ",
-   "tel": "2164899232",
+   "sicil": 15006,
+   "ad": "NİDA CADDE ECZANESİ",
+   "tel": "2164177417",
    "ilce": "Maltepe",
-   "adres": "Çınar Mahallesi, Bağdat Caddesi, 154C",
-   "bitis": "2026-11-30T09:00:00+03:00"
+   "adres": "Çınar Mahallesi, Bağdat Caddesi, 136/C",
+   "bitis": "2026-12-01T09:00:00+03:00"
   },
   {
-   "sicil": 12563,
-   "ad": "İREM ECZANESİ",
-   "tel": "2164915858",
+   "sicil": 5252,
+   "ad": "SEMA ECZANESİ",
+   "tel": "2163990834",
    "ilce": "Maltepe",
-   "adres": "Zümrütevler Mahallesi, Tülin Caddesi, 4/A",
-   "bitis": "2026-11-30T09:00:00+03:00"
+   "adres": "Zümrütevler Mahallesi, Gül Caddesi, 30/2",
+   "bitis": "2026-12-01T09:00:00+03:00"
   }
  ]
 }

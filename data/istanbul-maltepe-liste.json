@@ -1,28 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 41791,
-      "ad": "AYNA ECZANESİ",
-      "tel": "2163527886",
-      "adres": "Feyzullah Mah. Serap Cad. Örnek Sok. No:2A"
+      "id": 15735,
+      "ad": "BOĞAZİÇİ ECZANESİ",
+      "tel": "2164571188",
+      "adres": "ATATÜRK CD. NO:81/C MALTEPE"
     },
     {
-      "id": 42344,
-      "ad": "DAMLA ECZANESİ",
-      "tel": "2163705270",
-      "adres": "CEVİZLİ MAH. TOROS CAD. NO:69A"
+      "id": 52631,
+      "ad": "NİDA CADDE ECZANESİ",
+      "tel": "2164177417",
+      "adres": "Çınar Mah. Bağdat Cad. No:136/C"
     },
     {
-      "id": 40828,
-      "ad": "GÜLAY ÖNER ECZANESİ",
-      "tel": "2164899232",
-      "adres": "Çınar Mah. Bağdat Cad. No:154/C"
-    },
-    {
-      "id": 54018,
-      "ad": "İREM ECZANESİ",
-      "tel": "2164915858",
-      "adres": "Zümrütevler Mah. Tülin Cad. No:4/A"
+      "id": 15684,
+      "ad": "SEMA ECZANESİ",
+      "tel": "2163990834",
+      "adres": "ZÜMRÜTEVLER MAH. GÜL CAD. NO:30/B MALTEPE"
     }
   ]
 }
