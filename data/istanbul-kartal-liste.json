@@ -1,34 +1,28 @@
 {
   "eczaneler": [
     {
-      "id": 40104,
-      "ad": "BİZİM ECZANESİ",
-      "tel": "2163096957",
-      "adres": "Yakacık Çarşı Mah. Çam Sok. No:43A"
+      "id": 50127,
+      "ad": "CEYLAN ECZANESİ",
+      "tel": "2163772149",
+      "adres": "Soğanlık Yeni Mah. Beytalı Cad. No:40/A"
     },
     {
-      "id": 13387,
-      "ad": "GÜMÜŞPINAR ECZANESİ",
-      "tel": "2166719444",
-      "adres": "GÜMÜSPINAR MH. DEFNELI CD. NO:10/1 KARTAL"
+      "id": 13296,
+      "ad": "GÜLNİHAL ECZANESİ",
+      "tel": "2163741715",
+      "adres": "KIZILAY BLV. NO:25/A"
     },
     {
-      "id": 61967,
-      "ad": "RÜYA ECZANESİ",
-      "tel": "2164881521",
-      "adres": "Yalı Mah.,Topel Sk.,No:3/A"
+      "id": 35413,
+      "ad": "İNCİR ECZANESİ",
+      "tel": "2163830821",
+      "adres": "ORHANTEPE MAH. SARAYLAR CAD. NO:80A"
     },
     {
-      "id": 49263,
-      "ad": "TAMİRHANE ECZANESİ",
-      "tel": "2163525055",
-      "adres": "Orhantepe Mah. Bankalar Cad., 14/A"
-    },
-    {
-      "id": 59005,
-      "ad": "ZEYNEPNUR ECZANESİ",
-      "tel": "2163062725",
-      "adres": "Karlıktepe Mah., Tecerdağı Cad., 2A"
+      "id": 13303,
+      "ad": "YAKACIK ECZANESİ",
+      "tel": "2163771376",
+      "adres": "KARTAL CAD. NO:22 YAKACIK"
     }
   ]
 }
