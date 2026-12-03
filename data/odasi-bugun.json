@@ -1,63 +1,63 @@
 {
- "zaman": "2026-12-03 08:02",
+ "zaman": "2026-12-03 09:02",
  "adet": 7,
- "gecerli_kadar": "2026-12-03T09:00:00+03:00",
+ "gecerli_kadar": "2026-12-04T09:00:00+03:00",
  "eczaneler": [
   {
-   "sicil": 14501,
-   "ad": "CAN ECZANESİ",
-   "tel": "2163771331",
+   "sicil": 15326,
+   "ad": "CEYLAN ECZANESİ",
+   "tel": "2163772149",
    "ilce": "Kartal",
-   "adres": "Hürriyet Mahallesi, Abdi İpekçi Caddesi, 25-A",
-   "bitis": "2026-12-03T09:00:00+03:00"
+   "adres": "Soğanlık Yeni Mahallesi, Yahya Kemal Beyatlı Caddesi, 40/A",
+   "bitis": "2026-12-04T09:00:00+03:00"
   },
   {
-   "sicil": 8563,
-   "ad": "CEMİL ECZANESİ",
-   "tel": "2163770848",
+   "sicil": 8554,
+   "ad": "FERDA ECZANESİ",
+   "tel": "2163061617",
    "ilce": "Kartal",
-   "adres": "Orta Mahallesi, Kaptanıderya Caddesi, 40/B",
-   "bitis": "2026-12-03T09:00:00+03:00"
+   "adres": "Karlıktepe Mahallesi, Spor Caddesi, 4 D",
+   "bitis": "2026-12-04T09:00:00+03:00"
   },
   {
-   "sicil": 9733,
-   "ad": "GÜLŞEN ECZANESİ",
-   "tel": "2163742138",
+   "sicil": 16213,
+   "ad": "METEHAN ECZANESİ",
+   "tel": "2164757900",
    "ilce": "Kartal",
-   "adres": "Esentepe Mahallesi, Hakan Sokak, 9A",
-   "bitis": "2026-12-03T09:00:00+03:00"
+   "adres": "Uğur Mumcu Mahallesi, Fatih Sultan Mehmet Caddesi, 32-A",
+   "bitis": "2026-12-04T09:00:00+03:00"
   },
   {
-   "sicil": 12672,
-   "ad": "GÜRBÜZ ECZANESİ",
-   "tel": "2163522520",
+   "sicil": 7835,
+   "ad": "VATAN ECZANESİ",
+   "tel": "2163522538",
    "ilce": "Kartal",
-   "adres": "Cevizli Mahallesi, Cevizli D-100 Güney Yanyol Caddesi, 2/14",
-   "bitis": "2026-12-03T09:00:00+03:00"
+   "adres": "Orhantepe Mahallesi, Şehit Hakan Kurban Caddesi, 39B",
+   "bitis": "2026-12-04T09:00:00+03:00"
   },
   {
-   "sicil": 11633,
-   "ad": "ERGUVAN ECZANESİ",
-   "tel": "5057790203",
+   "sicil": 15146,
+   "ad": "BUSEM ECZANESİ",
+   "tel": "2164595670",
    "ilce": "Maltepe",
-   "adres": "Altıntepe Mahallesi, Bağdat Caddesi, 79D",
-   "bitis": "2026-12-03T09:00:00+03:00"
+   "adres": "Bağlarbaşı Mahallesi, İnönü Caddesi, 85/B",
+   "bitis": "2026-12-04T09:00:00+03:00"
   },
   {
-   "sicil": 8870,
-   "ad": "IRMAK ECZANESİ",
-   "tel": "2163711653",
+   "sicil": 13504,
+   "ad": "DOĞUŞKENT ECZANESİ",
+   "tel": "2164575712",
    "ilce": "Maltepe",
-   "adres": "Altayçeşme Mahallesi, Bağdat Caddesi, 323A",
-   "bitis": "2026-12-03T09:00:00+03:00"
+   "adres": "Girne Mahallesi, Çiftlik Sokak, 13/F",
+   "bitis": "2026-12-04T09:00:00+03:00"
   },
   {
-   "sicil": 7524,
-   "ad": "PAŞAOĞLU ECZANESİ",
-   "tel": "2164276919",
+   "sicil": 10343,
+   "ad": "EMEK ECZANESİ",
+   "tel": "2165492155",
    "ilce": "Maltepe",
-   "adres": "Zümrütevler Mahallesi, Tülin Caddesi, 161",
-   "bitis": "2026-12-03T09:00:00+03:00"
+   "adres": "Küçükyalı Merkez Mahallesi, Er Sokak, 1/A",
+   "bitis": "2026-12-04T09:00:00+03:00"
   }
  ]
 }

@@ -1,28 +1,28 @@
 {
   "eczaneler": [
     {
-      "id": 50213,
-      "ad": "CAN ECZANESİ",
-      "tel": "2163771331",
-      "adres": "Hürriyet Mah. Abdi İpekçi Cad. No:25-A"
+      "id": 50127,
+      "ad": "CEYLAN ECZANESİ",
+      "tel": "2163772149",
+      "adres": "Soğanlık Yeni Mah. Beytalı Cad. No:40/A"
     },
     {
-      "id": 54913,
-      "ad": "CEMİL ECZANESİ",
-      "tel": "2163770848",
-      "adres": "ORTA MAH. KAPTANIDERYA CAD. NO:40/B"
+      "id": 13262,
+      "ad": "FERDA ECZANESİ",
+      "tel": "2163061617",
+      "adres": "KARLIKTEPE MAH. SPOR CAD. NO:4/D"
     },
     {
-      "id": 43530,
-      "ad": "GÜLŞEN ECZANESİ",
-      "tel": "2163742138",
-      "adres": "Esentepe Mah. Hakan Sok. No:9A"
+      "id": 56865,
+      "ad": "METEHAN ECZANESİ",
+      "tel": "2164757900",
+      "adres": "Uğur Mumcu Mah. Fatih Sultan Mehmet Cad. No:32-A"
     },
     {
-      "id": 40925,
-      "ad": "GÜRBÜZ ECZANESİ",
-      "tel": "2163522520",
-      "adres": "Cevizli Mah. Cevizli D-100 Güney Yanyol Cad. No:2 Kuriş Kule Dükkan No:14"
+      "id": 37615,
+      "ad": "VATAN ECZANESİ",
+      "tel": "2163522538",
+      "adres": "CEVİZLİ MAH. DENİZER CAD. NO:25D"
     }
   ]
 }
