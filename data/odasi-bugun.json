@@ -1,6 +1,6 @@
 {
- "zaman": "2026-12-04 23:01",
- "adet": 7,
+ "zaman": "2026-12-04 23:18",
+ "adet": 10,
  "gecerli_kadar": "2026-12-05T09:00:00+03:00",
  "eczaneler": [
   {
@@ -57,6 +57,30 @@
    "tel": "2164897678",
    "ilce": "Maltepe",
    "adres": "Altıntepe Mahallesi, Bağdat Caddesi, 99A-B",
+   "bitis": "2026-12-05T09:00:00+03:00"
+  },
+  {
+   "sicil": 9830,
+   "ad": "BÜŞRA ECZANESİ",
+   "tel": "5337807705",
+   "ilce": "Sultanbeyli",
+   "adres": "Abdurrahmangazi Mahallesi, Şanlıurfa Caddesi, 68/B",
+   "bitis": "2026-12-05T09:00:00+03:00"
+  },
+  {
+   "sicil": 13565,
+   "ad": "PERA ECZANESİ",
+   "tel": "2167550102",
+   "ilce": "Sultanbeyli",
+   "adres": "Mimar Sinan Mahallesi, Selçukhan Caddesi, 267A",
+   "bitis": "2026-12-05T09:00:00+03:00"
+  },
+  {
+   "sicil": 14190,
+   "ad": "SİNEM ECZANESİ",
+   "tel": "2167664095",
+   "ilce": "Sultanbeyli",
+   "adres": "Ahmet Yesevi Mahallesi, Mücahit Caddesi, 47-B",
    "bitis": "2026-12-05T09:00:00+03:00"
   }
  ]

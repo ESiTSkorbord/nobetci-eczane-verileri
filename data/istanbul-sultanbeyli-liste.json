@@ -1,0 +1,22 @@
+{
+  "eczaneler": [
+    {
+      "id": 8009830,
+      "ad": "BÜŞRA ECZANESİ",
+      "tel": "5337807705",
+      "adres": "Abdurrahmangazi Mah., Şanlıurfa Cad., 68/B"
+    },
+    {
+      "id": 8013565,
+      "ad": "PERA ECZANESİ",
+      "tel": "2167550102",
+      "adres": "Mimar Sinan Mah., Selçukhan Cad., 267A"
+    },
+    {
+      "id": 8014190,
+      "ad": "SİNEM ECZANESİ",
+      "tel": "2167664095",
+      "adres": "Ahmet Yesevi Mah., Mücahit Cad., 47-B"
+    }
+  ]
+}
