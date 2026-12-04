@@ -121,12 +121,6 @@
       "adres": "KÜÇÜKYALI MAH. MEKTEP SOK.NO:18/A"
     },
     {
-      "id": 41791,
-      "ad": "AYNA ECZANESİ",
-      "tel": "2163527886",
-      "adres": "Feyzullah Mah. Serap Cad. Örnek Sok. No:2A"
-    },
-    {
       "id": 15661,
       "ad": "AYSEL",
       "tel": "2163762319",
@@ -191,6 +185,12 @@
       "ad": "BERİL",
       "tel": "2163663220",
       "adres": "Çınar Mahallesi Mehmet Reis Sokak, 6/A"
+    },
+    {
+      "id": 66045,
+      "ad": "BEYAZ ECZANESİ",
+      "tel": "5302143317",
+      "adres": "Bağlarbaşı Mah. Feyzullah Cad. No:41/B"
     },
     {
       "id": 15638,
@@ -625,10 +625,10 @@
       "adres": "YALI MH. FEVZI ÇAKMAK CD. NO:28 MALTEPE"
     },
     {
-      "id": 15656,
-      "ad": "IRMAK",
+      "id": 66838,
+      "ad": "IRMAK ECZANESİ",
       "tel": "2163711653",
-      "adres": "ALTAYÇESME MAH.ESENLIK SK.NO.1"
+      "adres": "Altayçeşme Mahallesi Bağdat Caddesi, 323A"
     },
     {
       "id": 55314,
@@ -1073,12 +1073,6 @@
       "ad": "UGUR",
       "tel": "2164274901",
       "adres": "KANIPASA CD. NO:33/1 ESENKENT"
-    },
-    {
-      "id": 15682,
-      "ad": "ULAS",
-      "tel": "2163889515",
-      "adres": "ATTAÜRK CD. NO:15/34 KÜÇÜKYALI"
     },
     {
       "id": 56658,
