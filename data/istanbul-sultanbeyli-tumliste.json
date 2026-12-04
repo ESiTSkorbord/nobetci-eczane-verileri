@@ -1,0 +1,622 @@
+{
+  "eczaneler": [
+    {
+      "id": 49521,
+      "ad": "ADİL ECZANESİ",
+      "tel": "",
+      "adres": "Adil Mah. Yelkenci Sk. No:8/A"
+    },
+    {
+      "id": 52045,
+      "ad": "AHISKALI  ECZANESİ",
+      "tel": "2164190025",
+      "adres": "Mehmet Akif Mah. Erdoğan Cad. No:2/A"
+    },
+    {
+      "id": 43858,
+      "ad": "AHMET YESEVİ ECZANESİ",
+      "tel": "",
+      "adres": "Battalgazi Mah. Paşaköy Cad. No:63A"
+    },
+    {
+      "id": 53475,
+      "ad": "AKDENİZ ECZANESİ",
+      "tel": "5436587908",
+      "adres": "Battalgazi Mah. Paşaköy Cad. No:55/A"
+    },
+    {
+      "id": 61093,
+      "ad": "ALPER ECZANESİ",
+      "tel": "5321375501",
+      "adres": "Akşemsettin Mah. Petrolyolu Cad. Birgül Sok. No:34/A"
+    },
+    {
+      "id": 46482,
+      "ad": "ALTUN ECZANESİ",
+      "tel": "2169994482",
+      "adres": "Mehmet Akif Mah. Fatih Bulvarı No:177/A"
+    },
+    {
+      "id": 39115,
+      "ad": "ATLAS PLUS ECZANESİ",
+      "tel": "2164190273",
+      "adres": "ABDURRAHMANGAZİ MAH. FATİH BULVARI NO:67/ZK-ZK17A"
+    },
+    {
+      "id": 41543,
+      "ad": "AYDOS ECZANESİ",
+      "tel": "2163980048",
+      "adres": "Abdurrahmangazi Mahallesi Orman Caddesi, 125A"
+    },
+    {
+      "id": 24225,
+      "ad": "AYSE SENEM ECZANESI",
+      "tel": "2163983910",
+      "adres": "FATIH BULVARI NO:180/B SULTANBEYLI/ISTANBUL"
+    },
+    {
+      "id": 15815,
+      "ad": "AYSU ECZANESI",
+      "tel": "2164974400",
+      "adres": "Y.SELIM MAH.ANTALYA CAD. NO:20 SULTANBEYLI"
+    },
+    {
+      "id": 63873,
+      "ad": "BEYAZ ECZANESİ",
+      "tel": "5405386353",
+      "adres": "Necip Fazıl Mahallesi,Farabi Sokak, No:12/A"
+    },
+    {
+      "id": 50956,
+      "ad": "BOSNA ECZANESİ",
+      "tel": "2165923504",
+      "adres": "BATTALGAZİ MAH. BOSNA BULVARI NO:110/A"
+    },
+    {
+      "id": 50625,
+      "ad": "BULVAR ECZANESİ",
+      "tel": "2162085951",
+      "adres": "Ahmet Yesevi Mah. Abbas Medeni Sk. No:17/A"
+    },
+    {
+      "id": 46141,
+      "ad": "BURCU ECZANESİ",
+      "tel": "2165926515",
+      "adres": "BATTALGAZI MAH SELÇUKHAN CAD NO:172/A"
+    },
+    {
+      "id": 60267,
+      "ad": "BURCU ŞİFA ECZANESİ",
+      "tel": "2167715051",
+      "adres": "Turgut Reis Mahallesi,İbrahim Hakkı Sokak No:15/B"
+    },
+    {
+      "id": 43961,
+      "ad": "BURÇAK ECZANESI",
+      "tel": "2164961667",
+      "adres": "MEHMET AKİF MAH. ZİYA ÜLHAK CAD. NO:105A"
+    },
+    {
+      "id": 19285,
+      "ad": "BÜSRA",
+      "tel": "5337807705",
+      "adres": "ABDURRAHMANGAZI MAH.SANLIURFA CAD.NO:68/B SULTANBEYLI"
+    },
+    {
+      "id": 41571,
+      "ad": "CENK ECZANESI",
+      "tel": "2163980112",
+      "adres": "Battalgazi Mah. Karadeniz Cad. No:1A"
+    },
+    {
+      "id": 55172,
+      "ad": "CEYDA ECZANESİ",
+      "tel": "2164974515",
+      "adres": "Yavuz Selim Mah. Akçay Sok. No:14/A"
+    },
+    {
+      "id": 15869,
+      "ad": "DAMLA",
+      "tel": "2164876088",
+      "adres": "HAMIDIYE MH ANTALYA CD.NO:61/3 SULTANBEYLI"
+    },
+    {
+      "id": 56226,
+      "ad": "DENİZ ECZANESİ",
+      "tel": "2163981363",
+      "adres": "Hasanpaşa Mah. Fatih Bulv. No:3/B"
+    },
+    {
+      "id": 19106,
+      "ad": "DEVA",
+      "tel": "2165923839",
+      "adres": "AHMET YESEVI MAH.BOSNA BUL.YÖRÜK SOK.NO:30"
+    },
+    {
+      "id": 37644,
+      "ad": "DOĞA ECZANESİ",
+      "tel": "2164193406",
+      "adres": "Mehmet Akif Mahallesi Ziya Ülhak Caddesi, 102A"
+    },
+    {
+      "id": 61027,
+      "ad": "EBRU ECZANESİ(V)",
+      "tel": "2164841150",
+      "adres": "Abdurrahmangazi Mahallesi Fatih Bulvarı, Baltaş Sokak, 5"
+    },
+    {
+      "id": 62512,
+      "ad": "ECE ECZANESİ",
+      "tel": "5332605490",
+      "adres": "Akşemsettin Mah. Eşref Bitlis Bulv. No:40/A"
+    },
+    {
+      "id": 46794,
+      "ad": "ELİF ECZANESİ",
+      "tel": "2163982843",
+      "adres": "Mehmet Akif Mah. Fatih Bulvarı No:222/B"
+    },
+    {
+      "id": 58357,
+      "ad": "ELİF ÇAM ECZANESİ",
+      "tel": "5318902656",
+      "adres": "Akşemsettin Mah. Birgül Sok. No:30/A-1"
+    },
+    {
+      "id": 51605,
+      "ad": "ENES ECZANESİ",
+      "tel": "",
+      "adres": "Hasanpaşa Mahallesi Petrol Yolu Caddesi, No:52/A"
+    },
+    {
+      "id": 52486,
+      "ad": "EREN ECZANESI",
+      "tel": "2163984027",
+      "adres": "ABDURRAHMAN GAZİ MAH. BALMUMU SOK. NO:11/B"
+    },
+    {
+      "id": 43766,
+      "ad": "EYLÜL ECZANESİ",
+      "tel": "2163984783",
+      "adres": "Abdurrahmangazi Mah. Begonya Sok. No:8A/1"
+    },
+    {
+      "id": 45638,
+      "ad": "FERAH ECZANESİ",
+      "tel": "2165929200",
+      "adres": "Battalgazi Mahallesi Paşaköy Caddesi, 49/C-D"
+    },
+    {
+      "id": 63327,
+      "ad": "FURKAN BAYSUĞ ECZANESİ",
+      "tel": "2165921094",
+      "adres": "Adil Mahallesi,Pelit Sokak, No:30/A"
+    },
+    {
+      "id": 56395,
+      "ad": "GÖKMEN ECZANESİ",
+      "tel": "0",
+      "adres": "Battalgazi Mah. Karadeniz Cad. No:6/B"
+    },
+    {
+      "id": 15904,
+      "ad": "GÖKÇE",
+      "tel": "2164198364",
+      "adres": "ABDURRAHMANGAZI MAH. SANLIURFA CAD. LOKMANHEKIM SOK.NO:15/1"
+    },
+    {
+      "id": 15847,
+      "ad": "GÖLET ECZANESI",
+      "tel": "2164876250",
+      "adres": "HAMIDIYE MH.FIRAT CD.NO:116/1"
+    },
+    {
+      "id": 19432,
+      "ad": "GÜNAYDIN",
+      "tel": "2164875313",
+      "adres": "ORHANGAZI MAH.KARATAS SOK.NO:19/A SULTANBEYLI"
+    },
+    {
+      "id": 15893,
+      "ad": "GÜNES ECZANESI",
+      "tel": "2165929696",
+      "adres": "AHMET YESEVI MAH.BOSN BULVARI HÜCRE SOK. NO:5/1"
+    },
+    {
+      "id": 41009,
+      "ad": "GÜNHAN ECZANESI",
+      "tel": "",
+      "adres": "Battalgazi Mah. Hamzalar Sok. No:1B"
+    },
+    {
+      "id": 15856,
+      "ad": "HALE ECZANESI",
+      "tel": "2165929096",
+      "adres": "AHMET YESEVI MH.MÜCAHIT CD.NO:51"
+    },
+    {
+      "id": 15802,
+      "ad": "HAYAT ECZANESI",
+      "tel": "2163980530",
+      "adres": "MEHMET AKIF ERSOY MAH FATIH CAD NO:173/D"
+    },
+    {
+      "id": 64989,
+      "ad": "HUZUR ECZANESİ",
+      "tel": "2164972508",
+      "adres": "Necip Fazıl Mahallesi,Farabi Sokak, No:18/A-18/B"
+    },
+    {
+      "id": 45324,
+      "ad": "HİLAL ECZANESİ",
+      "tel": "2165929225",
+      "adres": "Adil Mah. Vahdet Cad. Pelit Sok. No:32/A"
+    },
+    {
+      "id": 45321,
+      "ad": "IHLAMUR ECZANESİ",
+      "tel": "2165929763",
+      "adres": "Battalgazi Mah. Bosna Bulvarı No:86/B"
+    },
+    {
+      "id": 15807,
+      "ad": "ILKYAZ ECZANESI",
+      "tel": "2163980760",
+      "adres": "MEHMET AKIF MH. CAMI CAD NO:24 S.BEYLI"
+    },
+    {
+      "id": 15892,
+      "ad": "IREM ECZANESI",
+      "tel": "2164971111",
+      "adres": "NECIP FAZIL MAH. TRABZON CAD. NO:62/A SULTANBEYLI"
+    },
+    {
+      "id": 41821,
+      "ad": "IŞIK ECZANESİ",
+      "tel": "",
+      "adres": "Battalgazi Mahallesi Paşaköy Caddesi, 63"
+    },
+    {
+      "id": 15866,
+      "ad": "KEVSER ECZANESI",
+      "tel": "",
+      "adres": "MIMAR SINAN MH.MIMAR SINAN CD.NO:52/1"
+    },
+    {
+      "id": 39764,
+      "ad": "KRAL ECZANESİ",
+      "tel": "2164975072",
+      "adres": "YAVUZ SELİM MAH. TEKİRDAĞ CAD. NO:41/1"
+    },
+    {
+      "id": 46450,
+      "ad": "KÜBRA ECZANESİ",
+      "tel": "2165922948",
+      "adres": "Adil Mah. Pelit Sk. No:34/A"
+    },
+    {
+      "id": 60485,
+      "ad": "LAVANTA ECZANESİ",
+      "tel": "2167555802",
+      "adres": "Mimar Sinan Mahallesi,Mimar Sinan Caddesi,No:17/2A"
+    },
+    {
+      "id": 64859,
+      "ad": "LEVENT ECZANESİ",
+      "tel": "5523080425",
+      "adres": "Akşemsettin Mahallesi,Petrol Yolu Caddesi, No:457/A"
+    },
+    {
+      "id": 15850,
+      "ad": "LEYLA ECZANESI",
+      "tel": "2163989128",
+      "adres": "TURGUT REIS MAH MALAZGIRT CAD NO:1/1"
+    },
+    {
+      "id": 49777,
+      "ad": "LOKMAN HEKIM ECZANESI",
+      "tel": "",
+      "adres": "Battalgazi Mah. Karadeniz Cad. No:4B"
+    },
+    {
+      "id": 50794,
+      "ad": "LİVA ECZANESİ",
+      "tel": "2167590558",
+      "adres": "ADİL MAH. POLONEZ CAD. NO:26/B"
+    },
+    {
+      "id": 50563,
+      "ad": "MANOLYA ECZANESİ",
+      "tel": "",
+      "adres": "Fatih Mah. Şalgamlı Cad. No:118C"
+    },
+    {
+      "id": 50070,
+      "ad": "MAVİSU ECZANESİ",
+      "tel": "2165921480",
+      "adres": "Polonez Cad. No:38/A"
+    },
+    {
+      "id": 40238,
+      "ad": "MENEKŞE ECZANESİ",
+      "tel": "2164971714",
+      "adres": "Necip Fazıl Mah. Trabzon Cad. No:64/A"
+    },
+    {
+      "id": 59544,
+      "ad": "MERKEZ HAYAT ECZANESİ",
+      "tel": "2167665063",
+      "adres": "Hasanpaşa Mah. Fatih Bulvarı Merkez Hayat Çarşısı No:33FP/F66"
+    },
+    {
+      "id": 40166,
+      "ad": "MERKEZ SINAN ECZANESI",
+      "tel": "2165739037",
+      "adres": "MALAZGIRT CAD.ARDAHAN SOK.NO:2/B"
+    },
+    {
+      "id": 64324,
+      "ad": "MERT ECZANESİ",
+      "tel": "2163981923",
+      "adres": "Abdurrahmangazi Mahallesi, Baltaşı Sokak, 5/A"
+    },
+    {
+      "id": 59276,
+      "ad": "METRO ECZANESİ",
+      "tel": "2163983980",
+      "adres": "Hasanpaşa Mahallesi,Fatih Bulvarı No:47/A"
+    },
+    {
+      "id": 49529,
+      "ad": "MİMAR SİNAN ECZANESİ",
+      "tel": "2167846471",
+      "adres": "Mimar Sinan Mah. Mimar Sinan Cad. No:44A"
+    },
+    {
+      "id": 55175,
+      "ad": "MİNE ECZANESİ",
+      "tel": "2165920050",
+      "adres": "Adil Mah. Yelkenci Sok. No:6A"
+    },
+    {
+      "id": 63761,
+      "ad": "MİSAK ECZANESİ",
+      "tel": "5016598990",
+      "adres": "Turgutreis Mahallesi Hafız İbrahim Sokak, No: 17/A"
+    },
+    {
+      "id": 50782,
+      "ad": "NEFES ECZANESİ",
+      "tel": "2165044144",
+      "adres": "ADİL MAH. SAİD NURSİ CAD. NO:74/A"
+    },
+    {
+      "id": 15873,
+      "ad": "NUR ECZANESI",
+      "tel": "2163981038",
+      "adres": "A.GAZI MH.FATIH BULVARI BALTASI SK.NO:9/B"
+    },
+    {
+      "id": 55366,
+      "ad": "NURAY ECZANESİ",
+      "tel": "",
+      "adres": "Mehmet Akif Mahallesi Kuran Kursu Caddesi, 23A"
+    },
+    {
+      "id": 15860,
+      "ad": "ONUR ECZANESI",
+      "tel": "2164190479",
+      "adres": "MEHMET AKIF MAH ATATÜRK CAD NO:108/3"
+    },
+    {
+      "id": 51514,
+      "ad": "PAPATYA ECZANESİ",
+      "tel": "",
+      "adres": "Ahmet Yesevi Mahallesi Mücahit Caddesi, 53/1"
+    },
+    {
+      "id": 56306,
+      "ad": "PERA ECZANESİ",
+      "tel": "2167550102",
+      "adres": "Mimar Sinan Mah. Selçukhan Cad. No:267A"
+    },
+    {
+      "id": 60212,
+      "ad": "PINAR ECZANESİ",
+      "tel": "2165153144",
+      "adres": "Adil Mah. Bosna Bulvarı No:33-35C"
+    },
+    {
+      "id": 15854,
+      "ad": "SABIR ECZANESI",
+      "tel": "2163980674",
+      "adres": "MEHMET AKIF ERSOY MAH SANLIURFA CAD NO:77 S.BEYLI"
+    },
+    {
+      "id": 41027,
+      "ad": "SARMAŞIK ECZANESİ",
+      "tel": "2165926865",
+      "adres": "Battalgazi Mah. Paşaköy Cad. No:55A"
+    },
+    {
+      "id": 62778,
+      "ad": "SAĞLIK ECZANESI",
+      "tel": "5413983647",
+      "adres": "Battalgazi Mahallesi,Hamzalar Sokak, No:4/8B"
+    },
+    {
+      "id": 58948,
+      "ad": "SEDA ECZANESİ",
+      "tel": "2165924517",
+      "adres": "Mimar Sinan Mah. Mimar Sinan Cad. No:45/C"
+    },
+    {
+      "id": 47368,
+      "ad": "SERRA ECZANESİ",
+      "tel": "2167555763",
+      "adres": "Abdurrahman Gazi Mah. Bosna Bulvarı No:14/C"
+    },
+    {
+      "id": 46074,
+      "ad": "SEVRA",
+      "tel": "2165922244",
+      "adres": "Petroliş Mahallesi Üsküdar Caddesi, 62/2"
+    },
+    {
+      "id": 46445,
+      "ad": "SUEDA ECZANESİ",
+      "tel": "2165927611",
+      "adres": "BATTALGAZİ MAH. BOSNA BULVARI NO:78/A"
+    },
+    {
+      "id": 41000,
+      "ad": "SULTANBEYLİ ECZANESİ",
+      "tel": "2163980199",
+      "adres": "Battalgazi Mahallesi Güzeldere Sokak, 1B"
+    },
+    {
+      "id": 43058,
+      "ad": "SİNAN ECZANESİ",
+      "tel": "2164196506",
+      "adres": "Mehmet Akif Mahallesi Cahar Dudayev Sokak, 6/1"
+    },
+    {
+      "id": 55988,
+      "ad": "SİNEM ECZANESİ",
+      "tel": "2167664095",
+      "adres": "Ahmet Yesevi Mah. Mücahit Cad. No:47-B"
+    },
+    {
+      "id": 50799,
+      "ad": "TARÇIN ECZANESİ",
+      "tel": "2164196628",
+      "adres": "ABDURRAHMANGAZİ MAH. BALARISI SOK. NO:13/C"
+    },
+    {
+      "id": 15894,
+      "ad": "TURGUTREIS ECZANESI",
+      "tel": "2163989631",
+      "adres": "TURGUT REIS MAH. KISMET SOK.NO:2"
+    },
+    {
+      "id": 40379,
+      "ad": "TÜRKELİ ECZANESİ",
+      "tel": "2164191308",
+      "adres": "Ahmet Yesevi Mahallesi Fatih Bulvarı, 197/B"
+    },
+    {
+      "id": 15825,
+      "ad": "UZUNDERE",
+      "tel": "",
+      "adres": "Mecidiye Mahallesi\r\nAdana Caddesi, 2"
+    },
+    {
+      "id": 41187,
+      "ad": "VİTAMİN ECZANESİ",
+      "tel": "2163984725",
+      "adres": "Hasanpaşa Mah. Hat Cad. No:33B"
+    },
+    {
+      "id": 13973,
+      "ad": "YASEMIN",
+      "tel": "2166690858",
+      "adres": "MIMAR SINAN MAH.SELÇUKHAN CAD.NO:273 SULTANBEYLI"
+    },
+    {
+      "id": 50575,
+      "ad": "YAŞAM ECZANESİ",
+      "tel": "",
+      "adres": "BATTALGAZİ MAH. KARADENİZ CAD. NO:6/A"
+    },
+    {
+      "id": 30502,
+      "ad": "YENİ BURÇIN ECZANESI",
+      "tel": "2164965717",
+      "adres": "FATIH BULVARI DUMLU PINAR CAD NO:4/A SULTANBEYLI"
+    },
+    {
+      "id": 15890,
+      "ad": "YESIM ECZANESI",
+      "tel": "2164199664",
+      "adres": "FATIM MAH SALGAMLI CAD NO:91/1"
+    },
+    {
+      "id": 59271,
+      "ad": "YILMAZ ECZANESİ",
+      "tel": "2163980930",
+      "adres": "Abdurrahmangazi Mahallesi,Ferah Caddesi No:96"
+    },
+    {
+      "id": 52547,
+      "ad": "YORULMAZ ECZANESİ",
+      "tel": "2165929255",
+      "adres": "Adil Mah. Yaren Sok. No:3/A Sultanbeyli"
+    },
+    {
+      "id": 15863,
+      "ad": "ZEYNEP ECZANESI",
+      "tel": "2165925294",
+      "adres": "ADIL MH.VAHDET CD.PELIT SK.NO:16 SULTANBEYLI 34935 ISTANBUL"
+    },
+    {
+      "id": 36647,
+      "ad": "ÇANAKÇI ECZANESİ",
+      "tel": "2163982249",
+      "adres": "Mehmet Akif Mahallesi Şanlıurfa Caddesi, 102D"
+    },
+    {
+      "id": 15897,
+      "ad": "ÇIGDEM",
+      "tel": "2165922930",
+      "adres": "AHMET YESEVI MAH. BOSNA BULVARI YÖRÜK SOK. NO:32/A SULTANBEYLI"
+    },
+    {
+      "id": 27342,
+      "ad": "ÇINAR ECZANESİ",
+      "tel": "2163899792",
+      "adres": "MECİDİYE MAH. ADANA CAD. KAMER ÇIKMAZI SOK. NO:8/A"
+    },
+    {
+      "id": 57520,
+      "ad": "ÖNLER ECZANESİ",
+      "tel": "2164962121",
+      "adres": "Mehmet Akif Mah. Şen Cad. No:82"
+    },
+    {
+      "id": 52921,
+      "ad": "ÖZGÜR HAYAT ECZANESİ",
+      "tel": "",
+      "adres": "Battal Gazi Mah. Paşaköy Cad. No:63/B"
+    },
+    {
+      "id": 50787,
+      "ad": "ÖZLEM ECZANESİ",
+      "tel": "5464870561",
+      "adres": "Orhangazi Mah. Antalya Cad. No:113/A"
+    },
+    {
+      "id": 34537,
+      "ad": "ÖZYİĞİT PLATO ECZANESİ",
+      "tel": "2163732865",
+      "adres": "Abdurrahmangazi Mahallesi Fatih Bulvarı, 75"
+    },
+    {
+      "id": 40881,
+      "ad": "İSTANBUL ECZANESİ",
+      "tel": "2165062626",
+      "adres": "Yavuz Selim Mahallesi Eyyubi Caddesi, 172A"
+    },
+    {
+      "id": 58470,
+      "ad": "ŞAHİN ECZANESİ",
+      "tel": "2162085288",
+      "adres": "Fatih Mah. Şalgamlı Cad. No:91A"
+    },
+    {
+      "id": 45942,
+      "ad": "ŞİFA ECZANESİ",
+      "tel": "2165927677",
+      "adres": "Battalgazi Mah. Paşaköy Cad. No:53/A"
+    }
+  ]
+}
