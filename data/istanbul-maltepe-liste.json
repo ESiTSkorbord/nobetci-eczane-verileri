@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 53349,
-      "ad": "BUSEM ECZANESİ",
-      "tel": "2164595670",
-      "adres": "Bağlarbaşı Mah. İnönü Cad. No:85/B"
+      "id": 43306,
+      "ad": "ANIL ECZANESİ",
+      "tel": "2165193510",
+      "adres": "Feyzullah Mah. Oğuzhanlı Cad. No:15D"
     },
     {
-      "id": 46800,
-      "ad": "DOĞUŞKENT ECZANESİ",
-      "tel": "2164575712",
-      "adres": "Girne Mah. Çiftlik Sk. No:13/F"
+      "id": 33488,
+      "ad": "ECZANE NİSH",
+      "tel": "2165104645",
+      "adres": "Zümrütevler Mah. Yol-3 Sk., 123"
     },
     {
-      "id": 46490,
-      "ad": "EMEK ECZANESİ",
-      "tel": "2165492155",
-      "adres": "Küçükyalı Merkez Mah. Er Sk., 1/A"
+      "id": 39974,
+      "ad": "KÜÇÜKYALI ELİF ECZANESİ",
+      "tel": "2164897678",
+      "adres": "Altıntepe Mah. Bağdat Cad. No:99/A-99B"
     }
   ]
 }
