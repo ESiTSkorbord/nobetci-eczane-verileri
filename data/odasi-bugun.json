@@ -1,87 +1,95 @@
 {
- "zaman": "2026-12-05 08:01",
- "adet": 10,
- "gecerli_kadar": "2026-12-05T09:00:00+03:00",
+ "zaman": "2026-12-05 09:01",
+ "adet": 11,
+ "gecerli_kadar": "2026-12-06T09:00:00+03:00",
  "eczaneler": [
   {
-   "sicil": 5269,
-   "ad": "DEMİRAY ECZANESİ",
-   "tel": "2163097099",
+   "sicil": 13519,
+   "ad": "BURAK ECZANESİ",
+   "tel": "2164579948",
    "ilce": "Kartal",
-   "adres": "Orta Mahallesi, Yusuf Efendi Sokak, 4C",
-   "bitis": "2026-12-05T09:00:00+03:00"
+   "adres": "Orhantepe Mahallesi, Tuğraberk Sokak, 5/B",
+   "bitis": "2026-12-06T09:00:00+03:00"
   },
   {
-   "sicil": 18248,
-   "ad": "ŞEYDA ECZANESİ",
-   "tel": "2166297090",
+   "sicil": 9283,
+   "ad": "FATİH ECZANESİ",
+   "tel": "2165668822",
    "ilce": "Kartal",
-   "adres": "Orhantepe Mahallesi, Pazar Sokak, 5E",
-   "bitis": "2026-12-05T09:00:00+03:00"
+   "adres": "Soğanlık Yeni Mahallesi, Mimar Sinan Caddesi, 35/A-35/C",
+   "bitis": "2026-12-06T09:00:00+03:00"
   },
   {
-   "sicil": 8859,
-   "ad": "TÜRKAYDIN ECZANESİ",
-   "tel": "2166522779",
+   "sicil": 8365,
+   "ad": "HATİCE ECZANESİ",
+   "tel": "2164521490",
    "ilce": "Kartal",
-   "adres": "Yukarı Mahallesi, Kızılay Bulvarı, No:38/B",
-   "bitis": "2026-12-05T09:00:00+03:00"
+   "adres": "Çarşı Mahallesi, Tarihi Ayazma Caddesi, 2J",
+   "bitis": "2026-12-06T09:00:00+03:00"
   },
   {
-   "sicil": 11311,
-   "ad": "YAKACIK İNCİ ECZANESİ",
-   "tel": "2164519091",
+   "sicil": 12740,
+   "ad": "MANZARA ADALAR ECZANESİ",
+   "tel": "5416299524",
    "ilce": "Kartal",
-   "adres": "Gümüşpınar Mahallesi, Yalı Sokak, 5/1C",
-   "bitis": "2026-12-05T09:00:00+03:00"
+   "adres": "Karlıktepe Mahallesi, Yakacık Caddesi, 67B-2",
+   "bitis": "2026-12-06T09:00:00+03:00"
   },
   {
-   "sicil": 12426,
-   "ad": "ANIL ECZANESİ",
-   "tel": "2165193510",
+   "sicil": 1442,
+   "ad": "ŞİFA ECZANESİ",
+   "tel": "2163891668",
+   "ilce": "Kartal",
+   "adres": "Yalı Mahallesi, Perçem Sokak, 24/A",
+   "bitis": "2026-12-06T09:00:00+03:00"
+  },
+  {
+   "sicil": 5330,
+   "ad": "ÇAĞATAY ECZANESİ",
+   "tel": "2164898270",
    "ilce": "Maltepe",
-   "adres": "Feyzullah Mahallesi, Oğuzhanlı Caddesi, 15D",
-   "bitis": "2026-12-05T09:00:00+03:00"
+   "adres": "İdealtepe Mahallesi, Bağdat Caddesi, 176/B",
+   "bitis": "2026-12-06T09:00:00+03:00"
   },
   {
-   "sicil": 8793,
-   "ad": "ECZANE NİSH",
-   "tel": "2165104645",
+   "sicil": 6960,
+   "ad": "FUAYE ECZANESİ",
+   "tel": "2162901880",
    "ilce": "Maltepe",
-   "adres": "Zümrütevler Mahallesi, Yol-3 Sokak, 123",
-   "bitis": "2026-12-05T09:00:00+03:00"
+   "adres": "Zümrütevler Mahallesi, Ertuğrul Gazi Caddesi, No: 10/ Dükkan No:2",
+   "bitis": "2026-12-06T09:00:00+03:00"
   },
   {
-   "sicil": 12538,
-   "ad": "KÜÇÜKYALI ELİF ECZANESİ",
-   "tel": "2164897678",
+   "sicil": 15766,
+   "ad": "MERYEM ECZANESİ",
+   "tel": "2164415280",
    "ilce": "Maltepe",
-   "adres": "Altıntepe Mahallesi, Bağdat Caddesi, 99A-B",
-   "bitis": "2026-12-05T09:00:00+03:00"
+   "adres": "Bağlarbaşı Mahallesi, Bağdat Caddesi, 449D",
+   "bitis": "2026-12-06T09:00:00+03:00"
   },
   {
-   "sicil": 9830,
-   "ad": "BÜŞRA ECZANESİ",
-   "tel": "5337807705",
+   "sicil": 12983,
+   "ad": "ADİL ECZANESİ",
+   "tel": "5452862899",
    "ilce": "Sultanbeyli",
-   "adres": "Abdurrahmangazi Mahallesi, Şanlıurfa Caddesi, 68/B",
-   "bitis": "2026-12-05T09:00:00+03:00"
+   "adres": "Adil Mahallesi, Yelkenci Sokak, 8/A",
+   "bitis": "2026-12-06T09:00:00+03:00"
   },
   {
-   "sicil": 13565,
-   "ad": "PERA ECZANESİ",
-   "tel": "2167550102",
+   "sicil": 5478,
+   "ad": "BURÇAK ECZANESİ",
+   "tel": "2164961667",
    "ilce": "Sultanbeyli",
-   "adres": "Mimar Sinan Mahallesi, Selçukhan Caddesi, 267A",
-   "bitis": "2026-12-05T09:00:00+03:00"
+   "adres": "Mehmet Akif Mahallesi, Ziya Ülhak Caddesi, 105/A",
+   "bitis": "2026-12-06T09:00:00+03:00"
   },
   {
-   "sicil": 14190,
-   "ad": "SİNEM ECZANESİ",
-   "tel": "2167664095",
+   "sicil": 13872,
+   "ad": "ÖZLEM ECZANESİ",
+   "tel": "5464870561",
    "ilce": "Sultanbeyli",
-   "adres": "Ahmet Yesevi Mahallesi, Mücahit Caddesi, 47-B",
-   "bitis": "2026-12-05T09:00:00+03:00"
+   "adres": "Orhangazi Mahallesi, Antalya Caddesi, 113/A",
+   "bitis": "2026-12-06T09:00:00+03:00"
   }
  ]
 }
