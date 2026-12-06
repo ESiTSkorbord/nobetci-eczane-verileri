@@ -1,22 +1,28 @@
 {
   "eczaneler": [
     {
-      "id": 41012,
-      "ad": "ÇAĞATAY ECZANESİ",
-      "tel": "2164898270",
-      "adres": "İdealtepe Mah. Bağdat Cad., 176/14"
+      "id": 39510,
+      "ad": "BAŞIBÜYÜK ECZANESİ",
+      "tel": "2164212025",
+      "adres": "Başıbüyük Mah. Açar Sok. No:4/A"
     },
     {
-      "id": 29161,
-      "ad": "FUAYE ECZANESİ",
-      "tel": "2162901880",
-      "adres": "Zümrütevler Mah. Yol-5 Sk., 10"
+      "id": 15739,
+      "ad": "MERİH ECZANESİ",
+      "tel": "2164590138",
+      "adres": "Cevizli Mah. Ayhan Sok. No. 54/1"
     },
     {
-      "id": 56536,
-      "ad": "MERYEM ECZANESİ",
-      "tel": "2164415280",
-      "adres": "Bağlarbaşı Mah., Bağdat Cad., 449D"
+      "id": 55438,
+      "ad": "NERGİS ECZANESİ",
+      "tel": "2163520288",
+      "adres": "Altayçeşme Mah. Atatürk Cad. No:43/C"
+    },
+    {
+      "id": 15750,
+      "ad": "SİMLA ECZANESİ",
+      "tel": "2164892174",
+      "adres": "ALTINTEPE BAGDAT CAD. NO.76/B KÜÇÜKYALI/MALTEPE"
     }
   ]
 }

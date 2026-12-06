@@ -1,20 +1,27 @@
 {
-  "tarih": "2026-11-29",
-  "zaman": "09:16",
+  "tarih": "2026-12-06",
+  "zaman": "09:01",
   "ilceler": {
     "istanbul-kartal": {
       "durum": "guncellendi",
       "kaynak": "odasi",
       "eczane_sayisi": 4,
       "eklenen": 0,
-      "liste_degisti": false
+      "liste_degisti": true
     },
     "istanbul-maltepe": {
       "durum": "guncellendi",
       "kaynak": "odasi",
       "eczane_sayisi": 4,
       "eklenen": 0,
-      "liste_degisti": false
+      "liste_degisti": true
+    },
+    "istanbul-sultanbeyli": {
+      "durum": "guncellendi",
+      "kaynak": "odasi",
+      "eczane_sayisi": 3,
+      "eklenen": 0,
+      "liste_degisti": true
     }
   }
 }
