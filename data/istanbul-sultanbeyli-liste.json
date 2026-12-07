@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 50563,
-      "ad": "MANOLYA ECZANESİ",
-      "tel": "5521593034",
-      "adres": "Fatih Mah. Şalgamlı Cad. No:118C"
+      "id": 55172,
+      "ad": "CEYDA ECZANESİ",
+      "tel": "5056919234",
+      "adres": "Yavuz Selim Mah. Akçay Sok. No:14/A"
     },
     {
-      "id": 49529,
-      "ad": "MİMAR SİNAN ECZANESİ",
-      "tel": "2167846471",
-      "adres": "Mimar Sinan Mah. Mimar Sinan Cad. No:44A"
+      "id": 40166,
+      "ad": "MERKEZ SİNAN ECZANESİ",
+      "tel": "2165739037",
+      "adres": "MALAZGIRT CAD.ARDAHAN SOK.NO:2/B"
     },
     {
-      "id": 41187,
-      "ad": "VİTAMİN ECZANESİ",
-      "tel": "2163984725",
-      "adres": "Hasanpaşa Mah. Hat Cad. No:33B"
+      "id": 45942,
+      "ad": "ŞİFA ECZANESİ",
+      "tel": "2165927677",
+      "adres": "Battalgazi Mah. Paşaköy Cad. No:53/A"
     }
   ]
 }

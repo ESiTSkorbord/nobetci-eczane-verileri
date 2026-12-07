@@ -1,28 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 39510,
-      "ad": "BAŞIBÜYÜK ECZANESİ",
-      "tel": "2164212025",
-      "adres": "Başıbüyük Mah. Açar Sok. No:4/A"
+      "id": 58784,
+      "ad": "GAMZE ECZANESİ",
+      "tel": "2164171351",
+      "adres": "Altıntepe Mah. Galipbey Cad. No:26A"
     },
     {
-      "id": 15739,
-      "ad": "MERİH ECZANESİ",
-      "tel": "2164590138",
-      "adres": "Cevizli Mah. Ayhan Sok. No. 54/1"
+      "id": 28040,
+      "ad": "SAFA ECZANESİ",
+      "tel": "2165893016",
+      "adres": "Zümrütevler Mah. Can Sk. No:1/B"
     },
     {
-      "id": 55438,
-      "ad": "NERGİS ECZANESİ",
-      "tel": "2163520288",
-      "adres": "Altayçeşme Mah. Atatürk Cad. No:43/C"
-    },
-    {
-      "id": 15750,
-      "ad": "SİMLA ECZANESİ",
-      "tel": "2164892174",
-      "adres": "ALTINTEPE BAGDAT CAD. NO.76/B KÜÇÜKYALI/MALTEPE"
+      "id": 15738,
+      "ad": "SEZGİN ECZANESİ",
+      "tel": "2164575060",
+      "adres": "Bağlarbaşı Mah.\r\nSakızağacı Sk., 15"
     }
   ]
 }
