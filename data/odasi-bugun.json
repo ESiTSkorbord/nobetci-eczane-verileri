@@ -1,87 +1,87 @@
 {
- "zaman": "2026-12-08 08:02",
+ "zaman": "2026-12-08 09:02",
  "adet": 10,
- "gecerli_kadar": "2026-12-08T09:00:00+03:00",
+ "gecerli_kadar": "2026-12-09T09:00:00+03:00",
  "eczaneler": [
   {
-   "sicil": 10093,
-   "ad": "EMEK ECZANESİ",
-   "tel": "2165179808",
+   "sicil": 11020,
+   "ad": "ÇARŞI ECZANESİ",
+   "tel": "2163061077",
    "ilce": "Kartal",
-   "adres": "Petroliş Mahallesi, Kızılay Bulvarı, 17/A",
-   "bitis": "2026-12-08T09:00:00+03:00"
+   "adres": "Kordonboyu Mahallesi, Ankara Caddesi, 56",
+   "bitis": "2026-12-09T09:00:00+03:00"
   },
   {
-   "sicil": 14712,
-   "ad": "EYLÜL ECZANESİ",
-   "tel": "2164591156",
+   "sicil": 10497,
+   "ad": "İSTANBUL ECZANESİ",
+   "tel": "2163705457",
    "ilce": "Kartal",
-   "adres": "Cevizli Mahallesi, Karadeniz Sokak, 2/A",
-   "bitis": "2026-12-08T09:00:00+03:00"
+   "adres": "Soğanlık Yeni Mahallesi, Atatürk Caddesi, 3",
+   "bitis": "2026-12-09T09:00:00+03:00"
   },
   {
-   "sicil": 9469,
-   "ad": "KARTAL PLUS ECZANESİ",
-   "tel": "2162250891",
+   "sicil": 13947,
+   "ad": "YENİ ATALAR ECZANESİ",
+   "tel": "2165176720",
    "ilce": "Kartal",
-   "adres": "Orta Mahallesi, Yalnız Selvi Caddesi, 21A",
-   "bitis": "2026-12-08T09:00:00+03:00"
+   "adres": "Petroliş Mahallesi, Rahvanlar Caddesi, 60A",
+   "bitis": "2026-12-09T09:00:00+03:00"
   },
   {
-   "sicil": 14833,
-   "ad": "SELVİ ECZANESİ",
-   "tel": "2163091909",
+   "sicil": 11294,
+   "ad": "YENİ EKİN ECZANESİ",
+   "tel": "2163773110",
    "ilce": "Kartal",
-   "adres": "Cumhuriyet Mahallesi, Adnan Kahveci Caddesi, 86/B",
-   "bitis": "2026-12-08T09:00:00+03:00"
+   "adres": "Hürriyet Mahallesi, Peker Sokak, 3A",
+   "bitis": "2026-12-09T09:00:00+03:00"
   },
   {
-   "sicil": 14869,
-   "ad": "GAMZE ECZANESİ",
-   "tel": "2164171351",
+   "sicil": 11393,
+   "ad": "BEYAZ ECZANESİ",
+   "tel": "5302143317",
    "ilce": "Maltepe",
-   "adres": "Altıntepe Mahallesi, Galipbey Caddesi, 26A",
-   "bitis": "2026-12-08T09:00:00+03:00"
+   "adres": "Bağlarbaşı Mahallesi, Feyzullah Caddesi, No:41/B",
+   "bitis": "2026-12-09T09:00:00+03:00"
   },
   {
-   "sicil": 10140,
-   "ad": "SAFA ECZANESİ",
-   "tel": "2165893016",
+   "sicil": 16914,
+   "ad": "ÇAĞDAŞ ECZANESİ",
+   "tel": "2164274926",
    "ilce": "Maltepe",
-   "adres": "Zümrütevler Mahallesi, Can Sokak, 1/B",
-   "bitis": "2026-12-08T09:00:00+03:00"
+   "adres": "Gülensu Mahallesi, Akar Sokak, No:4",
+   "bitis": "2026-12-09T09:00:00+03:00"
   },
   {
-   "sicil": 8867,
-   "ad": "SEZGİN ECZANESİ",
-   "tel": "2164575060",
+   "sicil": 15954,
+   "ad": "GAYE ECZANESİ",
+   "tel": "2165184081",
    "ilce": "Maltepe",
-   "adres": "Bağlarbaşı Mahallesi, Sakızağacı Sokak, 15",
-   "bitis": "2026-12-08T09:00:00+03:00"
+   "adres": "İdealtepe Mahallesi, Rıfkı Tongsir Caddesi, 89/A",
+   "bitis": "2026-12-09T09:00:00+03:00"
   },
   {
-   "sicil": 16467,
-   "ad": "CEYDA ECZANESİ",
-   "tel": "5056919234",
+   "sicil": 18854,
+   "ad": "ECE ECZANESİ",
+   "tel": "5332605490",
    "ilce": "Sultanbeyli",
-   "adres": "Yavuz Selim Mahallesi, Akçay Sokak, 14/A",
-   "bitis": "2026-12-08T09:00:00+03:00"
+   "adres": "Akşemsettin Mahallesi, Eşref Bitlis Bulvarı, 40/A",
+   "bitis": "2026-12-09T09:00:00+03:00"
   },
   {
-   "sicil": 9537,
-   "ad": "MERKEZ SİNAN ECZANESİ",
-   "tel": "2165739037",
+   "sicil": 13072,
+   "ad": "SUEDA ECZANESİ",
+   "tel": "2165927611",
    "ilce": "Sultanbeyli",
-   "adres": "Turgutreis Mahallesi, Fatih Bulvarı, 304A",
-   "bitis": "2026-12-08T09:00:00+03:00"
+   "adres": "Battalgazi Mahallesi, Bosna Bulvarı, 78/A",
+   "bitis": "2026-12-09T09:00:00+03:00"
   },
   {
-   "sicil": 12924,
-   "ad": "ŞİFA ECZANESİ",
-   "tel": "2165927677",
+   "sicil": 8296,
+   "ad": "YASEMİN ECZANESİ",
+   "tel": "2166690858",
    "ilce": "Sultanbeyli",
-   "adres": "Battalgazi Mahallesi, Paşaköy Caddesi, 53A",
-   "bitis": "2026-12-08T09:00:00+03:00"
+   "adres": "Mimar Sinan Mahallesi, Ersin Sokak, 1",
+   "bitis": "2026-12-09T09:00:00+03:00"
   }
  ]
 }

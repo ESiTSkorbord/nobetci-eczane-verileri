@@ -1,28 +1,28 @@
 {
   "eczaneler": [
     {
-      "id": 56896,
-      "ad": "EMEK ECZANESİ",
-      "tel": "2165179808",
-      "adres": "Yukarı Mah. Kızılay Blv. No:38/B"
+      "id": 40738,
+      "ad": "ÇARŞI ECZANESİ",
+      "tel": "2163061077",
+      "adres": "Kordonboyu Mah. Ankara Cad., 56"
     },
     {
-      "id": 52679,
-      "ad": "EYLÜL ECZANESİ",
-      "tel": "2164591156",
-      "adres": "Cevizli Mah. Konya Sk. No:11/C"
+      "id": 26824,
+      "ad": "İSTANBUL ECZANESİ",
+      "tel": "2163705457",
+      "adres": "Soğanlık Yeni Mah. Atatürk Cad., 3"
     },
     {
-      "id": 37660,
-      "ad": "KARTAL PLUS ECZANESİ",
-      "tel": "2162250891",
-      "adres": "Orta Mah. Yalnız Selvi Cad., 21A"
+      "id": 62350,
+      "ad": "YENİ ATALAR ECZANESİ",
+      "tel": "2165176720",
+      "adres": "Petrol İş Mah. Rahvanlar Cad. No:60A"
     },
     {
-      "id": 49301,
-      "ad": "SELVİ ECZANESİ",
-      "tel": "2163091909",
-      "adres": "Cumhuriyet Mah. Adnan Kahveci Cad. No:86/B"
+      "id": 45104,
+      "ad": "YENİ EKİN ECZANESİ",
+      "tel": "2163773110",
+      "adres": "Hürriyet Mah. Peker Sok. No:3A"
     }
   ]
 }

@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 55172,
-      "ad": "CEYDA ECZANESİ",
-      "tel": "5056919234",
-      "adres": "Yavuz Selim Mah. Akçay Sok. No:14/A"
+      "id": 62512,
+      "ad": "ECE ECZANESİ",
+      "tel": "5332605490",
+      "adres": "Akşemsettin Mah. Eşref Bitlis Bulv. No:40/A"
     },
     {
-      "id": 40166,
-      "ad": "MERKEZ SİNAN ECZANESİ",
-      "tel": "2165739037",
-      "adres": "MALAZGIRT CAD.ARDAHAN SOK.NO:2/B"
+      "id": 46445,
+      "ad": "SUEDA ECZANESİ",
+      "tel": "2165927611",
+      "adres": "BATTALGAZİ MAH. BOSNA BLV. NO:78/A"
     },
     {
-      "id": 45942,
-      "ad": "ŞİFA ECZANESİ",
-      "tel": "2165927677",
-      "adres": "Battalgazi Mah. Paşaköy Cad. No:53/A"
+      "id": 13973,
+      "ad": "YASEMİN ECZANESİ",
+      "tel": "2166690858",
+      "adres": "MIMAR SINAN MAH.SELÇUKHAN CAD.NO:273 SULTANBEYLI"
     }
   ]
 }
