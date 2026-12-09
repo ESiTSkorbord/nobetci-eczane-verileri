@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 62512,
-      "ad": "ECE ECZANESİ",
-      "tel": "5332605490",
-      "adres": "Akşemsettin Mah. Eşref Bitlis Bulv. No:40/A"
+      "id": 51605,
+      "ad": "ENES ECZANESİ",
+      "tel": "5013207956",
+      "adres": "Hasanpaşa Mah. Petrol Yolu Cad., No:52/A"
     },
     {
-      "id": 46445,
-      "ad": "SUEDA ECZANESİ",
-      "tel": "2165927611",
-      "adres": "BATTALGAZİ MAH. BOSNA BLV. NO:78/A"
+      "id": 63327,
+      "ad": "FURKAN BAYSUĞ ECZANESİ",
+      "tel": "2165921094",
+      "adres": "Adil Mah.,Pelit Sk., No:30/A"
     },
     {
-      "id": 13973,
-      "ad": "YASEMİN ECZANESİ",
-      "tel": "2166690858",
-      "adres": "MIMAR SINAN MAH.SELÇUKHAN CAD.NO:273 SULTANBEYLI"
+      "id": 50575,
+      "ad": "YAŞAM ECZANESİ",
+      "tel": "5330865282",
+      "adres": "BATTALGAZİ MAH. KARADENİZ CAD. NO:6/A"
     }
   ]
 }

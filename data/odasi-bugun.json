@@ -1,87 +1,87 @@
 {
- "zaman": "2026-12-09 08:01",
+ "zaman": "2026-12-09 09:01",
  "adet": 10,
- "gecerli_kadar": "2026-12-09T09:00:00+03:00",
+ "gecerli_kadar": "2026-12-10T09:00:00+03:00",
  "eczaneler": [
   {
-   "sicil": 11020,
-   "ad": "ÇARŞI ECZANESİ",
-   "tel": "2163061077",
+   "sicil": 10848,
+   "ad": "ASLI ECZANESİ",
+   "tel": "2164736021",
    "ilce": "Kartal",
-   "adres": "Kordonboyu Mahallesi, Ankara Caddesi, 56",
-   "bitis": "2026-12-09T09:00:00+03:00"
+   "adres": "Atalar Mahallesi, Doğu Caddesi, 72",
+   "bitis": "2026-12-10T09:00:00+03:00"
   },
   {
-   "sicil": 10497,
-   "ad": "İSTANBUL ECZANESİ",
-   "tel": "2163705457",
+   "sicil": 10500,
+   "ad": "KARTAL ECZANESİ",
+   "tel": "2164880045",
    "ilce": "Kartal",
-   "adres": "Soğanlık Yeni Mahallesi, Atatürk Caddesi, 3",
-   "bitis": "2026-12-09T09:00:00+03:00"
+   "adres": "Gümüşpınar Mahallesi, Defneli Caddesi, 4/1A",
+   "bitis": "2026-12-10T09:00:00+03:00"
   },
   {
-   "sicil": 13947,
-   "ad": "YENİ ATALAR ECZANESİ",
-   "tel": "2165176720",
+   "sicil": 4073,
+   "ad": "ÜMİT ECZANESİ",
+   "tel": "2163536239",
    "ilce": "Kartal",
-   "adres": "Petroliş Mahallesi, Rahvanlar Caddesi, 60A",
-   "bitis": "2026-12-09T09:00:00+03:00"
+   "adres": "Karlıktepe Mahallesi, İnönü Caddesi, 26-4",
+   "bitis": "2026-12-10T09:00:00+03:00"
   },
   {
-   "sicil": 11294,
-   "ad": "YENİ EKİN ECZANESİ",
-   "tel": "2163773110",
+   "sicil": 2950,
+   "ad": "ZERRİN ECZANESİ",
+   "tel": "2163772552",
    "ilce": "Kartal",
-   "adres": "Hürriyet Mahallesi, Peker Sokak, 3A",
-   "bitis": "2026-12-09T09:00:00+03:00"
+   "adres": "Yakacık Yeni Mahallesi, Samandıra Caddesi, 21/B",
+   "bitis": "2026-12-10T09:00:00+03:00"
   },
   {
-   "sicil": 11393,
-   "ad": "BEYAZ ECZANESİ",
-   "tel": "5302143317",
+   "sicil": 12659,
+   "ad": "GÜLAY ÖNER ECZANESİ",
+   "tel": "2164899232",
    "ilce": "Maltepe",
-   "adres": "Bağlarbaşı Mahallesi, Feyzullah Caddesi, No:41/B",
-   "bitis": "2026-12-09T09:00:00+03:00"
+   "adres": "Çınar Mahallesi, Bağdat Caddesi, 154C",
+   "bitis": "2026-12-10T09:00:00+03:00"
   },
   {
-   "sicil": 16914,
-   "ad": "ÇAĞDAŞ ECZANESİ",
-   "tel": "2164274926",
+   "sicil": 16948,
+   "ad": "MALTEPE MÜZEYYEN ECZANESİ",
+   "tel": "5510807337",
    "ilce": "Maltepe",
-   "adres": "Gülensu Mahallesi, Akar Sokak, No:4",
-   "bitis": "2026-12-09T09:00:00+03:00"
+   "adres": "Zümrütevler Mahallesi, Gül Caddesi, No:18-20/B",
+   "bitis": "2026-12-10T09:00:00+03:00"
   },
   {
-   "sicil": 15954,
-   "ad": "GAYE ECZANESİ",
-   "tel": "2165184081",
-   "ilce": "Maltepe",
-   "adres": "İdealtepe Mahallesi, Rıfkı Tongsir Caddesi, 89/A",
-   "bitis": "2026-12-09T09:00:00+03:00"
-  },
-  {
-   "sicil": 18854,
-   "ad": "ECE ECZANESİ",
-   "tel": "5332605490",
-   "ilce": "Sultanbeyli",
-   "adres": "Akşemsettin Mahallesi, Eşref Bitlis Bulvarı, 40/A",
-   "bitis": "2026-12-09T09:00:00+03:00"
-  },
-  {
-   "sicil": 13072,
-   "ad": "SUEDA ECZANESİ",
-   "tel": "2165927611",
-   "ilce": "Sultanbeyli",
-   "adres": "Battalgazi Mahallesi, Bosna Bulvarı, 78/A",
-   "bitis": "2026-12-09T09:00:00+03:00"
-  },
-  {
-   "sicil": 8296,
+   "sicil": 13003,
    "ad": "YASEMİN ECZANESİ",
-   "tel": "2166690858",
+   "tel": "2164414143",
+   "ilce": "Maltepe",
+   "adres": "Bağlarbaşı Mahallesi, Bağdat Caddesi, 432A",
+   "bitis": "2026-12-10T09:00:00+03:00"
+  },
+  {
+   "sicil": 13554,
+   "ad": "ENES ECZANESİ",
+   "tel": "5013207956",
    "ilce": "Sultanbeyli",
-   "adres": "Mimar Sinan Mahallesi, Ersin Sokak, 1",
-   "bitis": "2026-12-09T09:00:00+03:00"
+   "adres": "Hasanpaşa Mahallesi, Petrol Yolu Caddesi, No:52/A",
+   "bitis": "2026-12-10T09:00:00+03:00"
+  },
+  {
+   "sicil": 17987,
+   "ad": "FURKAN BAYSUĞ ECZANESİ",
+   "tel": "2165921094",
+   "ilce": "Sultanbeyli",
+   "adres": "Adil Mahallesi, Pelit Sokak, No:30/A",
+   "bitis": "2026-12-10T09:00:00+03:00"
+  },
+  {
+   "sicil": 14095,
+   "ad": "YAŞAM ECZANESİ",
+   "tel": "5330865282",
+   "ilce": "Sultanbeyli",
+   "adres": "Battalgazi Mahallesi, Karadeniz Caddesi, 6A",
+   "bitis": "2026-12-10T09:00:00+03:00"
   }
  ]
 }

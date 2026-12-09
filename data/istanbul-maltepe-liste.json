@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 66045,
-      "ad": "BEYAZ ECZANESİ",
-      "tel": "5302143317",
-      "adres": "Bağlarbaşı Mah. Feyzullah Cad. No:41/B"
+      "id": 40828,
+      "ad": "GÜLAY ÖNER ECZANESİ",
+      "tel": "2164899232",
+      "adres": "Çınar Mah. Bağdat Cad. No:154/C"
     },
     {
-      "id": 60117,
-      "ad": "ÇAĞDAŞ ECZANESİ",
-      "tel": "2164274926",
-      "adres": "Gülensu Mah.,Akar Sk.,No:4"
+      "id": 61608,
+      "ad": "MALTEPE MÜZEYYEN ECZANESİ",
+      "tel": "5510807337",
+      "adres": "Zümrütevler Mah.,Gül Cad. No:18-20/B"
     },
     {
-      "id": 56251,
-      "ad": "GAYE ECZANESİ",
-      "tel": "2165184081",
-      "adres": "İdealtepe Mah. Rıfkı Tongsir Cad. No:89/A"
+      "id": 44311,
+      "ad": "YASEMİN ECZANESİ",
+      "tel": "2164414143",
+      "adres": "Bağlarbaşı Mah. Bağdat Cad. No:432/A"
     }
   ]
 }
