@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 40828,
-      "ad": "GÜLAY ÖNER ECZANESİ",
-      "tel": "2164899232",
-      "adres": "Çınar Mah. Bağdat Cad. No:154/C"
+      "id": 15731,
+      "ad": "ARMAĞAN ECZANESİ",
+      "tel": "2164423738",
+      "adres": "ATATÜRK CD.36/A MALTEPE"
     },
     {
-      "id": 61608,
-      "ad": "MALTEPE MÜZEYYEN ECZANESİ",
-      "tel": "5510807337",
-      "adres": "Zümrütevler Mah.,Gül Cad. No:18-20/B"
+      "id": 15622,
+      "ad": "GÜLEN ECZANESİ",
+      "tel": "2163660122",
+      "adres": "IDEALTEPE MH. RIFKI TONGSIR CD. NO:105/2 KÜÇÜKYALI"
     },
     {
-      "id": 44311,
-      "ad": "YASEMİN ECZANESİ",
-      "tel": "2164414143",
-      "adres": "Bağlarbaşı Mah. Bağdat Cad. No:432/A"
+      "id": 54018,
+      "ad": "İREM ECZANESİ",
+      "tel": "2164915858",
+      "adres": "Zümrütevler Mah. Tülin Cad. No:4/A"
     }
   ]
 }

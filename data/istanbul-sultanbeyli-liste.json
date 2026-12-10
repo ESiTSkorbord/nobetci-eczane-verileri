@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 51605,
-      "ad": "ENES ECZANESİ",
-      "tel": "5013207956",
-      "adres": "Hasanpaşa Mah. Petrol Yolu Cad., No:52/A"
+      "id": 58357,
+      "ad": "ELİF ÇAM ECZANESİ",
+      "tel": "5465252973",
+      "adres": "Akşemsettin Mah. Birgül Sok. No:30/A-1"
     },
     {
-      "id": 63327,
-      "ad": "FURKAN BAYSUĞ ECZANESİ",
-      "tel": "2165921094",
-      "adres": "Adil Mah.,Pelit Sk., No:30/A"
+      "id": 60485,
+      "ad": "LAVANTA ECZANESİ",
+      "tel": "2167555802",
+      "adres": "Mimar Sinan Mah.,Mimar Sinan Cad.,No:17/2A"
     },
     {
-      "id": 50575,
-      "ad": "YAŞAM ECZANESİ",
-      "tel": "5330865282",
-      "adres": "BATTALGAZİ MAH. KARADENİZ CAD. NO:6/A"
+      "id": 59276,
+      "ad": "METRO ECZANESİ",
+      "tel": "2163983980",
+      "adres": "Hasanpaşa Mah.,Fatih Blv. No:47/A"
     }
   ]
 }
