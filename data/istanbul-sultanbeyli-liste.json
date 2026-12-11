@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 58357,
-      "ad": "ELİF ÇAM ECZANESİ",
-      "tel": "5465252973",
-      "adres": "Akşemsettin Mah. Birgül Sok. No:30/A-1"
+      "id": 56226,
+      "ad": "DENİZ ECZANESİ",
+      "tel": "2163981363",
+      "adres": "Hasanpaşa Mah. Fatih Bulv. No:3/B"
     },
     {
-      "id": 60485,
-      "ad": "LAVANTA ECZANESİ",
-      "tel": "2167555802",
-      "adres": "Mimar Sinan Mah.,Mimar Sinan Cad.,No:17/2A"
+      "id": 47368,
+      "ad": "SERRA ECZANESİ",
+      "tel": "5396508611",
+      "adres": "Abdurrahman Gazi Mah. Bosna Blv. No:14/C"
     },
     {
-      "id": 59276,
-      "ad": "METRO ECZANESİ",
-      "tel": "2163983980",
-      "adres": "Hasanpaşa Mah.,Fatih Blv. No:47/A"
+      "id": 52547,
+      "ad": "YORULMAZ ECZANESİ",
+      "tel": "2165929255",
+      "adres": "Adil Mah. Yaren Sok. No:3/A Sultanbeyli"
     }
   ]
 }
