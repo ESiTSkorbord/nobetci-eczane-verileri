@@ -1,87 +1,87 @@
 {
- "zaman": "2026-12-12 08:02",
+ "zaman": "2026-12-12 09:01",
  "adet": 10,
- "gecerli_kadar": "2026-12-12T09:00:00+03:00",
+ "gecerli_kadar": "2026-12-13T09:00:00+03:00",
  "eczaneler": [
   {
-   "sicil": 10675,
-   "ad": "ANATOLİUM ECZANESİ",
-   "tel": "2164515151",
+   "sicil": 15779,
+   "ad": "21 MAYIS ECZANESİ",
+   "tel": "2163741602",
    "ilce": "Kartal",
-   "adres": "Soğanlık Yeni Mahallesi, Soğanlık E-5 Yanyol Caddesi, 72/185",
-   "bitis": "2026-12-12T09:00:00+03:00"
+   "adres": "Petroliş Mahallesi, Kızılay Bulvarı, 21/C",
+   "bitis": "2026-12-13T09:00:00+03:00"
   },
   {
-   "sicil": 10391,
-   "ad": "IHLAMUR ECZANESİ",
-   "tel": "2164762303",
+   "sicil": 9823,
+   "ad": "ACAR ECZANESİ",
+   "tel": "2163773145",
    "ilce": "Kartal",
-   "adres": "Uğur Mumcu Mahallesi, Şeyh Şamil Caddesi, 13CD",
-   "bitis": "2026-12-12T09:00:00+03:00"
+   "adres": "Hürriyet Mahallesi, Abdi İpekçi Caddesi, 46/B",
+   "bitis": "2026-12-13T09:00:00+03:00"
   },
   {
-   "sicil": 9119,
-   "ad": "NOKTA ECZANESİ",
-   "tel": "2165178457",
+   "sicil": 9265,
+   "ad": "MERKEZ ECZANESİ",
+   "tel": "2164415348",
    "ilce": "Kartal",
-   "adres": "Karlıktepe Mahallesi, İnönü Caddesi, 57A",
-   "bitis": "2026-12-12T09:00:00+03:00"
+   "adres": "Orhantepe Mahallesi, Çınar Caddesi, 7/B",
+   "bitis": "2026-12-13T09:00:00+03:00"
   },
   {
-   "sicil": 15959,
-   "ad": "SU ECZANESİ",
-   "tel": "5318987199",
+   "sicil": 11332,
+   "ad": "MERT ECZANESİ",
+   "tel": "2166322361",
    "ilce": "Kartal",
-   "adres": "Cevizli Mahallesi, Seyit Gazi Sokak, No:16/A",
-   "bitis": "2026-12-12T09:00:00+03:00"
+   "adres": "Orta Mahallesi, Vezirköprü Caddesi, 6B",
+   "bitis": "2026-12-13T09:00:00+03:00"
   },
   {
-   "sicil": 12748,
-   "ad": "AZRA NİHAN ECZANESİ",
-   "tel": "2166296517",
+   "sicil": 14131,
+   "ad": "EMİN ECZANESİ",
+   "tel": "2163763589",
    "ilce": "Maltepe",
-   "adres": "Altayçeşme Mahallesi, Saldıray Sokak, 2A",
-   "bitis": "2026-12-12T09:00:00+03:00"
+   "adres": "Esenkent Mahallesi, Kanipaşa Caddesi, 25/A",
+   "bitis": "2026-12-13T09:00:00+03:00"
   },
   {
-   "sicil": 14212,
-   "ad": "LOTUS ECZANESİ",
-   "tel": "2164891966",
+   "sicil": 15373,
+   "ad": "İNCİR ECZANESİ",
+   "tel": "2165194041",
    "ilce": "Maltepe",
-   "adres": "Altıntepe Mahallesi, Emin Ali Paşa Caddesi, No:3B",
-   "bitis": "2026-12-12T09:00:00+03:00"
+   "adres": "Altıntepe Mahallesi, Bağdat Caddesi, 80G",
+   "bitis": "2026-12-13T09:00:00+03:00"
   },
   {
-   "sicil": 2737,
-   "ad": "TEOMAN ECZANESİ",
-   "tel": "2164278000",
+   "sicil": 13491,
+   "ad": "NİLÜFER ECZANESİ",
+   "tel": "2163830017",
    "ilce": "Maltepe",
-   "adres": "Zümrütevler Mahallesi, Nil Caddesi, 47/1B",
-   "bitis": "2026-12-12T09:00:00+03:00"
+   "adres": "Cevizli Mahallesi, Yavuz Sokak, 12/1-C",
+   "bitis": "2026-12-13T09:00:00+03:00"
   },
   {
-   "sicil": 13827,
-   "ad": "DENİZ ECZANESİ",
-   "tel": "2163981363",
+   "sicil": 10420,
+   "ad": "GÖKMEN ECZANESİ",
+   "tel": "2167664505",
    "ilce": "Sultanbeyli",
-   "adres": "Hasanpaşa Mahallesi, Fatih Bulvarı, 3/B",
-   "bitis": "2026-12-12T09:00:00+03:00"
+   "adres": "Battalgazi Mahallesi, Karadeniz Caddesi, 6/B",
+   "bitis": "2026-12-13T09:00:00+03:00"
   },
   {
-   "sicil": 12969,
-   "ad": "SERRA ECZANESİ",
-   "tel": "5396508611",
+   "sicil": 13475,
+   "ad": "PAPATYA ECZANESİ",
+   "tel": "5333430625",
    "ilce": "Sultanbeyli",
-   "adres": "Abdurrahmangazi Mahallesi, Bosna Bulvarı, 14/C",
-   "bitis": "2026-12-12T09:00:00+03:00"
+   "adres": "Ahmet Yesevi Mahallesi, Mücahit Caddesi, 53/1",
+   "bitis": "2026-12-13T09:00:00+03:00"
   },
   {
-   "sicil": 15736,
-   "ad": "YORULMAZ ECZANESİ",
-   "tel": "2165929255",
+   "sicil": 14208,
+   "ad": "ŞAHİN ECZANESİ",
+   "tel": "2162085288",
    "ilce": "Sultanbeyli",
-   "adres": "Adil Mahallesi, Yaren Sokak, 3/A",
-   "bitis": "2026-12-12T09:00:00+03:00"
+   "adres": "Fatih Mahallesi, Şalgamlı Caddesi, 91A",
+   "bitis": "2026-12-13T09:00:00+03:00"
   }
  ]
 }

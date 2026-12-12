@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 56226,
-      "ad": "DENİZ ECZANESİ",
-      "tel": "2163981363",
-      "adres": "Hasanpaşa Mah. Fatih Bulv. No:3/B"
+      "id": 56395,
+      "ad": "GÖKMEN ECZANESİ",
+      "tel": "2167664505",
+      "adres": "Battalgazi Mah. Karadeniz Cad. No:6/B"
     },
     {
-      "id": 47368,
-      "ad": "SERRA ECZANESİ",
-      "tel": "5396508611",
-      "adres": "Abdurrahman Gazi Mah. Bosna Blv. No:14/C"
+      "id": 51514,
+      "ad": "PAPATYA ECZANESİ",
+      "tel": "5333430625",
+      "adres": "Ahmet Yesevi Mah. Mücahit Cad., 53/1"
     },
     {
-      "id": 52547,
-      "ad": "YORULMAZ ECZANESİ",
-      "tel": "2165929255",
-      "adres": "Adil Mah. Yaren Sok. No:3/A Sultanbeyli"
+      "id": 58470,
+      "ad": "ŞAHİN ECZANESİ",
+      "tel": "2162085288",
+      "adres": "Fatih Mah. Şalgamlı Cad. No:91A"
     }
   ]
 }
