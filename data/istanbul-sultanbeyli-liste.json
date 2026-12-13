@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 56395,
-      "ad": "GÖKMEN ECZANESİ",
-      "tel": "2167664505",
-      "adres": "Battalgazi Mah. Karadeniz Cad. No:6/B"
+      "id": 40881,
+      "ad": "İSTANBUL ECZANESİ",
+      "tel": "5459609090",
+      "adres": "Yavuz Selim Mah. Eyyubi Cad., 172A"
     },
     {
-      "id": 51514,
-      "ad": "PAPATYA ECZANESİ",
-      "tel": "5333430625",
-      "adres": "Ahmet Yesevi Mah. Mücahit Cad., 53/1"
+      "id": 58948,
+      "ad": "SEDA ECZANESİ",
+      "tel": "2165924517",
+      "adres": "Mimar Sinan Mah. Mimar Sinan Cad. No:45/C"
     },
     {
-      "id": 58470,
-      "ad": "ŞAHİN ECZANESİ",
-      "tel": "2162085288",
-      "adres": "Fatih Mah. Şalgamlı Cad. No:91A"
+      "id": 59271,
+      "ad": "YILMAZ ECZANESİ",
+      "tel": "2163980930",
+      "adres": "Abdurrahmangazi Mah.,Ferah Cad. No:96"
     }
   ]
 }

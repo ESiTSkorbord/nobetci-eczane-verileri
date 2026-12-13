@@ -1,22 +1,28 @@
 {
   "eczaneler": [
     {
-      "id": 50947,
-      "ad": "EMİN ECZANESİ",
-      "tel": "2163763589",
-      "adres": "Esenkent Mah. Kanipaşa Cad. No:25/A Maltepe"
+      "id": 57375,
+      "ad": "CANKATAR ECZANESİ",
+      "tel": "5436405295",
+      "adres": "Zümrütevler Mah. Cansev Sok. No:111/B-10"
     },
     {
-      "id": 57763,
-      "ad": "İNCİR ECZANESİ",
-      "tel": "2165194041",
-      "adres": "Altıntepe Mah. Bağdat Cad. No:80G"
+      "id": 56863,
+      "ad": "ÖRS ECZANESİ",
+      "tel": "2164170239",
+      "adres": "Çınar Mah. Kadir Has Cad. No:28/B"
     },
     {
-      "id": 47375,
-      "ad": "NİLÜFER ECZANESİ",
-      "tel": "2163830017",
-      "adres": "Cevizli Mah. Bağdat Cad. Yavuz Sk. No:12/1-C"
+      "id": 37623,
+      "ad": "SEREN ECZANESİ",
+      "tel": "2163710809",
+      "adres": "Cevizli Mah. Bağdat Cad. No:541/C"
+    },
+    {
+      "id": 56282,
+      "ad": "YEDİTEPE ECZANESİ",
+      "tel": "2163521674",
+      "adres": "Altayçeşme Mah. Atatürk Cad. No:83"
     }
   ]
 }
