@@ -1,95 +1,95 @@
 {
- "zaman": "2026-12-14 08:01",
+ "zaman": "2026-12-14 09:02",
  "adet": 11,
- "gecerli_kadar": "2026-12-14T09:00:00+03:00",
+ "gecerli_kadar": "2026-12-15T09:00:00+03:00",
  "eczaneler": [
   {
-   "sicil": 15119,
-   "ad": "DEYYAROĞLU ECZANESİ",
-   "tel": "2166710988",
+   "sicil": 12258,
+   "ad": "DEMİRCİOĞLU ECZANESİ",
+   "tel": "2164885073",
    "ilce": "Kartal",
-   "adres": "Çarşı Mahallesi, Yakakent Caddesi, 15-A",
-   "bitis": "2026-12-14T09:00:00+03:00"
+   "adres": "Atalar Mahallesi, Üsküdar Caddesi, 152/A",
+   "bitis": "2026-12-15T09:00:00+03:00"
   },
   {
-   "sicil": 10585,
-   "ad": "GÜMÜŞPINAR ECZANESİ",
-   "tel": "2166719444",
+   "sicil": 9854,
+   "ad": "ERBAŞ ECZANESİ",
+   "tel": "5442428488",
    "ilce": "Kartal",
-   "adres": "Gümüşpınar Mahallesi, Defneli Caddesi, 10/1",
-   "bitis": "2026-12-14T09:00:00+03:00"
+   "adres": "Uğur Mumcu Mahallesi, Şeyh Şamil Caddesi, 40/D",
+   "bitis": "2026-12-15T09:00:00+03:00"
   },
   {
-   "sicil": 8716,
-   "ad": "GÜNDOĞDU ECZANESİ",
-   "tel": "2164418266",
+   "sicil": 9469,
+   "ad": "KARTAL PLUS ECZANESİ",
+   "tel": "2162250891",
    "ilce": "Kartal",
-   "adres": "Cevizli Mahallesi, Mustafa Kemal Caddesi, 26/D",
-   "bitis": "2026-12-14T09:00:00+03:00"
+   "adres": "Orta Mahallesi, Yalnız Selvi Caddesi, 21A",
+   "bitis": "2026-12-15T09:00:00+03:00"
   },
   {
-   "sicil": 13041,
-   "ad": "ZEYNEPNUR ECZANESİ",
-   "tel": "2163062725",
+   "sicil": 11856,
+   "ad": "SACİDE ECZANESİ",
+   "tel": "2165042453",
    "ilce": "Kartal",
-   "adres": "Karlıktepe Mahallesi, Tecerdağı Caddesi, 2A",
-   "bitis": "2026-12-14T09:00:00+03:00"
+   "adres": "Karlıktepe Mahallesi, Soğanlık Caddesi, No:34/A",
+   "bitis": "2026-12-15T09:00:00+03:00"
   },
   {
-   "sicil": 15342,
-   "ad": "CANKATAR ECZANESİ",
-   "tel": "5436405295",
+   "sicil": 15764,
+   "ad": "ASLAN ECZANESİ",
+   "tel": "2163830968",
    "ilce": "Maltepe",
-   "adres": "Zümrütevler Mahallesi, Cansev Sokak, 111/B-10",
-   "bitis": "2026-12-14T09:00:00+03:00"
+   "adres": "Cevizli Mahallesi, Toros Caddesi, 65/A-B",
+   "bitis": "2026-12-15T09:00:00+03:00"
   },
   {
-   "sicil": 15552,
-   "ad": "ÖRS ECZANESİ",
-   "tel": "2164170239",
+   "sicil": 15332,
+   "ad": "ÇAĞRI ECZANESİ",
+   "tel": "2165777041",
    "ilce": "Maltepe",
-   "adres": "Çınar Mahallesi, Kadir Has Caddesi, 28/B",
-   "bitis": "2026-12-14T09:00:00+03:00"
+   "adres": "Fındıklı Mahallesi, Gazi Mustafa Kemal Caddesi, No:30B",
+   "bitis": "2026-12-15T09:00:00+03:00"
   },
   {
-   "sicil": 12040,
-   "ad": "SEREN ECZANESİ",
-   "tel": "2163710809",
+   "sicil": 10138,
+   "ad": "FATOŞ KÜÇÜKYALI ECZANESİ",
+   "tel": "2163888858",
    "ilce": "Maltepe",
-   "adres": "Cevizli Mahallesi, Bağdat Caddesi, 541C",
-   "bitis": "2026-12-14T09:00:00+03:00"
+   "adres": "Küçükyalı Merkez Mahallesi, Rüştü Sarp Caddesi, 2G",
+   "bitis": "2026-12-15T09:00:00+03:00"
   },
   {
-   "sicil": 14341,
-   "ad": "YEDİTEPE ECZANESİ",
-   "tel": "2163521674",
+   "sicil": 9686,
+   "ad": "YELKEN ECZANESİ",
+   "tel": "2164213666",
    "ilce": "Maltepe",
-   "adres": "Altayçeşme Mahallesi, Atatürk Caddesi, 83B",
-   "bitis": "2026-12-14T09:00:00+03:00"
+   "adres": "Başıbüyük Mahallesi, Başıbüyük Caddesi, 10A",
+   "bitis": "2026-12-15T09:00:00+03:00"
   },
   {
-   "sicil": 11684,
-   "ad": "İSTANBUL ECZANESİ",
-   "tel": "5459609090",
+   "sicil": 13151,
+   "ad": "AHISKALI ECZANESİ",
+   "tel": "2164190025",
    "ilce": "Sultanbeyli",
-   "adres": "Yavuz Selim Mahallesi, Eyyubi Caddesi, 172A",
-   "bitis": "2026-12-14T09:00:00+03:00"
+   "adres": "Mehmet Akif Mahallesi, Erdoğan Caddesi, 2/A",
+   "bitis": "2026-12-15T09:00:00+03:00"
   },
   {
-   "sicil": 16918,
-   "ad": "SEDA ECZANESİ",
-   "tel": "2165924517",
+   "sicil": 10528,
+   "ad": "ÇİĞDEM ECZANESİ",
+   "tel": "2165922930",
    "ilce": "Sultanbeyli",
-   "adres": "Mimar Sinan Mahallesi, Mimar Sinan Caddesi, NO:45/C",
-   "bitis": "2026-12-14T09:00:00+03:00"
+   "adres": "Ahmet Yesevi Mahallesi, Yörük Sokak, 32",
+   "bitis": "2026-12-15T09:00:00+03:00"
   },
   {
-   "sicil": 17918,
-   "ad": "YILMAZ ECZANESİ",
-   "tel": "2163980930",
+   "sicil": 6021,
+   "ad": "YENİ BURÇİN ECZANESİ",
+   "tel": "2164965717",
    "ilce": "Sultanbeyli",
-   "adres": "Abdurrahmangazi Mahallesi, Ferah Caddesi, 96/1",
-   "bitis": "2026-12-14T09:00:00+03:00"
+   "adres": "Hasanpaşa Mahallesi, Dumlupınar Caddesi, 4/B",
+   "bitis": "2026-12-15T09:00:00+03:00"
   }
  ]
 }

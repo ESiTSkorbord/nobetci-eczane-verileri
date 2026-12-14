@@ -1,28 +1,28 @@
 {
   "eczaneler": [
     {
-      "id": 57375,
-      "ad": "CANKATAR ECZANESİ",
-      "tel": "5436405295",
-      "adres": "Zümrütevler Mah. Cansev Sok. No:111/B-10"
+      "id": 55780,
+      "ad": "ASLAN ECZANESİ",
+      "tel": "2163830968",
+      "adres": "Cevizli Mah. Toros Cad. No:65/A-B"
     },
     {
-      "id": 56863,
-      "ad": "ÖRS ECZANESİ",
-      "tel": "2164170239",
-      "adres": "Çınar Mah. Kadir Has Cad. No:28/B"
+      "id": 59923,
+      "ad": "ÇAĞRI ECZANESİ",
+      "tel": "2165777041",
+      "adres": "Fındıklı Mah.,Gazi Mustafa Kemal Cad. No:30B"
     },
     {
-      "id": 37623,
-      "ad": "SEREN ECZANESİ",
-      "tel": "2163710809",
-      "adres": "Cevizli Mah. Bağdat Cad. No:541/C"
+      "id": 8010138,
+      "ad": "FATOŞ KÜÇÜKYALI ECZANESİ",
+      "tel": "2163888858",
+      "adres": "Küçükyalı Merkez Mah., Rüştü Sarp Cad., 2G"
     },
     {
-      "id": 56282,
-      "ad": "YEDİTEPE ECZANESİ",
-      "tel": "2163521674",
-      "adres": "Altayçeşme Mah. Atatürk Cad. No:83"
+      "id": 41489,
+      "ad": "YELKEN ECZANESİ",
+      "tel": "2164213666",
+      "adres": "Başıbüyük Mah. Başıbüyük Cad., 10A"
     }
   ]
 }
