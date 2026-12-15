@@ -1,28 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 55780,
-      "ad": "ASLAN ECZANESİ",
-      "tel": "2163830968",
-      "adres": "Cevizli Mah. Toros Cad. No:65/A-B"
+      "id": 61235,
+      "ad": "GÜNCE ECZANESİ",
+      "tel": "2163662296",
+      "adres": "Küçükyalı Merkez Mah. Bağdat Cad. No:104/B"
     },
     {
-      "id": 59923,
-      "ad": "ÇAĞRI ECZANESİ",
-      "tel": "2165777041",
-      "adres": "Fındıklı Mah.,Gazi Mustafa Kemal Cad. No:30B"
+      "id": 15729,
+      "ad": "ORHANGAZİ ECZANESİ",
+      "tel": "2163718426",
+      "adres": "ORHANGAZI CAD.NO.12 MALTEPE/ISTANBUL"
     },
     {
-      "id": 8010138,
-      "ad": "FATOŞ KÜÇÜKYALI ECZANESİ",
-      "tel": "2163888858",
-      "adres": "Küçükyalı Merkez Mah., Rüştü Sarp Cad., 2G"
-    },
-    {
-      "id": 41489,
-      "ad": "YELKEN ECZANESİ",
-      "tel": "2164213666",
-      "adres": "Başıbüyük Mah. Başıbüyük Cad., 10A"
+      "id": 15684,
+      "ad": "SEMA ECZANESİ",
+      "tel": "2163990834",
+      "adres": "ZÜMRÜTEVLER MAH. GÜL CAD. NO:30/B MALTEPE"
     }
   ]
 }

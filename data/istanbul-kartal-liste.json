@@ -1,28 +1,34 @@
 {
   "eczaneler": [
     {
-      "id": 39288,
-      "ad": "DEMİRCİOĞLU ECZANESİ",
-      "tel": "2164885073",
-      "adres": "ATALAR MAH. ÜSKÜDAR CAD. NO:152/A"
+      "id": 39341,
+      "ad": "AZRA ECZANESİ",
+      "tel": "2164751700",
+      "adres": "Uğur Mumcu Mah. Yunus Emre Cad., 33A"
     },
     {
-      "id": 13352,
-      "ad": "ERBAŞ ECZANESİ",
-      "tel": "5442428488",
-      "adres": "Uğur Mumcu Mahallesi, Şeyh Şamil Caddesi, No:40/D"
+      "id": 62756,
+      "ad": "PAPATYA ECZANESİ",
+      "tel": "2167551415",
+      "adres": "Petroliş Mah.,Nirengi Sk.,No:11/A"
     },
     {
-      "id": 37660,
-      "ad": "KARTAL PLUS ECZANESİ",
-      "tel": "2162250891",
-      "adres": "Orta Mah. Yalnız Selvi Cad., 21A"
+      "id": 13333,
+      "ad": "SAADET ECZANESİ",
+      "tel": "2164519068",
+      "adres": "ATATÜRK CAD. NO:30/1 SOGANLIK"
     },
     {
-      "id": 61548,
-      "ad": "SACİDE ECZANESİ",
-      "tel": "2165042453",
-      "adres": "Karlıktepe Mah.,Soğanlık Cad.,No:34/A"
+      "id": 13392,
+      "ad": "SAİDE ECZANESİ",
+      "tel": "2164731425",
+      "adres": "TOPSELVI MH. GENÇ SK. NO:29/A"
+    },
+    {
+      "id": 56612,
+      "ad": "ZEHRA IŞIK ECZANESİ",
+      "tel": "2163059080",
+      "adres": "Cevizli Mah. Mustafa Kemal Cad. No:42/A"
     }
   ]
 }
