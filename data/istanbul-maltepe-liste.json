@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 61235,
-      "ad": "GÜNCE ECZANESİ",
-      "tel": "2163662296",
-      "adres": "Küçükyalı Merkez Mah. Bağdat Cad. No:104/B"
+      "id": 38053,
+      "ad": "NEFES ECZANESİ",
+      "tel": "2164570464",
+      "adres": "Cevizli Mah. Toros Cad. No:3/B"
     },
     {
-      "id": 15729,
-      "ad": "ORHANGAZİ ECZANESİ",
-      "tel": "2163718426",
-      "adres": "ORHANGAZI CAD.NO.12 MALTEPE/ISTANBUL"
+      "id": 46639,
+      "ad": "NİDA ECZANESİ",
+      "tel": "2164176432",
+      "adres": "ÇINAR MAH. KADİR HAS CAD. NO:40/A"
     },
     {
-      "id": 15684,
-      "ad": "SEMA ECZANESİ",
-      "tel": "2163990834",
-      "adres": "ZÜMRÜTEVLER MAH. GÜL CAD. NO:30/B MALTEPE"
+      "id": 64986,
+      "ad": "YENİ ŞİFA ECZANESİ",
+      "tel": "2163993436",
+      "adres": "Zümrütevler Mah., Karaca Cad., 27-33/A"
     }
   ]
 }

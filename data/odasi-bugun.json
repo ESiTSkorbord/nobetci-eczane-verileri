@@ -1,95 +1,87 @@
 {
- "zaman": "2026-12-16 08:02",
- "adet": 11,
- "gecerli_kadar": "2026-12-16T09:00:00+03:00",
+ "zaman": "2026-12-16 09:01",
+ "adet": 10,
+ "gecerli_kadar": "2026-12-17T09:00:00+03:00",
  "eczaneler": [
   {
-   "sicil": 6827,
-   "ad": "AZRA ECZANESİ",
-   "tel": "2164751700",
+   "sicil": 17818,
+   "ad": "EZGİ ECZANESİ",
+   "tel": "2167558588",
    "ilce": "Kartal",
-   "adres": "Uğur Mumcu Mahallesi, Yunus Emre Caddesi, 33A",
-   "bitis": "2026-12-16T09:00:00+03:00"
+   "adres": "Petroliş Mahallesi, Üsküdar Caddesi, 53/C",
+   "bitis": "2026-12-17T09:00:00+03:00"
   },
   {
-   "sicil": 17831,
-   "ad": "PAPATYA ECZANESİ",
-   "tel": "2167551415",
+   "sicil": 9671,
+   "ad": "MAXİMUM ECZANESİ",
+   "tel": "2165172118",
    "ilce": "Kartal",
-   "adres": "Petroliş Mahallesi, Nirengi Sokak, No:11/A",
-   "bitis": "2026-12-16T09:00:00+03:00"
+   "adres": "Orhantepe Mahallesi, Üsküdar Caddesi, 145D",
+   "bitis": "2026-12-17T09:00:00+03:00"
   },
   {
-   "sicil": 6275,
-   "ad": "SAADET ECZANESİ",
-   "tel": "2164519068",
+   "sicil": 13060,
+   "ad": "POLEN ECZANESİ",
+   "tel": "2164883266",
    "ilce": "Kartal",
-   "adres": "Soğanlık Yeni Mahallesi, Atatürk Caddesi, 30/A",
-   "bitis": "2026-12-16T09:00:00+03:00"
+   "adres": "Hürriyet Mahallesi, Olimpiyat Caddesi, No:67F",
+   "bitis": "2026-12-17T09:00:00+03:00"
   },
   {
-   "sicil": 10793,
-   "ad": "SAİDE ECZANESİ",
-   "tel": "2164731425",
+   "sicil": 12168,
+   "ad": "SOĞANLIK ECZANESİ",
+   "tel": "2163098920",
    "ilce": "Kartal",
-   "adres": "Topselvi Mahallesi, Genç Sokak, 13-A",
-   "bitis": "2026-12-16T09:00:00+03:00"
+   "adres": "Orta Mahallesi, Vezirköprü Caddesi, 7",
+   "bitis": "2026-12-17T09:00:00+03:00"
   },
   {
-   "sicil": 15593,
-   "ad": "ZEHRA IŞIK ECZANESİ",
-   "tel": "2163059080",
-   "ilce": "Kartal",
-   "adres": "Cevizli Mahallesi, Mustafa Kemal Caddesi, 42/A",
-   "bitis": "2026-12-16T09:00:00+03:00"
-  },
-  {
-   "sicil": 15337,
-   "ad": "GÜNCE ECZANESİ",
-   "tel": "2163662296",
+   "sicil": 8544,
+   "ad": "NEFES ECZANESİ",
+   "tel": "2164570464",
    "ilce": "Maltepe",
-   "adres": "Küçükyalı Merkez Mahallesi, Bağdat Caddesi, 104/B",
-   "bitis": "2026-12-16T09:00:00+03:00"
+   "adres": "Cevizli Mahallesi, Toros Caddesi, 3/B",
+   "bitis": "2026-12-17T09:00:00+03:00"
   },
   {
-   "sicil": 6456,
-   "ad": "ORHANGAZİ ECZANESİ",
-   "tel": "2163718426",
+   "sicil": 13688,
+   "ad": "NİDA ECZANESİ",
+   "tel": "2164176432",
    "ilce": "Maltepe",
-   "adres": "Cevizli Mahallesi, Orhan Gazi Caddesi, 12",
-   "bitis": "2026-12-16T09:00:00+03:00"
+   "adres": "Çınar Mahallesi, Kadir Has Caddesi, 40/A",
+   "bitis": "2026-12-17T09:00:00+03:00"
   },
   {
-   "sicil": 5252,
-   "ad": "SEMA ECZANESİ",
-   "tel": "2163990834",
+   "sicil": 15245,
+   "ad": "YENİ ŞİFA ECZANESİ",
+   "tel": "2163993436",
    "ilce": "Maltepe",
-   "adres": "Zümrütevler Mahallesi, Gül Caddesi, 30/2",
-   "bitis": "2026-12-16T09:00:00+03:00"
+   "adres": "Zümrütevler Mahallesi, Karaca Caddesi, 27-33/A",
+   "bitis": "2026-12-17T09:00:00+03:00"
   },
   {
-   "sicil": 15436,
-   "ad": "BULVAR ECZANESİ",
-   "tel": "2162085951",
+   "sicil": 12293,
+   "ad": "ATLAS PLUS ECZANESİ",
+   "tel": "5052392544",
    "ilce": "Sultanbeyli",
-   "adres": "Ahmet Yesevi Mahallesi, Abbas Medeni Sokak, 17/A",
-   "bitis": "2026-12-16T09:00:00+03:00"
+   "adres": "Abdurrahmangazi Mahallesi, Fatih Bulvarı, 67/ZK-17ZK17A",
+   "bitis": "2026-12-17T09:00:00+03:00"
   },
   {
-   "sicil": 8885,
-   "ad": "EREN ECZANESİ",
-   "tel": "2163984027",
+   "sicil": 14173,
+   "ad": "MİNE ECZANESİ",
+   "tel": "2165920050",
    "ilce": "Sultanbeyli",
-   "adres": "Abdurrahmangazi Mahallesi, Balmumu Sokak, 11/B",
-   "bitis": "2026-12-16T09:00:00+03:00"
+   "adres": "Adil Mahallesi, Yelkenci Sokak, 6A",
+   "bitis": "2026-12-17T09:00:00+03:00"
   },
   {
-   "sicil": 10042,
-   "ad": "TÜRKELİ ECZANESİ",
-   "tel": "2163983456",
+   "sicil": 18186,
+   "ad": "PINAR ECZANESİ",
+   "tel": "2165153144",
    "ilce": "Sultanbeyli",
-   "adres": "Ahmet Yesevi Mahallesi, Fatih Bulvarı, 197/B",
-   "bitis": "2026-12-16T09:00:00+03:00"
+   "adres": "Adil Mahallesi, Bosna Bulvarı, 33-35C",
+   "bitis": "2026-12-17T09:00:00+03:00"
   }
  ]
 }

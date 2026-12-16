@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 50625,
-      "ad": "BULVAR ECZANESİ",
-      "tel": "2162085951",
-      "adres": "Ahmet Yesevi Mah. Abbas Medeni Sk. No:17/A"
+      "id": 39115,
+      "ad": "ATLAS PLUS ECZANESİ",
+      "tel": "5052392544",
+      "adres": "ABDURRAHMANGAZİ MAH. FATİH BLV. NO:67/ZK-ZK17A"
     },
     {
-      "id": 52486,
-      "ad": "EREN ECZANESİ",
-      "tel": "2163984027",
-      "adres": "ABDURRAHMAN GAZİ MAH. BALMUMU SOK. NO:11/B"
+      "id": 55175,
+      "ad": "MİNE ECZANESİ",
+      "tel": "2165920050",
+      "adres": "Adil Mah. Yelkenci Sok. No:6A"
     },
     {
-      "id": 40379,
-      "ad": "TÜRKELİ ECZANESİ",
-      "tel": "2163983456",
-      "adres": "Ahmet Yesevi Mah. Fatih Blv., 197/B"
+      "id": 60212,
+      "ad": "PINAR ECZANESİ",
+      "tel": "2165153144",
+      "adres": "Adil Mah. Bosna Blv. No:33-35C"
     }
   ]
 }
