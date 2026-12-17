@@ -1,28 +1,28 @@
 {
   "eczaneler": [
     {
-      "id": 62365,
-      "ad": "EZGİ ECZANESİ",
-      "tel": "2167558588",
-      "adres": "Petroliş Mah. Üsküdar Cad. No:53/C"
+      "id": 40461,
+      "ad": "DEMİR ECZANESİ",
+      "tel": "2163749464",
+      "adres": "Atalar Mah. Doğu Cad. No:68B"
     },
     {
-      "id": 42088,
-      "ad": "MAXİMUM ECZANESİ",
-      "tel": "2165172118",
-      "adres": "ORHANTEPE MAH. ÜSKÜDAR CAD. NO:145D"
+      "id": 61932,
+      "ad": "FEYZA ECZANESİ",
+      "tel": "5513415893",
+      "adres": "Esentepe Mah.,Toros Cad., No:44/A"
     },
     {
-      "id": 64905,
-      "ad": "POLEN ECZANESİ",
-      "tel": "2164883266",
-      "adres": "Hürriyet Mah., Olimpiyat Cad., No:67F"
+      "id": 13330,
+      "ad": "HÜRRİYET ECZANESİ",
+      "tel": "2164520042",
+      "adres": "HÜRRIYET MAH. ABDI IPEKÇI CAD. NO:50/B"
     },
     {
-      "id": 38227,
-      "ad": "SOĞANLIK ECZANESİ",
-      "tel": "2163098920",
-      "adres": "ORTA MAH. VEZİRKÖPRÜ CAD. ZEMİN KAT NO:7"
+      "id": 51869,
+      "ad": "TURKUAZ ECZANESİ",
+      "tel": "2163770778",
+      "adres": "Gümüşpınar Mah. Atatürk Cad., 107/B 34880 Kartal/İstanbul"
     }
   ]
 }

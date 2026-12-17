@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 39115,
-      "ad": "ATLAS PLUS ECZANESİ",
-      "tel": "5052392544",
-      "adres": "ABDURRAHMANGAZİ MAH. FATİH BLV. NO:67/ZK-ZK17A"
+      "id": 45324,
+      "ad": "HİLAL ECZANESİ",
+      "tel": "2165929225",
+      "adres": "Adil Mah. Vahdet Cad. Pelit Sok. No:32/A"
     },
     {
-      "id": 55175,
-      "ad": "MİNE ECZANESİ",
-      "tel": "2165920050",
-      "adres": "Adil Mah. Yelkenci Sok. No:6A"
+      "id": 50563,
+      "ad": "MANOLYA ECZANESİ",
+      "tel": "5521593034",
+      "adres": "Fatih Mah. Şalgamlı Cad. No:118C"
     },
     {
-      "id": 60212,
-      "ad": "PINAR ECZANESİ",
-      "tel": "2165153144",
-      "adres": "Adil Mah. Bosna Blv. No:33-35C"
+      "id": 56306,
+      "ad": "PERA ECZANESİ",
+      "tel": "2167550102",
+      "adres": "Mimar Sinan Mah. Selçukhan Cad. No:267A"
     }
   ]
 }
