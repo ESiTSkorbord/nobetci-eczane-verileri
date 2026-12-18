@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 45324,
-      "ad": "HİLAL ECZANESİ",
-      "tel": "2165929225",
-      "adres": "Adil Mah. Vahdet Cad. Pelit Sok. No:32/A"
+      "id": 55172,
+      "ad": "CEYDA ECZANESİ",
+      "tel": "5056919234",
+      "adres": "Yavuz Selim Mah. Akçay Sok. No:14/A"
     },
     {
-      "id": 50563,
-      "ad": "MANOLYA ECZANESİ",
-      "tel": "5521593034",
-      "adres": "Fatih Mah. Şalgamlı Cad. No:118C"
+      "id": 15856,
+      "ad": "HALE ECZANESİ",
+      "tel": "2165929096",
+      "adres": "AHMET YESEVI MH.MÜCAHIT CD.NO:51"
     },
     {
-      "id": 56306,
-      "ad": "PERA ECZANESİ",
-      "tel": "2167550102",
-      "adres": "Mimar Sinan Mah. Selçukhan Cad. No:267A"
+      "id": 64859,
+      "ad": "LEVENT ECZANESİ",
+      "tel": "5523080425",
+      "adres": "Akşemsettin Mah.,Petrol Yolu Cad., No:457/A"
     }
   ]
 }

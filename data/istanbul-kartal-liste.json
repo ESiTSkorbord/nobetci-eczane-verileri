@@ -1,28 +1,28 @@
 {
   "eczaneler": [
     {
-      "id": 40461,
-      "ad": "DEMİR ECZANESİ",
-      "tel": "2163749464",
-      "adres": "Atalar Mah. Doğu Cad. No:68B"
+      "id": 41653,
+      "ad": "ADA ECZANESİ",
+      "tel": "2163771122",
+      "adres": "Soğanlık Yeni Mah. Mimar Sinan Cad. No:40A"
     },
     {
-      "id": 61932,
-      "ad": "FEYZA ECZANESİ",
-      "tel": "5513415893",
-      "adres": "Esentepe Mah.,Toros Cad., No:44/A"
+      "id": 66643,
+      "ad": "ADALET SAĞLIK ECZANESİ",
+      "tel": "5058252730",
+      "adres": "Cevizli Mah.,Mustafa Kemal Cad., No:58/A"
     },
     {
-      "id": 13330,
-      "ad": "HÜRRİYET ECZANESİ",
-      "tel": "2164520042",
-      "adres": "HÜRRIYET MAH. ABDI IPEKÇI CAD. NO:50/B"
+      "id": 44500,
+      "ad": "HANNE ECZANESİ",
+      "tel": "2166726064",
+      "adres": "Hürriyet Mah. Peker Sk., 33"
     },
     {
-      "id": 51869,
-      "ad": "TURKUAZ ECZANESİ",
-      "tel": "2163770778",
-      "adres": "Gümüşpınar Mah. Atatürk Cad., 107/B 34880 Kartal/İstanbul"
+      "id": 13297,
+      "ad": "YENİ MESUT ECZANESİ",
+      "tel": "2163743004",
+      "adres": "ÜSKÜDAR CAD. AS IS MERKEZI NO:27/C"
     }
   ]
 }
