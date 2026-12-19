@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 55172,
-      "ad": "CEYDA ECZANESİ",
-      "tel": "5056919234",
-      "adres": "Yavuz Selim Mah. Akçay Sok. No:14/A"
+      "id": 40166,
+      "ad": "MERKEZ SİNAN ECZANESİ",
+      "tel": "2165739037",
+      "adres": "MALAZGIRT CAD.ARDAHAN SOK.NO:2/B"
     },
     {
-      "id": 15856,
-      "ad": "HALE ECZANESİ",
-      "tel": "2165929096",
-      "adres": "AHMET YESEVI MH.MÜCAHIT CD.NO:51"
+      "id": 63761,
+      "ad": "MİSAK ECZANESİ",
+      "tel": "5016598990",
+      "adres": "Turgutreis Mah. Hafız İbrahim Sk., No: 17/A"
     },
     {
-      "id": 64859,
-      "ad": "LEVENT ECZANESİ",
-      "tel": "5523080425",
-      "adres": "Akşemsettin Mah.,Petrol Yolu Cad., No:457/A"
+      "id": 57520,
+      "ad": "ÖNLER ECZANESİ",
+      "tel": "2164962121",
+      "adres": "Mehmet Akif Mah. Şen Cad. No:82"
     }
   ]
 }

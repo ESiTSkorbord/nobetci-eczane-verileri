@@ -1,87 +1,87 @@
 {
- "zaman": "2026-12-19 08:01",
+ "zaman": "2026-12-19 09:01",
  "adet": 10,
- "gecerli_kadar": "2026-12-19T09:00:00+03:00",
+ "gecerli_kadar": "2026-12-20T09:00:00+03:00",
  "eczaneler": [
   {
-   "sicil": 12756,
-   "ad": "ADA ECZANESİ",
-   "tel": "2163771122",
+   "sicil": 10675,
+   "ad": "ANATOLİUM ECZANESİ",
+   "tel": "2164515151",
    "ilce": "Kartal",
-   "adres": "Soğanlık Yeni Mahallesi, Mimar Sinan Caddesi, 40A",
-   "bitis": "2026-12-19T09:00:00+03:00"
+   "adres": "Soğanlık Yeni Mahallesi, Soğanlık E-5 Yanyol Caddesi, 72/185",
+   "bitis": "2026-12-20T09:00:00+03:00"
   },
   {
-   "sicil": 16510,
-   "ad": "ADALET SAĞLIK ECZANESİ",
-   "tel": "5058252730",
+   "sicil": 6832,
+   "ad": "DERİN ECZANESİ",
+   "tel": "2163091945",
    "ilce": "Kartal",
-   "adres": "Cevizli Mahallesi, Mustafa Kemal Caddesi, No:58/A",
-   "bitis": "2026-12-19T09:00:00+03:00"
+   "adres": "Hürriyet Mahallesi, Peker Sokak, 36A",
+   "bitis": "2026-12-20T09:00:00+03:00"
   },
   {
-   "sicil": 10857,
-   "ad": "HANNE ECZANESİ",
-   "tel": "2166726064",
+   "sicil": 16454,
+   "ad": "KORDONBOYU ECZANESİ",
+   "tel": "2163532540",
    "ilce": "Kartal",
-   "adres": "Hürriyet Mahallesi, Peker Sokak, 33",
-   "bitis": "2026-12-19T09:00:00+03:00"
+   "adres": "Kordonboyu Mahallesi, Ankara Caddesi, 59B",
+   "bitis": "2026-12-20T09:00:00+03:00"
   },
   {
-   "sicil": 6646,
-   "ad": "YENİ MESUT ECZANESİ",
-   "tel": "2163743004",
+   "sicil": 14625,
+   "ad": "PELİN DOĞAN ECZANESİ",
+   "tel": "5059526275",
    "ilce": "Kartal",
-   "adres": "Petroliş Mahallesi, Üsküdar Caddesi, 27D",
-   "bitis": "2026-12-19T09:00:00+03:00"
+   "adres": "Cevizli Mahallesi, Köroğlu Caddesi, 3/A",
+   "bitis": "2026-12-20T09:00:00+03:00"
   },
   {
-   "sicil": 4629,
-   "ad": "FİDAN ECZANESİ",
-   "tel": "2163764699",
+   "sicil": 14725,
+   "ad": "GALİP ECZANESİ",
+   "tel": "2163764949",
    "ilce": "Maltepe",
-   "adres": "Esenkent Mahallesi, Kanipaşa Caddesi, 189/B",
-   "bitis": "2026-12-19T09:00:00+03:00"
+   "adres": "Gülsuyu Mahallesi, Eski Üsküdar Caddesi, 39/A",
+   "bitis": "2026-12-20T09:00:00+03:00"
   },
   {
-   "sicil": 11806,
-   "ad": "FUNDA COŞKUN ECZANESİ",
-   "tel": "2164174700",
+   "sicil": 11830,
+   "ad": "KERİM ECZANESİ",
+   "tel": "2164594934",
    "ilce": "Maltepe",
-   "adres": "Küçükyalı Merkez Mahallesi, Rüştü Sarp Caddesi, No:24-26 İç kapı No: 18",
-   "bitis": "2026-12-19T09:00:00+03:00"
+   "adres": "Altayçeşme Mahallesi, Nefer Sokak, 6/C",
+   "bitis": "2026-12-20T09:00:00+03:00"
   },
   {
-   "sicil": 16077,
-   "ad": "USLU ECZANESİ",
-   "tel": "2164595950",
+   "sicil": 4685,
+   "ad": "MERAY ECZANESİ",
+   "tel": "2163668093",
    "ilce": "Maltepe",
-   "adres": "Feyzullah Mahallesi, Şehit Hikmet Alp Caddesi, 38A",
-   "bitis": "2026-12-19T09:00:00+03:00"
+   "adres": "Altıntepe Mahallesi, Bahar Sokak, 7B",
+   "bitis": "2026-12-20T09:00:00+03:00"
   },
   {
-   "sicil": 16467,
-   "ad": "CEYDA ECZANESİ",
-   "tel": "5056919234",
+   "sicil": 9537,
+   "ad": "MERKEZ SİNAN ECZANESİ",
+   "tel": "2165739037",
    "ilce": "Sultanbeyli",
-   "adres": "Yavuz Selim Mahallesi, Akçay Sokak, 14/A",
-   "bitis": "2026-12-19T09:00:00+03:00"
+   "adres": "Turgutreis Mahallesi, Fatih Bulvarı, 304A",
+   "bitis": "2026-12-20T09:00:00+03:00"
   },
   {
-   "sicil": 9471,
-   "ad": "HALE ECZANESİ",
-   "tel": "2165929096",
+   "sicil": 17131,
+   "ad": "MİSAK ECZANESİ",
+   "tel": "5016598990",
    "ilce": "Sultanbeyli",
-   "adres": "Ahmet Yesevi Mahallesi, Mücahit Caddesi, 51",
-   "bitis": "2026-12-19T09:00:00+03:00"
+   "adres": "Turgutreis Mahallesi, Hafız İbrahim Sokak, No: 17/A",
+   "bitis": "2026-12-20T09:00:00+03:00"
   },
   {
-   "sicil": 12496,
-   "ad": "LEVENT ECZANESİ",
-   "tel": "5523080425",
+   "sicil": 15555,
+   "ad": "ÖNLER ECZANESİ",
+   "tel": "2164962121",
    "ilce": "Sultanbeyli",
-   "adres": "Akşemsettin Mahallesi, Petrol Yolu Caddesi, No:457/A",
-   "bitis": "2026-12-19T09:00:00+03:00"
+   "adres": "Mehmet Akif Mahallesi, Şen Caddesi, 63/A",
+   "bitis": "2026-12-20T09:00:00+03:00"
   }
  ]
 }
