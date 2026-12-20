@@ -7,6 +7,12 @@
       "adres": "Petrol İş Mah. Kızılay Bulv. No:21/C"
     },
     {
+      "id": 66842,
+      "ad": "ACAR ECZANESİ",
+      "tel": "2163773145",
+      "adres": "Hürriyet Mahallesi, Abdi İpekçi Caddesi, 46/B"
+    },
+    {
       "id": 41653,
       "ad": "ADA ECZANESİ",
       "tel": "2163771122",
@@ -131,6 +137,12 @@
       "ad": "CEMİL ECZANESI",
       "tel": "2163770848",
       "adres": "ORTA MAH. KAPTANIDERYA CAD. NO:40/B"
+    },
+    {
+      "id": 66758,
+      "ad": "CEVİZLİ DERMAN ECZANESİ",
+      "tel": "2163050473",
+      "adres": "Cevizli Mahallesi, Karabük Caddesi, 19/A"
     },
     {
       "id": 50127,
@@ -637,6 +649,12 @@
       "adres": "Orhantepe Mah. 30 Ağustos Cad. No:21/A"
     },
     {
+      "id": 66707,
+      "ad": "SEVGİ ECZANESİ",
+      "tel": "0",
+      "adres": "Petrol İş Mah. Kızılay Bulvarı No:79/B"
+    },
+    {
       "id": 13356,
       "ad": "SEÇIL ECZANESI",
       "tel": "2164880507",
@@ -719,6 +737,12 @@
       "ad": "YAKACIK ECZANESİ",
       "tel": "2163771376",
       "adres": "KARTAL CAD. NO:22 YAKACIK"
+    },
+    {
+      "id": 66667,
+      "ad": "YAKACIK ROYAL ECZANESİ",
+      "tel": "2164515020",
+      "adres": "Gümüşpınar Mahallesi, Atatürk Caddesi, No:133/A"
     },
     {
       "id": 28823,

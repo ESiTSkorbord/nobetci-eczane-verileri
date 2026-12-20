@@ -127,6 +127,12 @@
       "adres": "Hasanpaşa Mah. Fatih Bulv. No:3/B"
     },
     {
+      "id": 66821,
+      "ad": "DERMAN ECZANESİ",
+      "tel": "2165929848",
+      "adres": "Abdurrahmangazi Mahallesi,Lokmanhekim Sokak, No:13/A"
+    },
+    {
       "id": 19106,
       "ad": "DEVA",
       "tel": "2165923839",
@@ -518,7 +524,7 @@
     },
     {
       "id": 13973,
-      "ad": "YASEMIN",
+      "ad": "YASEMİN ECZANESİ",
       "tel": "2166690858",
       "adres": "MIMAR SINAN MAH.SELÇUKHAN CAD.NO:273 SULTANBEYLI"
     },

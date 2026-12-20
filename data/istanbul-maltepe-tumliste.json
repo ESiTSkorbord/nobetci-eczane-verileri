@@ -85,6 +85,18 @@
       "adres": "ATATÜRK CD.36/A MALTEPE"
     },
     {
+      "id": 66647,
+      "ad": "ARMONİ ECZANESİ",
+      "tel": "0",
+      "adres": "Altıntepe Mah. Cihadiye Cad. No:38/A"
+    },
+    {
+      "id": 66806,
+      "ad": "ARMONİ PLUS ECZANESİ",
+      "tel": "0",
+      "adres": "Küçükyalı Merkez Mah. Kılavuz Çayırı Cad. No:53"
+    },
+    {
       "id": 55780,
       "ad": "ASLAN ECZANESİ",
       "tel": "0",
@@ -119,6 +131,12 @@
       "ad": "AYGÜN ECZANESI",
       "tel": "2163241488",
       "adres": "KÜÇÜKYALI MAH. MEKTEP SOK.NO:18/A"
+    },
+    {
+      "id": 66754,
+      "ad": "AYNA ECZANESİ",
+      "tel": "2163527886",
+      "adres": "Bağlarbaşı Mahallesi, Cemal Bey Caddesi, 17/B"
     },
     {
       "id": 15661,
@@ -655,28 +673,28 @@
       "adres": "Fındıklı Mah. Fırat Sok. No:28/A Maltepe"
     },
     {
+      "id": 66649,
+      "ad": "KUBİLAY ECZANESİ",
+      "tel": "2163664476",
+      "adres": "Çınar Mah. Bağdat Cad. No:172/B"
+    },
+    {
       "id": 15605,
       "ad": "KUL ECZANESI",
       "tel": "2163058454",
       "adres": "ATATÜRK CAD.NO.27/1 ZÜMRÜTEVLER/MALTEPE"
     },
     {
-      "id": 15645,
-      "ad": "KÜÇÜKYALI",
+      "id": 66884,
+      "ad": "KÜÇÜKYALI ECZANESİ",
       "tel": "2163679714",
-      "adres": "ATATÜRK CD. TALATPASA SK. MENEVVER PASAJI 9/38 KÜÇÜKYALI/MALTEPE"
+      "adres": "Küçükyalı Merkez Mahallesi Mustafa Kemal Atatürk Caddesi, 25/D"
     },
     {
       "id": 39974,
       "ad": "KÜÇÜKYALI ELİF ECZANESİ",
       "tel": "2164897678",
       "adres": "Altıntepe Mah. Bağdat Cad. No:99/A-99B"
-    },
-    {
-      "id": 39598,
-      "ad": "KÜÇÜKYALI NİHAL ECZANESİ",
-      "tel": "2163664476",
-      "adres": "Çınar Mahallesi Hafız İsa Sokak, 172B"
     },
     {
       "id": 42339,
@@ -1079,6 +1097,18 @@
       "ad": "USLU ECZANESİ",
       "tel": "2164595950",
       "adres": "Feyzullah Mah. Şehit Hikmet Alp Cad. No:38A"
+    },
+    {
+      "id": 66534,
+      "ad": "VERESELİ DRAGOS ECZANESİ",
+      "tel": "2164574787",
+      "adres": "Yalı Mahallesi,Timurhan Sokak, No:1/B"
+    },
+    {
+      "id": 66706,
+      "ad": "VERESELİ ULAŞ ECZANESİ",
+      "tel": "2163889515",
+      "adres": "Küçükyalı Merkez Mahallesi, Atatürk Caddesi, 15"
     },
     {
       "id": 15762,
