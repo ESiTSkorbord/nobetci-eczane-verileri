@@ -1,28 +1,28 @@
 {
   "eczaneler": [
     {
-      "id": 48889,
-      "ad": "ANATOLİUM ECZANESİ",
-      "tel": "2164515151",
-      "adres": "Soğanlık Yeni Mah. Soğanlık D100 Kuzey Yanyol Cad. B Blok No:72/185"
+      "id": 13270,
+      "ad": "ÇAĞRI ECZANESİ",
+      "tel": "2163095805",
+      "adres": "CUMHURIYET MAH. ZEYTINLIK CAD. NO:37/A"
     },
     {
-      "id": 43667,
-      "ad": "DERİN ECZANESİ",
-      "tel": "2163091945",
-      "adres": "Hürriyet Mah. Peker Sok. No:36A"
+      "id": 34688,
+      "ad": "DEMİRAY ECZANESİ",
+      "tel": "2163097099",
+      "adres": "ORTA MAH. YUSUF EFENDİ SOK. NO:4C"
     },
     {
-      "id": 55718,
-      "ad": "KORDONBOYU ECZANESİ",
-      "tel": "2163532540",
-      "adres": "Kordonboyu Mah. Ankara Cad .No:59B"
+      "id": 50783,
+      "ad": "LİLYUM ECZANESİ",
+      "tel": "2162088200",
+      "adres": "ATALAR MAH. HALİTPAŞA CAD. NO:80-82B"
     },
     {
-      "id": 52772,
-      "ad": "PELİN DOĞAN ECZANESİ",
-      "tel": "5059526275",
-      "adres": "CEVİZLİ MAH. KÖROĞLU CAD. NO:3/A"
+      "id": 51187,
+      "ad": "MANZARA ADALAR ECZANESİ",
+      "tel": "5416299524",
+      "adres": "Karlıktepe Mah. Yakacık Cad. No:67B D Blok İç Kapı No:2"
     }
   ]
 }

@@ -1,87 +1,95 @@
 {
- "zaman": "2026-12-20 08:01",
- "adet": 10,
- "gecerli_kadar": "2026-12-20T09:00:00+03:00",
+ "zaman": "2026-12-20 09:01",
+ "adet": 11,
+ "gecerli_kadar": "2026-12-21T09:00:00+03:00",
  "eczaneler": [
   {
-   "sicil": 10675,
-   "ad": "ANATOLİUM ECZANESİ",
-   "tel": "2164515151",
+   "sicil": 5598,
+   "ad": "ÇAĞRI ECZANESİ",
+   "tel": "2163095805",
    "ilce": "Kartal",
-   "adres": "Soğanlık Yeni Mahallesi, Soğanlık E-5 Yanyol Caddesi, 72/185",
-   "bitis": "2026-12-20T09:00:00+03:00"
+   "adres": "Cumhuriyet Mahallesi, Yüzyıl Caddesi, 47/B",
+   "bitis": "2026-12-21T09:00:00+03:00"
   },
   {
-   "sicil": 6832,
-   "ad": "DERİN ECZANESİ",
-   "tel": "2163091945",
+   "sicil": 5269,
+   "ad": "DEMİRAY ECZANESİ",
+   "tel": "2163097099",
    "ilce": "Kartal",
-   "adres": "Hürriyet Mahallesi, Peker Sokak, 36A",
-   "bitis": "2026-12-20T09:00:00+03:00"
+   "adres": "Orta Mahallesi, Yusuf Efendi Sokak, 4C",
+   "bitis": "2026-12-21T09:00:00+03:00"
   },
   {
-   "sicil": 16454,
-   "ad": "KORDONBOYU ECZANESİ",
-   "tel": "2163532540",
+   "sicil": 15378,
+   "ad": "LİLYUM ECZANESİ",
+   "tel": "2162088200",
    "ilce": "Kartal",
-   "adres": "Kordonboyu Mahallesi, Ankara Caddesi, 59B",
-   "bitis": "2026-12-20T09:00:00+03:00"
+   "adres": "Atalar Mahallesi, Halit Paşa Caddesi, 80-82B",
+   "bitis": "2026-12-21T09:00:00+03:00"
   },
   {
-   "sicil": 14625,
-   "ad": "PELİN DOĞAN ECZANESİ",
-   "tel": "5059526275",
+   "sicil": 12740,
+   "ad": "MANZARA ADALAR ECZANESİ",
+   "tel": "5416299524",
    "ilce": "Kartal",
-   "adres": "Cevizli Mahallesi, Köroğlu Caddesi, 3/A",
-   "bitis": "2026-12-20T09:00:00+03:00"
+   "adres": "Karlıktepe Mahallesi, Yakacık Caddesi, 67B-2",
+   "bitis": "2026-12-21T09:00:00+03:00"
   },
   {
-   "sicil": 14725,
-   "ad": "GALİP ECZANESİ",
-   "tel": "2163764949",
+   "sicil": 9364,
+   "ad": "ÇARE ECZANESİ",
+   "tel": "2165182993",
    "ilce": "Maltepe",
-   "adres": "Gülsuyu Mahallesi, Eski Üsküdar Caddesi, 39/A",
-   "bitis": "2026-12-20T09:00:00+03:00"
+   "adres": "Çınar Mahallesi, Bağdat Caddesi, 138/3",
+   "bitis": "2026-12-21T09:00:00+03:00"
   },
   {
-   "sicil": 11830,
-   "ad": "KERİM ECZANESİ",
-   "tel": "2164594934",
+   "sicil": 17719,
+   "ad": "DİDEM TOPRAK ECZANESİ",
+   "tel": "5334450616",
    "ilce": "Maltepe",
-   "adres": "Altayçeşme Mahallesi, Nefer Sokak, 6/C",
-   "bitis": "2026-12-20T09:00:00+03:00"
+   "adres": "Feyzullah Mahallesi, Bağdat Caddesi, No:336-338C",
+   "bitis": "2026-12-21T09:00:00+03:00"
   },
   {
-   "sicil": 4685,
-   "ad": "MERAY ECZANESİ",
-   "tel": "2163668093",
+   "sicil": 17717,
+   "ad": "GÜLBİN ECZANESİ",
+   "tel": "2163711441",
    "ilce": "Maltepe",
-   "adres": "Altıntepe Mahallesi, Bahar Sokak, 7B",
-   "bitis": "2026-12-20T09:00:00+03:00"
+   "adres": "Altayçeşme Mahallesi, Çamlı Sokak, No:4-6/D",
+   "bitis": "2026-12-21T09:00:00+03:00"
   },
   {
-   "sicil": 9537,
-   "ad": "MERKEZ SİNAN ECZANESİ",
-   "tel": "2165739037",
-   "ilce": "Sultanbeyli",
-   "adres": "Turgutreis Mahallesi, Fatih Bulvarı, 304A",
-   "bitis": "2026-12-20T09:00:00+03:00"
+   "sicil": 9256,
+   "ad": "GÜVEN ECZANESİ",
+   "tel": "2164172203",
+   "ilce": "Maltepe",
+   "adres": "Girne Mahallesi, Narlıdere Caddesi, 28/A",
+   "bitis": "2026-12-21T09:00:00+03:00"
   },
   {
-   "sicil": 17131,
-   "ad": "MİSAK ECZANESİ",
-   "tel": "5016598990",
+   "sicil": 15488,
+   "ad": "AKDENİZ ECZANESİ",
+   "tel": "5436587908",
    "ilce": "Sultanbeyli",
-   "adres": "Turgutreis Mahallesi, Hafız İbrahim Sokak, No: 17/A",
-   "bitis": "2026-12-20T09:00:00+03:00"
+   "adres": "Battalgazi Mahallesi, Paşaköy Caddesi, 55/A",
+   "bitis": "2026-12-21T09:00:00+03:00"
   },
   {
-   "sicil": 15555,
-   "ad": "ÖNLER ECZANESİ",
-   "tel": "2164962121",
+   "sicil": 2885,
+   "ad": "ONUR ECZANESİ",
+   "tel": "2164190479",
    "ilce": "Sultanbeyli",
-   "adres": "Mehmet Akif Mahallesi, Şen Caddesi, 63/A",
-   "bitis": "2026-12-20T09:00:00+03:00"
+   "adres": "Mehmet Akif Mahallesi, Erdoğan Sokak, 2-B",
+   "bitis": "2026-12-21T09:00:00+03:00"
+  },
+  {
+   "sicil": 3107,
+   "ad": "ÖZYİĞİT PLATO ECZANESİ",
+   "tel": "2163732865",
+   "ilce": "Sultanbeyli",
+   "adres": "Abdurrahmangazi Mahallesi, Emir Caddesi, No:2/Z 22",
+   "bitis": "2026-12-21T09:00:00+03:00"
   }
  ]
 }
