@@ -1,95 +1,87 @@
 {
- "zaman": "2026-12-21 08:01",
- "adet": 11,
- "gecerli_kadar": "2026-12-21T09:00:00+03:00",
+ "zaman": "2026-12-21 09:01",
+ "adet": 10,
+ "gecerli_kadar": "2026-12-22T09:00:00+03:00",
  "eczaneler": [
   {
-   "sicil": 5598,
-   "ad": "ÇAĞRI ECZANESİ",
-   "tel": "2163095805",
+   "sicil": 15326,
+   "ad": "CEYLAN ECZANESİ",
+   "tel": "2163772149",
    "ilce": "Kartal",
-   "adres": "Cumhuriyet Mahallesi, Yüzyıl Caddesi, 47/B",
-   "bitis": "2026-12-21T09:00:00+03:00"
+   "adres": "Soğanlık Yeni Mahallesi, Yahya Kemal Beyatlı Caddesi, 40/A",
+   "bitis": "2026-12-22T09:00:00+03:00"
   },
   {
-   "sicil": 5269,
-   "ad": "DEMİRAY ECZANESİ",
-   "tel": "2163097099",
+   "sicil": 7252,
+   "ad": "FİLİZ ECZANESİ",
+   "tel": "2163701570",
    "ilce": "Kartal",
-   "adres": "Orta Mahallesi, Yusuf Efendi Sokak, 4C",
-   "bitis": "2026-12-21T09:00:00+03:00"
+   "adres": "Orhantepe Mahallesi, Gezi Yolu Sokak, 32/1",
+   "bitis": "2026-12-22T09:00:00+03:00"
   },
   {
-   "sicil": 15378,
-   "ad": "LİLYUM ECZANESİ",
-   "tel": "2162088200",
+   "sicil": 14833,
+   "ad": "SELVİ ECZANESİ",
+   "tel": "2163091909",
    "ilce": "Kartal",
-   "adres": "Atalar Mahallesi, Halit Paşa Caddesi, 80-82B",
-   "bitis": "2026-12-21T09:00:00+03:00"
+   "adres": "Cumhuriyet Mahallesi, Adnan Kahveci Caddesi, 86/B",
+   "bitis": "2026-12-22T09:00:00+03:00"
   },
   {
-   "sicil": 12740,
-   "ad": "MANZARA ADALAR ECZANESİ",
-   "tel": "5416299524",
+   "sicil": 11549,
+   "ad": "ŞURUP ECZANESİ",
+   "tel": "2164882629",
    "ilce": "Kartal",
-   "adres": "Karlıktepe Mahallesi, Yakacık Caddesi, 67B-2",
-   "bitis": "2026-12-21T09:00:00+03:00"
+   "adres": "Karlıktepe Mahallesi, Fahri Korutürk Caddesi, 19",
+   "bitis": "2026-12-22T09:00:00+03:00"
   },
   {
-   "sicil": 9364,
-   "ad": "ÇARE ECZANESİ",
-   "tel": "2165182993",
+   "sicil": 9518,
+   "ad": "DURCAN ECZANESİ",
+   "tel": "2164212432",
    "ilce": "Maltepe",
-   "adres": "Çınar Mahallesi, Bağdat Caddesi, 138/3",
-   "bitis": "2026-12-21T09:00:00+03:00"
+   "adres": "Başıbüyük Mahallesi, Başıbüyük Caddesi, 30/A-B",
+   "bitis": "2026-12-22T09:00:00+03:00"
   },
   {
-   "sicil": 17719,
-   "ad": "DİDEM TOPRAK ECZANESİ",
-   "tel": "5334450616",
+   "sicil": 18225,
+   "ad": "MERVE ECZANESİ",
+   "tel": "2163711191",
    "ilce": "Maltepe",
-   "adres": "Feyzullah Mahallesi, Bağdat Caddesi, No:336-338C",
-   "bitis": "2026-12-21T09:00:00+03:00"
+   "adres": "Feyzullah Mahallesi, Mimar Sinan Caddesi, No:6/A",
+   "bitis": "2026-12-22T09:00:00+03:00"
   },
   {
-   "sicil": 17717,
-   "ad": "GÜLBİN ECZANESİ",
-   "tel": "2163711441",
+   "sicil": 9903,
+   "ad": "PERVİN ECZANESİ",
+   "tel": "2164896161",
    "ilce": "Maltepe",
-   "adres": "Altayçeşme Mahallesi, Çamlı Sokak, No:4-6/D",
-   "bitis": "2026-12-21T09:00:00+03:00"
+   "adres": "Çınar Mahallesi, Rezzan Has Sokak, 3E",
+   "bitis": "2026-12-22T09:00:00+03:00"
   },
   {
-   "sicil": 9256,
-   "ad": "GÜVEN ECZANESİ",
-   "tel": "2164172203",
-   "ilce": "Maltepe",
-   "adres": "Girne Mahallesi, Narlıdere Caddesi, 28/A",
-   "bitis": "2026-12-21T09:00:00+03:00"
-  },
-  {
-   "sicil": 15488,
-   "ad": "AKDENİZ ECZANESİ",
-   "tel": "5436587908",
+   "sicil": 18180,
+   "ad": "BURCU ŞİFA ECZANESİ",
+   "tel": "2167715051",
    "ilce": "Sultanbeyli",
-   "adres": "Battalgazi Mahallesi, Paşaköy Caddesi, 55/A",
-   "bitis": "2026-12-21T09:00:00+03:00"
+   "adres": "Turgutreis Mahallesi, İbrahim Hakkı Sokak, 15/B",
+   "bitis": "2026-12-22T09:00:00+03:00"
   },
   {
-   "sicil": 2885,
-   "ad": "ONUR ECZANESİ",
-   "tel": "2164190479",
+   "sicil": 5478,
+   "ad": "BURÇAK ECZANESİ",
+   "tel": "2164961667",
    "ilce": "Sultanbeyli",
-   "adres": "Mehmet Akif Mahallesi, Erdoğan Sokak, 2-B",
-   "bitis": "2026-12-21T09:00:00+03:00"
+   "adres": "Mehmet Akif Mahallesi, Ziya Ülhak Caddesi, 105/A",
+   "bitis": "2026-12-22T09:00:00+03:00"
   },
   {
-   "sicil": 3107,
-   "ad": "ÖZYİĞİT PLATO ECZANESİ",
-   "tel": "2163732865",
+   "sicil": 15736,
+   "ad": "YORULMAZ ECZANESİ",
+   "tel": "2165929255",
    "ilce": "Sultanbeyli",
-   "adres": "Abdurrahmangazi Mahallesi, Emir Caddesi, No:2/Z 22",
-   "bitis": "2026-12-21T09:00:00+03:00"
+   "adres": "Adil Mahallesi, Yaren Sokak, 3/A",
+   "bitis": "2026-12-22T09:00:00+03:00"
   }
  ]
 }

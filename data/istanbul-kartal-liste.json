@@ -1,28 +1,28 @@
 {
   "eczaneler": [
     {
-      "id": 13270,
-      "ad": "ÇAĞRI ECZANESİ",
-      "tel": "2163095805",
-      "adres": "CUMHURIYET MAH. ZEYTINLIK CAD. NO:37/A"
+      "id": 50127,
+      "ad": "CEYLAN ECZANESİ",
+      "tel": "2163772149",
+      "adres": "Soğanlık Yeni Mah. Beytalı Cad. No:40/A"
     },
     {
-      "id": 34688,
-      "ad": "DEMİRAY ECZANESİ",
-      "tel": "2163097099",
-      "adres": "ORTA MAH. YUSUF EFENDİ SOK. NO:4C"
+      "id": 13389,
+      "ad": "FİLİZ ECZANESİ",
+      "tel": "2163701570",
+      "adres": "ORHANTEPE MAH. GEZIYOLU SOK. NO:32/1"
     },
     {
-      "id": 50783,
-      "ad": "LİLYUM ECZANESİ",
-      "tel": "2162088200",
-      "adres": "ATALAR MAH. HALİTPAŞA CAD. NO:80-82B"
+      "id": 49301,
+      "ad": "SELVİ ECZANESİ",
+      "tel": "2163091909",
+      "adres": "Cumhuriyet Mah. Adnan Kahveci Cad. No:86/B"
     },
     {
-      "id": 51187,
-      "ad": "MANZARA ADALAR ECZANESİ",
-      "tel": "5416299524",
-      "adres": "Karlıktepe Mah. Yakacık Cad. No:67B D Blok İç Kapı No:2"
+      "id": 31451,
+      "ad": "ŞURUP ECZANESİ",
+      "tel": "2164882629",
+      "adres": "KARLIKTEPE MAH. FAHRİ KORUTÜRK CAD. NO:19/1"
     }
   ]
 }
