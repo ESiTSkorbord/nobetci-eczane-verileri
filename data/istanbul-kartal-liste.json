@@ -1,28 +1,34 @@
 {
   "eczaneler": [
     {
-      "id": 50127,
-      "ad": "CEYLAN ECZANESİ",
-      "tel": "2163772149",
-      "adres": "Soğanlık Yeni Mah. Beytalı Cad. No:40/A"
+      "id": 8009283,
+      "ad": "FATİH ECZANESİ",
+      "tel": "2165668822",
+      "adres": "Soğanlık Yeni Mah., Mimar Sinan Cad., 35/A-35/C"
     },
     {
-      "id": 13389,
-      "ad": "FİLİZ ECZANESİ",
-      "tel": "2163701570",
-      "adres": "ORHANTEPE MAH. GEZIYOLU SOK. NO:32/1"
+      "id": 55778,
+      "ad": "NESLİHAN ECZANESİ",
+      "tel": "2164883657",
+      "adres": "Atalar Mah. Üsküdar Cad. No:103/A"
     },
     {
-      "id": 49301,
-      "ad": "SELVİ ECZANESİ",
-      "tel": "2163091909",
-      "adres": "Cumhuriyet Mah. Adnan Kahveci Cad. No:86/B"
+      "id": 42762,
+      "ad": "ÖMÜR ECZANESİ",
+      "tel": "2163065353",
+      "adres": "Yalı Mah. Tufan Sok. No:22B"
     },
     {
-      "id": 31451,
-      "ad": "ŞURUP ECZANESİ",
-      "tel": "2164882629",
-      "adres": "KARLIKTEPE MAH. FAHRİ KORUTÜRK CAD. NO:19/1"
+      "id": 64905,
+      "ad": "POLEN ECZANESİ",
+      "tel": "2164883266",
+      "adres": "Hürriyet Mah., Olimpiyat Cad., No:67F"
+    },
+    {
+      "id": 8010734,
+      "ad": "SEVRA ECZANESİ",
+      "tel": "2165922244",
+      "adres": "Petroliş Mah., Üsküdar Cad., 62/2"
     }
   ]
 }
