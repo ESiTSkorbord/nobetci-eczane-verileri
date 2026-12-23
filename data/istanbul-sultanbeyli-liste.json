@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 43766,
-      "ad": "EYLÜL ECZANESİ",
-      "tel": "5455899222",
-      "adres": "Abdurrahmangazi Mah. Begonya Sok. No:8A/1"
+      "id": 46482,
+      "ad": "ALTUN ECZANESİ",
+      "tel": "2169994482",
+      "adres": "Mehmet Akif Mah. Fatih Blv. No:177/A"
     },
     {
-      "id": 15807,
-      "ad": "İLKYAZ ECZANESİ",
-      "tel": "2163980760",
-      "adres": "MEHMET AKIF MH. CAMI CAD NO:24 S.BEYLI"
+      "id": 15904,
+      "ad": "GÖKÇE ECZANESİ",
+      "tel": "2164198364",
+      "adres": "ABDURRAHMANGAZI MAH. SANLIURFA CAD. LOKMANHEKIM SOK.NO:15/1"
     },
     {
-      "id": 41000,
-      "ad": "SULTANBEYLİ ECZANESİ",
-      "tel": "2163980199",
-      "adres": "Battalgazi Mah. Güzeldere Sk., 1B"
+      "id": 55988,
+      "ad": "SİNEM ECZANESİ",
+      "tel": "2167664095",
+      "adres": "Ahmet Yesevi Mah. Mücahit Cad. No:47-B"
     }
   ]
 }

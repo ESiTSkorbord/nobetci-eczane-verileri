@@ -1,34 +1,28 @@
 {
   "eczaneler": [
     {
-      "id": 8009283,
-      "ad": "FATİH ECZANESİ",
-      "tel": "2165668822",
-      "adres": "Soğanlık Yeni Mah., Mimar Sinan Cad., 35/A-35/C"
+      "id": 13274,
+      "ad": "DOLUNAY ECZANESİ",
+      "tel": "2163530805",
+      "adres": "YUKARI MAH. ÇIRÇIR CAD. NO:15/1"
     },
     {
-      "id": 55778,
-      "ad": "NESLİHAN ECZANESİ",
-      "tel": "2164883657",
-      "adres": "Atalar Mah. Üsküdar Cad. No:103/A"
+      "id": 13387,
+      "ad": "GÜMÜŞPINAR ECZANESİ",
+      "tel": "2166719444",
+      "adres": "GÜMÜSPINAR MH. DEFNELI CD. NO:10/1 KARTAL"
     },
     {
-      "id": 42762,
-      "ad": "ÖMÜR ECZANESİ",
-      "tel": "2163065353",
-      "adres": "Yalı Mah. Tufan Sok. No:22B"
+      "id": 38515,
+      "ad": "MAHİNUR ECZANESİ",
+      "tel": "2164594008",
+      "adres": "ORHANTEPE MAH. 30 AGUSTOS CAD. NO:20B"
     },
     {
-      "id": 64905,
-      "ad": "POLEN ECZANESİ",
-      "tel": "2164883266",
-      "adres": "Hürriyet Mah., Olimpiyat Cad., No:67F"
-    },
-    {
-      "id": 8010734,
-      "ad": "SEVRA ECZANESİ",
-      "tel": "2165922244",
-      "adres": "Petroliş Mah., Üsküdar Cad., 62/2"
+      "id": 15790,
+      "ad": "YAKACIK DERMAN ECZANESİ",
+      "tel": "2165767642",
+      "adres": "ÇARSI MH. KARTAL CD.ENIS AKAYGEN SK.NO:9/27 KARTAL"
     }
   ]
 }

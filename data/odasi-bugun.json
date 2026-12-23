@@ -1,95 +1,95 @@
 {
- "zaman": "2026-12-23 08:02",
+ "zaman": "2026-12-23 09:02",
  "adet": 11,
- "gecerli_kadar": "2026-12-23T09:00:00+03:00",
+ "gecerli_kadar": "2026-12-24T09:00:00+03:00",
  "eczaneler": [
   {
-   "sicil": 9283,
-   "ad": "FATİH ECZANESİ",
-   "tel": "2165668822",
+   "sicil": 9124,
+   "ad": "DOLUNAY ECZANESİ",
+   "tel": "2163530805",
    "ilce": "Kartal",
-   "adres": "Soğanlık Yeni Mahallesi, Mimar Sinan Caddesi, 35/A-35/C",
-   "bitis": "2026-12-23T09:00:00+03:00"
+   "adres": "Yukarı Mahallesi, Çırçır Caddesi, 15/1",
+   "bitis": "2026-12-24T09:00:00+03:00"
   },
   {
-   "sicil": 15049,
-   "ad": "NESLİHAN ECZANESİ",
-   "tel": "2164883657",
+   "sicil": 10585,
+   "ad": "GÜMÜŞPINAR ECZANESİ",
+   "tel": "2166719444",
    "ilce": "Kartal",
-   "adres": "Atalar Mahallesi, Üsküdar Caddesi, 103/A",
-   "bitis": "2026-12-23T09:00:00+03:00"
+   "adres": "Gümüşpınar Mahallesi, Defneli Caddesi, 10/1",
+   "bitis": "2026-12-24T09:00:00+03:00"
   },
   {
-   "sicil": 13204,
-   "ad": "ÖMÜR ECZANESİ",
-   "tel": "2163065353",
+   "sicil": 7906,
+   "ad": "MAHİNUR ECZANESİ",
+   "tel": "2164594008",
    "ilce": "Kartal",
-   "adres": "Yalı Mahallesi, Tufan Sokak, 22B",
-   "bitis": "2026-12-23T09:00:00+03:00"
+   "adres": "Orhantepe Mahallesi, 30 Ağustos Caddesi, 20B",
+   "bitis": "2026-12-24T09:00:00+03:00"
   },
   {
-   "sicil": 13060,
-   "ad": "POLEN ECZANESİ",
-   "tel": "2164883266",
+   "sicil": 10498,
+   "ad": "YAKACIK DERMAN ECZANESİ",
+   "tel": "2165767642",
    "ilce": "Kartal",
-   "adres": "Hürriyet Mahallesi, Olimpiyat Caddesi, No:67F",
-   "bitis": "2026-12-23T09:00:00+03:00"
+   "adres": "Çarşı Mahallesi, Enis Akaygen Sokak, 7/B",
+   "bitis": "2026-12-24T09:00:00+03:00"
   },
   {
-   "sicil": 10734,
-   "ad": "SEVRA ECZANESİ",
-   "tel": "2165922244",
-   "ilce": "Kartal",
-   "adres": "Petroliş Mahallesi, Üsküdar Caddesi, 62/2",
-   "bitis": "2026-12-23T09:00:00+03:00"
-  },
-  {
-   "sicil": 13662,
-   "ad": "DEMİRTÜRK ECZANESİ",
-   "tel": "2164212777",
+   "sicil": 13716,
+   "ad": "GLOBAL ECZANESİ",
+   "tel": "2165735577",
    "ilce": "Maltepe",
-   "adres": "Başıbüyük Mahallesi, Başıbüyük Caddesi, 4/B",
-   "bitis": "2026-12-23T09:00:00+03:00"
+   "adres": "Fındıklı Mahallesi, Gazi Mustafa Kemal Caddesi, 37B",
+   "bitis": "2026-12-24T09:00:00+03:00"
   },
   {
-   "sicil": 15353,
-   "ad": "ESİN KAYA ECZANESİ",
-   "tel": "2164419477",
+   "sicil": 7490,
+   "ad": "MALTEPE PLUS ECZANESİ",
+   "tel": "2164595586",
    "ilce": "Maltepe",
-   "adres": "Bağlarbaşı Mahallesi, Feyzullah Caddesi, 28/D",
-   "bitis": "2026-12-23T09:00:00+03:00"
+   "adres": "Altayçeşme Mahallesi, Bağdat Caddesi, 407/A",
+   "bitis": "2026-12-24T09:00:00+03:00"
   },
   {
-   "sicil": 14793,
-   "ad": "PALLADIUM CADDE ECZANESİ",
-   "tel": "2165190550",
+   "sicil": 8979,
+   "ad": "NURAN ECZANESİ",
+   "tel": "2164214421",
    "ilce": "Maltepe",
-   "adres": "Çınar Mahallesi, Rıfkı Tongsir Caddesi, No:113E-A",
-   "bitis": "2026-12-23T09:00:00+03:00"
+   "adres": "Başıbüyük Mahallesi, Hastane Arkası Sokak, 1",
+   "bitis": "2026-12-24T09:00:00+03:00"
   },
   {
-   "sicil": 11871,
-   "ad": "EYLÜL ECZANESİ",
-   "tel": "5455899222",
-   "ilce": "Sultanbeyli",
-   "adres": "Abdurrahmangazi Mahallesi, Begonya Sokak, 8A/1",
-   "bitis": "2026-12-23T09:00:00+03:00"
+   "sicil": 5534,
+   "ad": "ÖZEN KÜÇÜKYALI ECZANESİ",
+   "tel": "2163885074",
+   "ilce": "Maltepe",
+   "adres": "İdealtepe Mahallesi, Mızrak Sokak, 2A",
+   "bitis": "2026-12-24T09:00:00+03:00"
   },
   {
-   "sicil": 7135,
-   "ad": "İLKYAZ ECZANESİ",
-   "tel": "2163980760",
+   "sicil": 13343,
+   "ad": "ALTUN ECZANESİ",
+   "tel": "2169994482",
    "ilce": "Sultanbeyli",
-   "adres": "Mehmet Akif Mahallesi, Cami Caddesi, 24/A",
-   "bitis": "2026-12-23T09:00:00+03:00"
+   "adres": "Mehmet Akif Mahallesi, Fatih Bulvarı, 177/A",
+   "bitis": "2026-12-24T09:00:00+03:00"
   },
   {
-   "sicil": 11411,
-   "ad": "SULTANBEYLİ ECZANESİ",
-   "tel": "2163980199",
+   "sicil": 10735,
+   "ad": "GÖKÇE ECZANESİ",
+   "tel": "2164198364",
    "ilce": "Sultanbeyli",
-   "adres": "Battalgazi Mahallesi, Güzeldere Sokak, 1B",
-   "bitis": "2026-12-23T09:00:00+03:00"
+   "adres": "Abdurrahmangazi Mahallesi, Lokmanhekim Sokak, 15/A",
+   "bitis": "2026-12-24T09:00:00+03:00"
+  },
+  {
+   "sicil": 14190,
+   "ad": "SİNEM ECZANESİ",
+   "tel": "2167664095",
+   "ilce": "Sultanbeyli",
+   "adres": "Ahmet Yesevi Mahallesi, Mücahit Caddesi, 47-B",
+   "bitis": "2026-12-24T09:00:00+03:00"
   }
  ]
 }
