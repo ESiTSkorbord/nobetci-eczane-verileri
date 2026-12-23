@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-23 15:02",
+ "zaman": "2026-12-23 16:02",
  "adet": 11,
  "gecerli_kadar": "2026-12-24T09:00:00+03:00",
  "eczaneler": [
@@ -84,11 +84,11 @@
    "bitis": "2026-12-24T09:00:00+03:00"
   },
   {
-   "sicil": 14190,
-   "ad": "SİNEM ECZANESİ",
-   "tel": "2167664095",
+   "sicil": 18183,
+   "ad": "LAVANTA ECZANESİ",
+   "tel": "2167555802",
    "ilce": "Sultanbeyli",
-   "adres": "Ahmet Yesevi Mahallesi, Mücahit Caddesi, 47-B",
+   "adres": "Mimar Sinan Mahallesi, Mimar Sinan Caddesi, No:17/2A",
    "bitis": "2026-12-24T09:00:00+03:00"
   }
  ]
