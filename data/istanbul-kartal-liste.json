@@ -1,28 +1,28 @@
 {
   "eczaneler": [
     {
-      "id": 13274,
-      "ad": "DOLUNAY ECZANESİ",
-      "tel": "2163530805",
-      "adres": "YUKARI MAH. ÇIRÇIR CAD. NO:15/1"
+      "id": 8012036,
+      "ad": "CADDE ECZANESİ",
+      "tel": "2163775633",
+      "adres": "Yakacık Çarşı Mah., Kartal Cad., A Blok No:68-70/H"
     },
     {
-      "id": 13387,
-      "ad": "GÜMÜŞPINAR ECZANESİ",
-      "tel": "2166719444",
-      "adres": "GÜMÜSPINAR MH. DEFNELI CD. NO:10/1 KARTAL"
+      "id": 56235,
+      "ad": "DURUSU ECZANESİ",
+      "tel": "2167664202",
+      "adres": "Atalar Mah. Üsküdar Cad. No:73-B"
     },
     {
-      "id": 38515,
-      "ad": "MAHİNUR ECZANESİ",
-      "tel": "2164594008",
-      "adres": "ORHANTEPE MAH. 30 AGUSTOS CAD. NO:20B"
+      "id": 13271,
+      "ad": "HÜMA ECZANESİ",
+      "tel": "2163096215",
+      "adres": "ATATÜRK CAD. NO:93/1"
     },
     {
-      "id": 15790,
-      "ad": "YAKACIK DERMAN ECZANESİ",
-      "tel": "2165767642",
-      "adres": "ÇARSI MH. KARTAL CD.ENIS AKAYGEN SK.NO:9/27 KARTAL"
+      "id": 13365,
+      "ad": "YAĞMUR ECZANESİ",
+      "tel": "2165172889",
+      "adres": "KARLIKTEPE MAH. FAHRI KORUTÜRK CD. NO:13/A"
     }
   ]
 }

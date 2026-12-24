@@ -1,95 +1,87 @@
 {
- "zaman": "2026-12-24 08:01",
- "adet": 11,
- "gecerli_kadar": "2026-12-24T09:00:00+03:00",
+ "zaman": "2026-12-24 10:02",
+ "adet": 10,
+ "gecerli_kadar": "2026-12-25T09:00:00+03:00",
  "eczaneler": [
   {
-   "sicil": 9124,
-   "ad": "DOLUNAY ECZANESİ",
-   "tel": "2163530805",
+   "sicil": 12036,
+   "ad": "CADDE ECZANESİ",
+   "tel": "2163775633",
    "ilce": "Kartal",
-   "adres": "Yukarı Mahallesi, Çırçır Caddesi, 15/1",
-   "bitis": "2026-12-24T09:00:00+03:00"
+   "adres": "Yakacık Çarşı Mah., Kartal Cad., A Blok No:68-70/H",
+   "bitis": "2026-12-25T09:00:00+03:00"
   },
   {
-   "sicil": 10585,
-   "ad": "GÜMÜŞPINAR ECZANESİ",
-   "tel": "2166719444",
+   "sicil": 12727,
+   "ad": "DURUSU ECZANESİ",
+   "tel": "2167664202",
    "ilce": "Kartal",
-   "adres": "Gümüşpınar Mahallesi, Defneli Caddesi, 10/1",
-   "bitis": "2026-12-24T09:00:00+03:00"
+   "adres": "Atalar Mahallesi, Üsküdar Caddesi, 73-B",
+   "bitis": "2026-12-25T09:00:00+03:00"
   },
   {
-   "sicil": 7906,
-   "ad": "MAHİNUR ECZANESİ",
-   "tel": "2164594008",
+   "sicil": 5006,
+   "ad": "HÜMA ECZANESİ",
+   "tel": "2163096215",
    "ilce": "Kartal",
-   "adres": "Orhantepe Mahallesi, 30 Ağustos Caddesi, 20B",
-   "bitis": "2026-12-24T09:00:00+03:00"
+   "adres": "Soğanlık Yeni Mahallesi, Atatürk Caddesi, 93/1",
+   "bitis": "2026-12-25T09:00:00+03:00"
   },
   {
-   "sicil": 10498,
-   "ad": "YAKACIK DERMAN ECZANESİ",
-   "tel": "2165767642",
+   "sicil": 10313,
+   "ad": "YAĞMUR ECZANESİ",
+   "tel": "2165172889",
    "ilce": "Kartal",
-   "adres": "Çarşı Mahallesi, Enis Akaygen Sokak, 7/B",
-   "bitis": "2026-12-24T09:00:00+03:00"
+   "adres": "Karlıktepe Mahallesi, Fahri Korutürk Caddesi, 13/A",
+   "bitis": "2026-12-25T09:00:00+03:00"
   },
   {
-   "sicil": 13716,
-   "ad": "GLOBAL ECZANESİ",
-   "tel": "2165735577",
+   "sicil": 7365,
+   "ad": "ESENKENT FARUK ECZANESİ",
+   "tel": "2164274805",
    "ilce": "Maltepe",
-   "adres": "Fındıklı Mahallesi, Gazi Mustafa Kemal Caddesi, 37B",
-   "bitis": "2026-12-24T09:00:00+03:00"
+   "adres": "Esenkent Mahallesi, Kanipaşa Caddesi, 187/D",
+   "bitis": "2026-12-25T09:00:00+03:00"
   },
   {
-   "sicil": 7490,
-   "ad": "MALTEPE PLUS ECZANESİ",
-   "tel": "2164595586",
+   "sicil": 16958,
+   "ad": "İSTANBUL ECZANESİ",
+   "tel": "2163525420",
    "ilce": "Maltepe",
-   "adres": "Altayçeşme Mahallesi, Bağdat Caddesi, 407/A",
-   "bitis": "2026-12-24T09:00:00+03:00"
+   "adres": "Altayçeşme Mahallesi, Bağdat Caddesi, No:377A",
+   "bitis": "2026-12-25T09:00:00+03:00"
   },
   {
-   "sicil": 8979,
-   "ad": "NURAN ECZANESİ",
-   "tel": "2164214421",
+   "sicil": 18682,
+   "ad": "ZEYTİNDALI ECZANESİ",
+   "tel": "5319936297",
    "ilce": "Maltepe",
-   "adres": "Başıbüyük Mahallesi, Hastane Arkası Sokak, 1",
-   "bitis": "2026-12-24T09:00:00+03:00"
+   "adres": "Çınar Mahallesi, Mustafa Kemal Atatürk Cad., 20/D",
+   "bitis": "2026-12-25T09:00:00+03:00"
   },
   {
-   "sicil": 5534,
-   "ad": "ÖZEN KÜÇÜKYALI ECZANESİ",
-   "tel": "2163885074",
-   "ilce": "Maltepe",
-   "adres": "İdealtepe Mahallesi, Mızrak Sokak, 2A",
-   "bitis": "2026-12-24T09:00:00+03:00"
-  },
-  {
-   "sicil": 13343,
-   "ad": "ALTUN ECZANESİ",
-   "tel": "2169994482",
+   "sicil": 11723,
+   "ad": "ALPER ECZANESİ",
+   "tel": "5321375501",
    "ilce": "Sultanbeyli",
-   "adres": "Mehmet Akif Mahallesi, Fatih Bulvarı, 177/A",
-   "bitis": "2026-12-24T09:00:00+03:00"
+   "adres": "Akşemsettin Mahallesi, Petrol Yolu Caddesi, Birgül Sokak,No:34/A",
+   "bitis": "2026-12-25T09:00:00+03:00"
   },
   {
-   "sicil": 10735,
-   "ad": "GÖKÇE ECZANESİ",
-   "tel": "2164198364",
+   "sicil": 14184,
+   "ad": "NEFES ECZANESİ",
+   "tel": "2165044144",
    "ilce": "Sultanbeyli",
-   "adres": "Abdurrahmangazi Mahallesi, Lokmanhekim Sokak, 15/A",
-   "bitis": "2026-12-24T09:00:00+03:00"
+   "adres": "Adil Mahallesi, Said-İ Nusri Caddesi, 74/A",
+   "bitis": "2026-12-25T09:00:00+03:00"
   },
   {
-   "sicil": 18183,
-   "ad": "LAVANTA ECZANESİ",
-   "tel": "2167555802",
+   "sicil": 10998,
+   "ad": "UMUT ECZANESİ",
+   "tel": "2164196556",
    "ilce": "Sultanbeyli",
-   "adres": "Mimar Sinan Mahallesi, Mimar Sinan Caddesi, No:17/2A",
-   "bitis": "2026-12-24T09:00:00+03:00"
+   "adres": "Hasanpaşa Mahallesi, Hat Caddesi, 29A",
+   "bitis": "2026-12-25T09:00:00+03:00"
   }
  ]
 }
