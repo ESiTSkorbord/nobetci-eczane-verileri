@@ -1,34 +1,28 @@
 {
   "eczaneler": [
     {
-      "id": 49690,
-      "ad": "ÇORUH ECZANESİ",
-      "tel": "2163899700",
-      "adres": "Yukarı Mah. Üsküdar Cad., 13/B"
+      "id": 54775,
+      "ad": "AYŞEGÜL ECZANESİ",
+      "tel": "2163094050",
+      "adres": "Cumhuriyet Mah. Erzincan Sok. No:30-B"
     },
     {
-      "id": 26824,
-      "ad": "İSTANBUL ECZANESİ",
-      "tel": "2163705457",
-      "adres": "Soğanlık Yeni Mah. Atatürk Cad., 3"
+      "id": 48121,
+      "ad": "CİHAN ECZANESİ",
+      "tel": "2167558585",
+      "adres": "ESENTEPE MAH. ANADOLU CAD NO:5/2H"
     },
     {
-      "id": 44682,
-      "ad": "MAY ECZANESİ",
-      "tel": "2163050570",
-      "adres": "Cevizli Mah. Cevizli D-100 Güney Yan Yolu Kuriş Kule Dükkanlar No:2/C"
+      "id": 48345,
+      "ad": "KARTAL ECZANESİ",
+      "tel": "2164880045",
+      "adres": "Gümüşpınar Mah. Defneli Cad., 4/1A"
     },
     {
-      "id": 62516,
-      "ad": "MUTLULUK ECZANESİ",
-      "tel": "5451985907",
-      "adres": "Topselvi Mah.,Topselvi Cad.,No:95/K"
-    },
-    {
-      "id": 13301,
-      "ad": "OKÇU ECZANESİ",
-      "tel": "2163771307",
-      "adres": "HÜRRIYET MAH. ABDI IPEKÇI CAD. NO:33/6"
+      "id": 56535,
+      "ad": "SERENAY ECZANESİ",
+      "tel": "2163837036",
+      "adres": "Orhantepe Mah. 30 Ağustos Cad. No:21/A"
     }
   ]
 }
