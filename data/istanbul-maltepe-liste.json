@@ -1,22 +1,28 @@
 {
   "eczaneler": [
     {
-      "id": 56448,
-      "ad": "HAYAT ECZANESİ",
-      "tel": "2164212160",
-      "adres": "Başıbüyük Mah. Başıbüyük Cad. No:12/A"
+      "id": 43509,
+      "ad": "IHLAMUR ECZANESİ",
+      "tel": "2164410990",
+      "adres": "Zümrütevler Mah. Handegül Sok. No:129/1A"
     },
     {
-      "id": 15670,
-      "ad": "POZİTİF ECZANESİ",
-      "tel": "2163837098",
-      "adres": "YALI MH. M.FEVZI ÇAKMAK CD. NO:40/2 SALIH APT. MALTEPE"
+      "id": 51845,
+      "ad": "NOKTA ECZANESİ",
+      "tel": "2163707138",
+      "adres": "Cevizli Mah. Zuhal Cad., 16/B"
     },
     {
-      "id": 46637,
-      "ad": "YİĞİT ECZANESİ",
-      "tel": "2165184985",
-      "adres": "ÇINAR MAH. REZZAN HAS. SOK. NO:9/D"
+      "id": 47962,
+      "ad": "YENİ NESİL ECZANESİ",
+      "tel": "2165061991",
+      "adres": "BAĞLARBAŞI MAH. GÜLYOLU SOK. NO:1/A"
+    },
+    {
+      "id": 8014812,
+      "ad": "YÜKSEL ECZANESİ",
+      "tel": "2165142931",
+      "adres": "Küçükyalı Merkez Mah., Kılavuz Çayırı Cad., No:74/B"
     }
   ]
 }

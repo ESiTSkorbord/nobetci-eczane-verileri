@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 50956,
-      "ad": "BOSNA ECZANESİ",
-      "tel": "2165923504",
-      "adres": "BATTALGAZİ MAH. BOSNA BLV. NO:110/A"
+      "id": 39115,
+      "ad": "ATLAS PLUS ECZANESİ",
+      "tel": "5052392544",
+      "adres": "ABDURRAHMANGAZİ MAH. FATİH BLV. NO:67/ZK-ZK17A"
     },
     {
-      "id": 36647,
-      "ad": "ÇANAKCI ECZANESİ",
-      "tel": "2163982249",
-      "adres": "Mehmet Akif Mah. Şanlıurfa Cad., 102D"
+      "id": 62778,
+      "ad": "SAĞLIK ECZANESİ",
+      "tel": "5413983647",
+      "adres": "Battalgazi Mah.,Hamzalar Sk., No:4/8B"
     },
     {
-      "id": 50799,
-      "ad": "TARÇIN ECZANESİ",
-      "tel": "2164196628",
-      "adres": "ABDURRAHMANGAZİ MAH. BALARISI SOK. NO:13/C"
+      "id": 43058,
+      "ad": "SİNAN ECZANESİ",
+      "tel": "2164196506",
+      "adres": "Mehmet Akif Mah. Cahar Dudayev Sk., 6/1"
     }
   ]
 }

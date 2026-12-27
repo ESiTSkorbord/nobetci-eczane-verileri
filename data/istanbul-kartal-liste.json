@@ -1,28 +1,28 @@
 {
   "eczaneler": [
     {
-      "id": 54775,
-      "ad": "AYŞEGÜL ECZANESİ",
-      "tel": "2163094050",
-      "adres": "Cumhuriyet Mah. Erzincan Sok. No:30-B"
+      "id": 13254,
+      "ad": "AKIN ECZANESİ",
+      "tel": "2162904175",
+      "adres": "UGUR MUMCU MH. SEYH SAMIL CD. UPCITY CENTER NO:15 F-3/2"
     },
     {
-      "id": 48121,
-      "ad": "CİHAN ECZANESİ",
-      "tel": "2167558585",
-      "adres": "ESENTEPE MAH. ANADOLU CAD NO:5/2H"
+      "id": 54913,
+      "ad": "CEMİL ECZANESİ",
+      "tel": "2163770848",
+      "adres": "ORTA MAH. KAPTANIDERYA CAD. NO:40/B"
     },
     {
-      "id": 48345,
-      "ad": "KARTAL ECZANESİ",
-      "tel": "2164880045",
-      "adres": "Gümüşpınar Mah. Defneli Cad., 4/1A"
+      "id": 55718,
+      "ad": "KORDONBOYU ECZANESİ",
+      "tel": "2163532540",
+      "adres": "Kordonboyu Mah. Ankara Cad .No:59B"
     },
     {
-      "id": 56535,
-      "ad": "SERENAY ECZANESİ",
-      "tel": "2163837036",
-      "adres": "Orhantepe Mah. 30 Ağustos Cad. No:21/A"
+      "id": 32147,
+      "ad": "YAZICI 1988 ECZANESİ",
+      "tel": "2163890139",
+      "adres": "Atalar Mah. Köroğlu Cad., 34/A"
     }
   ]
 }
