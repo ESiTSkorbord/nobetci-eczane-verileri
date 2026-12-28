@@ -1,95 +1,87 @@
 {
- "zaman": "2026-12-28 08:01",
- "adet": 11,
- "gecerli_kadar": "2026-12-28T09:00:00+03:00",
+ "zaman": "2026-12-28 09:02",
+ "adet": 10,
+ "gecerli_kadar": "2026-12-29T09:00:00+03:00",
  "eczaneler": [
   {
-   "sicil": 11032,
-   "ad": "AKIN ECZANESİ",
-   "tel": "2162904175",
+   "sicil": 11176,
+   "ad": "ALAÇAYIR ECZANESİ",
+   "tel": "2163873292",
    "ilce": "Kartal",
-   "adres": "Uğur Mumcu Mahallesi, Şeyh Şamil Caddesi, 9/K",
-   "bitis": "2026-12-28T09:00:00+03:00"
+   "adres": "Petroliş Mahallesi, Rahvanlar Caddesi, 29B",
+   "bitis": "2026-12-29T09:00:00+03:00"
   },
   {
-   "sicil": 8563,
-   "ad": "CEMİL ECZANESİ",
-   "tel": "2163770848",
+   "sicil": 17020,
+   "ad": "DİCLE ECZANESİ",
+   "tel": "2164733780",
    "ilce": "Kartal",
-   "adres": "Orta Mahallesi, Kaptanıderya Caddesi, 40/B",
-   "bitis": "2026-12-28T09:00:00+03:00"
+   "adres": "Karlıktepe Mahallesi, Spor Caddesi, No:8/B",
+   "bitis": "2026-12-29T09:00:00+03:00"
   },
   {
-   "sicil": 16454,
-   "ad": "KORDONBOYU ECZANESİ",
-   "tel": "2163532540",
+   "sicil": 11360,
+   "ad": "KURAL ECZANESİ",
+   "tel": "2163090900",
    "ilce": "Kartal",
-   "adres": "Kordonboyu Mahallesi, Ankara Caddesi, 59B",
-   "bitis": "2026-12-28T09:00:00+03:00"
+   "adres": "Orta Mahallesi, Yusuf Efendi Sokak, 8A",
+   "bitis": "2026-12-29T09:00:00+03:00"
   },
   {
-   "sicil": 5175,
-   "ad": "YAZICI 1988 ECZANESİ",
-   "tel": "2163890139",
+   "sicil": 15429,
+   "ad": "PELİN ECZANESİ",
+   "tel": "2164525344",
    "ilce": "Kartal",
-   "adres": "Atalar Mahallesi, Köroğlu Caddesi, 34/A",
-   "bitis": "2026-12-28T09:00:00+03:00"
+   "adres": "Çarşı Mahallesi, Gökdemir Sokak, 9-B",
+   "bitis": "2026-12-29T09:00:00+03:00"
   },
   {
-   "sicil": 11678,
-   "ad": "IHLAMUR ECZANESİ",
-   "tel": "2164410990",
+   "sicil": 7361,
+   "ad": "KUL ECZANESİ",
+   "tel": "2163058454",
    "ilce": "Maltepe",
-   "adres": "Zümrütevler Mahallesi, Handegül Sokak, 129/1A",
-   "bitis": "2026-12-28T09:00:00+03:00"
+   "adres": "Girne Mahallesi, Başöğretmen Caddesi, 27",
+   "bitis": "2026-12-29T09:00:00+03:00"
   },
   {
-   "sicil": 3804,
-   "ad": "NOKTA ECZANESİ",
-   "tel": "2163707138",
+   "sicil": 10669,
+   "ad": "MALTEPE PARK ECZANESİ",
+   "tel": "5458632189",
    "ilce": "Maltepe",
-   "adres": "Cevizli Mahallesi, Zuhal Caddesi, 16/B",
-   "bitis": "2026-12-28T09:00:00+03:00"
+   "adres": "Cevizli Mahallesi, Tugay Yolu Caddesi, 67/A",
+   "bitis": "2026-12-29T09:00:00+03:00"
   },
   {
-   "sicil": 14587,
-   "ad": "YENİ NESİL ECZANESİ",
-   "tel": "2165061991",
+   "sicil": 18682,
+   "ad": "ZEYTİNDALI ECZANESİ",
+   "tel": "5319936297",
    "ilce": "Maltepe",
-   "adres": "Bağlarbaşı Mahallesi, Gülyolu Sokak, 1/A",
-   "bitis": "2026-12-28T09:00:00+03:00"
+   "adres": "Çınar Mahallesi, Mustafa Kemal Atatürk Cad., 20/D",
+   "bitis": "2026-12-29T09:00:00+03:00"
   },
   {
-   "sicil": 14812,
-   "ad": "YÜKSEL ECZANESİ",
-   "tel": "2165142931",
-   "ilce": "Maltepe",
-   "adres": "Küçükyalı Merkez Mahallesi, Kılavuz Çayırı Caddesi, No:74/B",
-   "bitis": "2026-12-28T09:00:00+03:00"
-  },
-  {
-   "sicil": 12293,
-   "ad": "ATLAS PLUS ECZANESİ",
-   "tel": "5052392544",
+   "sicil": 12081,
+   "ad": "DOĞA ECZANESİ",
+   "tel": "2164193406",
    "ilce": "Sultanbeyli",
-   "adres": "Abdurrahmangazi Mahallesi, Fatih Bulvarı, 67/ZK-17ZK17A",
-   "bitis": "2026-12-28T09:00:00+03:00"
+   "adres": "Mehmet Akif Mahallesi, Ziya Ülhak Caddesi, 102A",
+   "bitis": "2026-12-29T09:00:00+03:00"
   },
   {
-   "sicil": 5879,
-   "ad": "SAĞLIK ECZANESİ",
-   "tel": "5413983647",
+   "sicil": 14014,
+   "ad": "MİMAR SİNAN ECZANESİ",
+   "tel": "2167846471",
    "ilce": "Sultanbeyli",
-   "adres": "Battalgazi Mahallesi, Hamzalar Sokak, No:4/8B",
-   "bitis": "2026-12-28T09:00:00+03:00"
+   "adres": "Mimar Sinan Mahallesi, Mimar Sinan Caddesi, 44A",
+   "bitis": "2026-12-29T09:00:00+03:00"
   },
   {
-   "sicil": 7631,
-   "ad": "SİNAN ECZANESİ",
-   "tel": "2164196506",
+   "sicil": 17131,
+   "ad": "MİSAK ECZANESİ",
+   "tel": "5016598990",
    "ilce": "Sultanbeyli",
-   "adres": "Mehmet Akif Mahallesi, Cahar Dudayev Sokak, 6/1",
-   "bitis": "2026-12-28T09:00:00+03:00"
+   "adres": "Turgutreis Mahallesi, Hafız İbrahim Sokak, No: 17/A",
+   "bitis": "2026-12-29T09:00:00+03:00"
   }
  ]
 }

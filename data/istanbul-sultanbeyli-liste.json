@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 39115,
-      "ad": "ATLAS PLUS ECZANESİ",
-      "tel": "5052392544",
-      "adres": "ABDURRAHMANGAZİ MAH. FATİH BLV. NO:67/ZK-ZK17A"
+      "id": 37644,
+      "ad": "DOĞA ECZANESİ",
+      "tel": "2164193406",
+      "adres": "Mehmet Akif Mah. Ziya Ülhak Cad., 102A"
     },
     {
-      "id": 62778,
-      "ad": "SAĞLIK ECZANESİ",
-      "tel": "5413983647",
-      "adres": "Battalgazi Mah.,Hamzalar Sk., No:4/8B"
+      "id": 49529,
+      "ad": "MİMAR SİNAN ECZANESİ",
+      "tel": "2167846471",
+      "adres": "Mimar Sinan Mah. Mimar Sinan Cad. No:44A"
     },
     {
-      "id": 43058,
-      "ad": "SİNAN ECZANESİ",
-      "tel": "2164196506",
-      "adres": "Mehmet Akif Mah. Cahar Dudayev Sk., 6/1"
+      "id": 63761,
+      "ad": "MİSAK ECZANESİ",
+      "tel": "5016598990",
+      "adres": "Turgutreis Mah. Hafız İbrahim Sk., No: 17/A"
     }
   ]
 }
