@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 15605,
-      "ad": "KUL ECZANESİ",
-      "tel": "2163058454",
-      "adres": "ATATÜRK CAD.NO.27/1 ZÜMRÜTEVLER/MALTEPE"
+      "id": 40507,
+      "ad": "ALTINTEPE GÖKHAN ECZANESİ",
+      "tel": "2163881881",
+      "adres": "Altıntepe Mah. Cihadiye Cad., 42"
     },
     {
-      "id": 61192,
-      "ad": "MALTEPE PARK ECZANESİ",
-      "tel": "5458632189",
-      "adres": "Cevizli Mah. Tugay Yolu Cad. No:67/A İç kapı No:36-37 Maltepe Park Avm"
+      "id": 15606,
+      "ad": "MALTEPE ECZANESİ",
+      "tel": "2163059987",
+      "adres": "CEMAL BEY CD. 3/2 MALTEPE"
     },
     {
-      "id": 62270,
-      "ad": "ZEYTİNDALI ECZANESİ",
-      "tel": "5319936297",
-      "adres": "Çınar Mah. Mustafa Kemal Atatürk Cad. No:20/D"
+      "id": 15773,
+      "ad": "ÖRNEK ECZANESİ",
+      "tel": "2165890498",
+      "adres": "ZÜMRÜTEVLER MAH.ÇIGDEM SK.BIRLIK APT.22/2-3 MALTEPE"
     }
   ]
 }
