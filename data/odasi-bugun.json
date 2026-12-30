@@ -1,87 +1,87 @@
 {
- "zaman": "2026-12-30 08:01",
+ "zaman": "2026-12-30 09:01",
  "adet": 10,
- "gecerli_kadar": "2026-12-30T09:00:00+03:00",
+ "gecerli_kadar": "2026-12-31T09:00:00+03:00",
  "eczaneler": [
   {
-   "sicil": 12425,
-   "ad": "BİZİM ECZANESİ",
-   "tel": "2163096957",
+   "sicil": 12630,
+   "ad": "HALE ECZANESİ",
+   "tel": "2163741413",
    "ilce": "Kartal",
-   "adres": "Çarşı Mahallesi, Çam Sokak, 43A",
-   "bitis": "2026-12-30T09:00:00+03:00"
+   "adres": "Esentepe Mahallesi, Bulut Sokak, 4B",
+   "bitis": "2026-12-31T09:00:00+03:00"
   },
   {
-   "sicil": 9298,
-   "ad": "HORİZON ECZANESİ",
-   "tel": "2163681990",
+   "sicil": 13899,
+   "ad": "ONUR ECZANESİ",
+   "tel": "2163052202",
    "ilce": "Kartal",
-   "adres": "Kordonboyu Mahallesi, Turgut Özal Bulvarı, 65/18",
-   "bitis": "2026-12-30T09:00:00+03:00"
+   "adres": "Orhantepe Mahallesi, Bankalar Caddesi, 33/A",
+   "bitis": "2026-12-31T09:00:00+03:00"
   },
   {
-   "sicil": 11332,
-   "ad": "MERT ECZANESİ",
-   "tel": "2166322361",
+   "sicil": 12168,
+   "ad": "SOĞANLIK ECZANESİ",
+   "tel": "2163098920",
    "ilce": "Kartal",
-   "adres": "Orta Mahallesi, Vezirköprü Caddesi, 6B",
-   "bitis": "2026-12-30T09:00:00+03:00"
+   "adres": "Orta Mahallesi, Vezirköprü Caddesi, 7",
+   "bitis": "2026-12-31T09:00:00+03:00"
   },
   {
-   "sicil": 7871,
-   "ad": "ÖZLEM KOÇAK ECZANESİ",
-   "tel": "2165179844",
+   "sicil": 7473,
+   "ad": "YENİ ŞİFA ECZANESİ",
+   "tel": "2163098344",
    "ilce": "Kartal",
-   "adres": "Petroliş Mahallesi, Rahvanlar Caddesi, 44/A",
-   "bitis": "2026-12-30T09:00:00+03:00"
+   "adres": "Hürriyet Mahallesi, Abdi İpekçi Caddesi, 19-21/A",
+   "bitis": "2026-12-31T09:00:00+03:00"
   },
   {
-   "sicil": 4625,
-   "ad": "ALTINTEPE GÖKHAN ECZANESİ",
-   "tel": "2163881881",
+   "sicil": 10467,
+   "ad": "ALTINTEPE ECZANESİ",
+   "tel": "2163661573",
    "ilce": "Maltepe",
-   "adres": "Altıntepe Mahallesi, Cihadiye Caddesi, 42",
-   "bitis": "2026-12-30T09:00:00+03:00"
+   "adres": "Altıntepe Mahallesi, Emin Ali Paşa Caddesi, 13B",
+   "bitis": "2026-12-31T09:00:00+03:00"
   },
   {
-   "sicil": 6680,
-   "ad": "MALTEPE ECZANESİ",
-   "tel": "2163059987",
+   "sicil": 16145,
+   "ad": "HİLAL ECZANESİ",
+   "tel": "5077415125",
    "ilce": "Maltepe",
-   "adres": "Bağlarbaşı Mahallesi, Bağdat Caddesi, 477/D",
-   "bitis": "2026-12-30T09:00:00+03:00"
+   "adres": "Bağlarbaşı Mahallesi, Atatürk Caddesi, 26/B",
+   "bitis": "2026-12-31T09:00:00+03:00"
   },
   {
-   "sicil": 6248,
-   "ad": "ÖRNEK ECZANESİ",
-   "tel": "2165890498",
+   "sicil": 11405,
+   "ad": "NESİBE AVŞAR ECZANESİ",
+   "tel": "2164210202",
    "ilce": "Maltepe",
-   "adres": "Zümrütevler Mahallesi, Çiğdem Sokak, 26/2-3",
-   "bitis": "2026-12-30T09:00:00+03:00"
+   "adres": "Başıbüyük Mahallesi, Başıbüyük Caddesi, (Eski Atatürk Caddesi), 47",
+   "bitis": "2026-12-31T09:00:00+03:00"
   },
   {
-   "sicil": 5430,
-   "ad": "KEVSER ECZANESİ",
-   "tel": "5451215055",
+   "sicil": 13151,
+   "ad": "AHISKALI ECZANESİ",
+   "tel": "2164190025",
    "ilce": "Sultanbeyli",
-   "adres": "Mimar Sinan Mahallesi, Mimar Sinan Caddesi, 51/1",
-   "bitis": "2026-12-30T09:00:00+03:00"
+   "adres": "Mehmet Akif Mahallesi, Erdoğan Caddesi, 2/A",
+   "bitis": "2026-12-31T09:00:00+03:00"
   },
   {
-   "sicil": 14208,
-   "ad": "ŞAHİN ECZANESİ",
-   "tel": "2162085288",
+   "sicil": 9471,
+   "ad": "HALE ECZANESİ",
+   "tel": "2165929096",
    "ilce": "Sultanbeyli",
-   "adres": "Fatih Mahallesi, Şalgamlı Caddesi, 91A",
-   "bitis": "2026-12-30T09:00:00+03:00"
+   "adres": "Ahmet Yesevi Mahallesi, Mücahit Caddesi, 51",
+   "bitis": "2026-12-31T09:00:00+03:00"
   },
   {
-   "sicil": 10289,
-   "ad": "VİTAMİN ECZANESİ",
-   "tel": "2163984725",
+   "sicil": 12985,
+   "ad": "KÜBRA  ECZANESİ",
+   "tel": "2165922948",
    "ilce": "Sultanbeyli",
-   "adres": "Hasanpaşa Mahallesi, Hat Caddesi, No:27/A",
-   "bitis": "2026-12-30T09:00:00+03:00"
+   "adres": "Adil Mahallesi, Pelit Sokak, 34/A",
+   "bitis": "2026-12-31T09:00:00+03:00"
   }
  ]
 }
