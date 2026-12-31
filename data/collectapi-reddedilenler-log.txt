@@ -8,3 +8,13 @@
 2026-12-31 21:05 | istanbul-sultanbeyli | AHİSKALİ ECZANESİ | Odasi'nda yok
 2026-12-31 21:05 | istanbul-sultanbeyli | HALE ECZANESİ | Odasi'nda yok
 2026-12-31 21:05 | istanbul-sultanbeyli | KÜBRA  ECZANESİ | Odasi'nda yok
+2026-12-31 22:21 | istanbul-kartal | HALE ECZANESİ | Odasi'nda yok
+2026-12-31 22:21 | istanbul-kartal | ONUR ECZANESİ | Odasi'nda yok
+2026-12-31 22:21 | istanbul-kartal | SOĞANLİK ECZANESİ | Odasi'nda yok
+2026-12-31 22:21 | istanbul-kartal | YENİ ŞİFA ECZANESİ | Odasi'nda yok
+2026-12-31 22:21 | istanbul-maltepe | ALTİNTEPE ECZANESİ | Odasi'nda yok
+2026-12-31 22:21 | istanbul-maltepe | HİLAL ECZANESİ | Odasi'nda yok
+2026-12-31 22:21 | istanbul-maltepe | NESİBE AVŞAR ECZANESİ | Odasi'nda yok
+2026-12-31 22:21 | istanbul-sultanbeyli | AHİSKALİ ECZANESİ | Odasi'nda yok
+2026-12-31 22:21 | istanbul-sultanbeyli | HALE ECZANESİ | Odasi'nda yok
+2026-12-31 22:21 | istanbul-sultanbeyli | KÜBRA  ECZANESİ | Odasi'nda yok
