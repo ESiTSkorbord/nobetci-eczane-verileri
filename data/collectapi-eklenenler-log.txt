@@ -222,3 +222,13 @@
 2026-12-31 20:44 | istanbul-sultanbeyli | CollectAPI'den eklendi (teknikzeka'da yoktu): AHİSKALİ ECZANESİ
 2026-12-31 20:44 | istanbul-sultanbeyli | CollectAPI'den eklendi (teknikzeka'da yoktu): HALE ECZANESİ
 2026-12-31 20:44 | istanbul-sultanbeyli | CollectAPI'den eklendi (teknikzeka'da yoktu): KÜBRA  ECZANESİ
+2026-12-31 20:59 | istanbul-kartal | CollectAPI'den eklendi (teknikzeka'da yoktu): HALE ECZANESİ
+2026-12-31 20:59 | istanbul-kartal | CollectAPI'den eklendi (teknikzeka'da yoktu): ONUR ECZANESİ
+2026-12-31 20:59 | istanbul-kartal | CollectAPI'den eklendi (teknikzeka'da yoktu): SOĞANLİK ECZANESİ
+2026-12-31 20:59 | istanbul-kartal | CollectAPI'den eklendi (teknikzeka'da yoktu): YENİ ŞİFA ECZANESİ
+2026-12-31 20:59 | istanbul-maltepe | CollectAPI'den eklendi (teknikzeka'da yoktu): ALTİNTEPE ECZANESİ
+2026-12-31 20:59 | istanbul-maltepe | CollectAPI'den eklendi (teknikzeka'da yoktu): HİLAL ECZANESİ
+2026-12-31 20:59 | istanbul-maltepe | CollectAPI'den eklendi (teknikzeka'da yoktu): NESİBE AVŞAR ECZANESİ
+2026-12-31 20:59 | istanbul-sultanbeyli | CollectAPI'den eklendi (teknikzeka'da yoktu): AHİSKALİ ECZANESİ
+2026-12-31 20:59 | istanbul-sultanbeyli | CollectAPI'den eklendi (teknikzeka'da yoktu): HALE ECZANESİ
+2026-12-31 20:59 | istanbul-sultanbeyli | CollectAPI'den eklendi (teknikzeka'da yoktu): KÜBRA  ECZANESİ
