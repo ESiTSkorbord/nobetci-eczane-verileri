@@ -41,9 +41,19 @@ async ([sablon, telSablon, basliklar, ids, telBilinen, hedefler]) => {
     const url = sablon.replace(/([?&])id=\d+/, "$1id=" + id);
     let durum = 0, metin = "", tel = {};
     try {
-      const r = await fetch(url, {headers: basliklar});
+      // 31 Aralik 21:20: Odasi 429 (rate_limited) vermeye basladi -> ilceler arasi bekle, 429'da bekleyip yeniden dene
+      let r = null;
+      for (let deneme = 0; deneme < 3; deneme++) {
+        r = await fetch(url, {headers: basliklar});
+        if (r.status !== 429) break;
+        const ra = parseInt(r.headers.get("retry-after") || "0", 10);
+        const bilgi = ["retry-after", "x-ratelimit-limit", "x-ratelimit-remaining", "x-ratelimit-reset", "ratelimit-reset"]
+          .map(h => h + "=" + (r.headers.get(h) || "-")).join(";");
+        metin = "[" + bilgi + "] ";
+        if (deneme < 2) await bekle(Math.min(ra > 0 ? ra * 1000 + 2000 : 30000 * (deneme + 1), 90000));
+      }
       durum = r.status;
-      metin = await r.text();
+      metin = (durum === 200 ? "" : metin) + await r.text();
       if (durum === 200) {
         let d = null;
         try { d = JSON.parse(metin); } catch (e) {}
@@ -67,7 +77,7 @@ async ([sablon, telSablon, basliklar, ids, telBilinen, hedefler]) => {
       metin = String(e).slice(0, 80);
     }
     out.push([id, durum, metin, tel]);
-    await bekle(400);
+    await bekle(8000);
   }
   return out;
 }
@@ -289,20 +299,49 @@ def cek():
 
 def vardiya_penceresi_mi():
     """Istanbul saatiyle 08:55-09:45 (sabah vardiya degisimi; Pazar/tatilde tam gun nobet de burada biter) ve
-    18:55-19:45 (gunduz/gece ayri yayinlanirsa): Odasi bu araliklara yakin guncelliyor (09:01 .. 09:15 ..)."""
+    18:55-19:45 (gunduz/gece ayri yayinlanirsa): Odasi bu araliklara yakin guncelliyor (09:01 .. 09:15 ..).
+    (31 Aralik 21:40: ESKI HALINE GERI ALINDI - Pazar sistemi bozulmasin.)"""
     t = datetime.now(timezone(timedelta(hours=3)))
     dk = t.hour * 60 + t.minute
     return (8 * 60 + 55 <= dk <= 9 * 60 + 45) or (18 * 60 + 55 <= dk <= 19 * 60 + 45)
 
 
+# 31 Aralik 21:40 (Enver): Odasi'na sadece su saatlerde sor (saatlik tetikleme zaten var, gerisi atlanir):
+# sabah 09-10 (vardiya degisimi, Pazar'da bu saatte yeni liste cikar) ve aksam 18-20 (son dakika degisikligi).
+ODASI_SORMA_SAATLERI = {9, 10, 18, 19, 20}
+
+
+def odasi_sorulmali_mi():
+    """31 Aralik 21:40: Odasi'na her saat degil, sadece gerektiginde sor (rate_limited onlemi).
+    1) Eldeki data/odasi-bugun.json yok/bozuk/SURESI BITMIS (dunku vardiya) -> saatten bagimsiz her saat dene
+       (guvenlik agi: Pazar/bayram sabahi, gec guncelleme, ardisik basarisizlik).
+    2) Aksi halde sadece ODASI_SORMA_SAATLERI icinde sor."""
+    t = datetime.now(timezone(timedelta(hours=3)))
+    mevcut = json_oku(CIKTI, {})
+    try:
+        gecerli = datetime.fromisoformat(mevcut.get("gecerli_kadar") or "")
+        if datetime.now(timezone.utc) >= gecerli:
+            return True, "dosyanin suresi bitmis (%s)" % gecerli.isoformat()
+    except Exception:
+        return True, "dosya yok/okunamadi"
+    if t.hour in ODASI_SORMA_SAATLERI:
+        return True, "sorma saati (%02d)" % t.hour
+    return False, "dosya gecerli (%s'e kadar) ve sorma saati degil (%02d)" % (mevcut.get("gecerli_kadar"), t.hour)
+
+
 def main():
+    gerek, neden = odasi_sorulmali_mi()
+    if not gerek:
+        print("Odasi'na SORULMADI: %s" % neden)
+        return 0
+    print("Odasi'na sorulacak: %s" % neden)
     liste = None
     bayat, hata = 0, 0
     while True:
         # Vardiya penceresinde (09:00 civari) Odasi guncellenene kadar 3 dk arayla en cok 12 kez (~35 dk) bekle;
         # pencere disinda 3 kez, 75 sn arayla. Her bekleme sadece "nobet suresi bitmis" durumunda olur.
         pencere = vardiya_penceresi_mi()
-        limit, aralik = (12, 180) if pencere else (3, 75)
+        limit, aralik = (12, 180) if pencere else (2, 120)
         try:
             liste = cek()
             if liste:
@@ -319,7 +358,7 @@ def main():
         except Exception as e:
             hata += 1
             print("Odasi cekme hatasi (deneme %d): %s" % (hata, str(e)[:200]))
-        if hata >= 3:
+        if hata >= 2:
             break
     if not liste:
         print("Odasi verisi alinamadi/supheli (%s kayit) - dosya degistirilmedi." % (len(liste) if liste else 0))
