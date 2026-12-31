@@ -1,87 +1,95 @@
 {
- "zaman": "2026-12-30 11:01",
- "adet": 10,
- "gecerli_kadar": "2026-12-31T09:00:00+03:00",
+ "zaman": "2026-12-31 23:16",
+ "adet": 11,
+ "gecerli_kadar": "2027-01-01T09:00:00+03:00",
  "eczaneler": [
   {
-   "sicil": 12630,
-   "ad": "HALE ECZANESİ",
-   "tel": "2163741413",
+   "sicil": 13261,
+   "ad": "ANADOLU ECZANESİ",
+   "tel": "2164423210",
    "ilce": "Kartal",
-   "adres": "Esentepe Mahallesi, Bulut Sokak, 4B",
-   "bitis": "2026-12-31T09:00:00+03:00"
+   "adres": "Orhantepe Mahallesi, Saraylar Caddesi, 48/B",
+   "bitis": "2027-01-01T09:00:00+03:00"
   },
   {
-   "sicil": 13899,
-   "ad": "ONUR ECZANESİ",
-   "tel": "2163052202",
+   "sicil": 12163,
+   "ad": "ÇINAR ECZANESİ",
+   "tel": "2163535312",
    "ilce": "Kartal",
-   "adres": "Orhantepe Mahallesi, Bankalar Caddesi, 33/A",
-   "bitis": "2026-12-31T09:00:00+03:00"
+   "adres": "Yukarı Mahallesi, Çırçır Caddesi, 26/A",
+   "bitis": "2027-01-01T09:00:00+03:00"
   },
   {
-   "sicil": 12168,
-   "ad": "SOĞANLIK ECZANESİ",
-   "tel": "2163098920",
+   "sicil": 15119,
+   "ad": "DEYYAROĞLU ECZANESİ",
+   "tel": "2166710988",
    "ilce": "Kartal",
-   "adres": "Orta Mahallesi, Vezirköprü Caddesi, 7",
-   "bitis": "2026-12-31T09:00:00+03:00"
+   "adres": "Çarşı Mahallesi, Yakakent Caddesi, 15-A",
+   "bitis": "2027-01-01T09:00:00+03:00"
   },
   {
-   "sicil": 7473,
-   "ad": "YENİ ŞİFA ECZANESİ",
-   "tel": "2163098344",
+   "sicil": 17516,
+   "ad": "RÜYA ECZANESİ",
+   "tel": "2164881521",
    "ilce": "Kartal",
-   "adres": "Hürriyet Mahallesi, Abdi İpekçi Caddesi, 19-21/A",
-   "bitis": "2026-12-31T09:00:00+03:00"
+   "adres": "Yalı Mahallesi, Topel Sokak, No:3/A",
+   "bitis": "2027-01-01T09:00:00+03:00"
   },
   {
-   "sicil": 10467,
-   "ad": "ALTINTEPE ECZANESİ",
-   "tel": "2163661573",
+   "sicil": 6275,
+   "ad": "SAADET ECZANESİ",
+   "tel": "2164519068",
+   "ilce": "Kartal",
+   "adres": "Soğanlık Yeni Mahallesi, Atatürk Caddesi, 30/A",
+   "bitis": "2027-01-01T09:00:00+03:00"
+  },
+  {
+   "sicil": 12498,
+   "ad": "ADALAR ECZANESİ",
+   "tel": "5324409555",
    "ilce": "Maltepe",
-   "adres": "Altıntepe Mahallesi, Emin Ali Paşa Caddesi, 13B",
-   "bitis": "2026-12-31T09:00:00+03:00"
+   "adres": "Çınar Mahallesi, Paladium Caddesi, No:55/EB",
+   "bitis": "2027-01-01T09:00:00+03:00"
   },
   {
-   "sicil": 16145,
-   "ad": "HİLAL ECZANESİ",
-   "tel": "5077415125",
+   "sicil": 7841,
+   "ad": "CAN ŞİFA ECZANESİ",
+   "tel": "2163527418",
    "ilce": "Maltepe",
-   "adres": "Bağlarbaşı Mahallesi, Atatürk Caddesi, 26/B",
-   "bitis": "2026-12-31T09:00:00+03:00"
+   "adres": "Bağlarbaşı Mahallesi, Feyzullah Caddesi, 26/C",
+   "bitis": "2027-01-01T09:00:00+03:00"
   },
   {
-   "sicil": 11405,
-   "ad": "NESİBE AVŞAR ECZANESİ",
-   "tel": "2164210202",
+   "sicil": 18008,
+   "ad": "YENİ GÜLER ECZANESİ",
+   "tel": "5348263075",
    "ilce": "Maltepe",
-   "adres": "Başıbüyük Mahallesi, Başıbüyük Caddesi, (Eski Atatürk Caddesi), 47",
-   "bitis": "2026-12-31T09:00:00+03:00"
+   "adres": "Gülensu Mahallesi, Akar Sokak, No:2/A",
+   "bitis": "2027-01-01T09:00:00+03:00"
   },
   {
-   "sicil": 13151,
-   "ad": "AHISKALI ECZANESİ",
-   "tel": "2164190025",
+   "sicil": 11684,
+   "ad": "İSTANBUL ECZANESİ",
+   "tel": "5459609090",
    "ilce": "Sultanbeyli",
-   "adres": "Mehmet Akif Mahallesi, Erdoğan Caddesi, 2/A",
-   "bitis": "2026-12-31T09:00:00+03:00"
+   "adres": "Yavuz Selim Mahallesi, Eyyubi Caddesi, 172A",
+   "bitis": "2027-01-01T09:00:00+03:00"
   },
   {
-   "sicil": 9471,
-   "ad": "HALE ECZANESİ",
-   "tel": "2165929096",
+   "sicil": 13475,
+   "ad": "PAPATYA ECZANESİ",
+   "tel": "5333430625",
    "ilce": "Sultanbeyli",
-   "adres": "Ahmet Yesevi Mahallesi, Mücahit Caddesi, 51",
-   "bitis": "2026-12-31T09:00:00+03:00"
+   "adres": "Ahmet Yesevi Mahallesi, Mücahit Caddesi, 53/1",
+   "bitis": "2027-01-01T09:00:00+03:00"
   },
   {
-   "sicil": 12985,
-   "ad": "KÜBRA  ECZANESİ",
-   "tel": "2165922948",
+   "sicil": 17918,
+   "ad": "YILMAZ ECZANESİ",
+   "tel": "2163980930",
    "ilce": "Sultanbeyli",
-   "adres": "Adil Mahallesi, Pelit Sokak, 34/A",
-   "bitis": "2026-12-31T09:00:00+03:00"
+   "adres": "Abdurrahmangazi Mahallesi, Ferah Caddesi, 96/1",
+   "bitis": "2027-01-01T09:00:00+03:00"
   }
  ]
 }

@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
+      "id": 40881,
+      "ad": "İSTANBUL ECZANESİ",
+      "tel": "5459609090",
+      "adres": "Yavuz Selim Mah. Eyyubi Cad., 172A"
+    },
+    {
       "id": 51514,
       "ad": "PAPATYA ECZANESİ",
-      "tel": "",
-      "adres": "Ahmet Yesevi Mahallesi Mücahit Caddesi, 53/1"
+      "tel": "5333430625",
+      "adres": "Ahmet Yesevi Mah. Mücahit Cad., 53/1"
     },
     {
       "id": 59271,
       "ad": "YILMAZ ECZANESİ",
       "tel": "2163980930",
-      "adres": "Abdurrahmangazi Mahallesi,Ferah Caddesi No:96"
-    },
-    {
-      "id": 40881,
-      "ad": "İSTANBUL ECZANESİ",
-      "tel": "2165062626",
-      "adres": "Yavuz Selim Mahallesi Eyyubi Caddesi, 172A"
+      "adres": "Abdurrahmangazi Mah.,Ferah Cad. No:96"
     }
   ]
 }
