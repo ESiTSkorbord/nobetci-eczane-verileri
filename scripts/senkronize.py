@@ -670,7 +670,7 @@ def duzeltmeleri_uygula(eczaneler, etiket):
     return uygulanan
 
 
-def yedegi_listeye_ekle(eczaneler, idler, yedek_sonuc, tumliste, etiket, neden, odasi_ref=None):
+def yedegi_listeye_ekle(eczaneler, idler, yedek_sonuc, tumliste, etiket, neden, odasi_ref=None, dunku_ilce=None):
     """Yedek kaynaktaki, listede OLMAYAN eczaneleri ekler (telefon/isim eslesmesi).
     Eklenen sayisini dondurur."""
     mevcut_isimler = {isim_anahtari(e["ad"]) for e in eczaneler}
@@ -684,6 +684,17 @@ def yedegi_listeye_ekle(eczaneler, idler, yedek_sonuc, tumliste, etiket, neden, 
             continue
         if (tel_norm and tel_norm in mevcut_tel) or isim_norm in mevcut_isimler:
             continue
+        if odasi_ref is None and dunku_ilce and ODASI_ESKI_LISTE:
+            # 31 Aralik 20:55: Odasi guncel degil, ama bayat dosyadaki liste DUNKU vardiyaya ait. CollectAPI gece/sabah
+            # dunku listeyi dondurebiliyor (teknikzeka bugunku listeyi verirken) - dunku vardiyadan gelen kayit EKLENMEZ.
+            hedef_ilce = normallestir(dunku_ilce)
+            dunku = [o for o in ODASI_ESKI_LISTE if normallestir(o.get("ilce")) == hedef_ilce]
+            d_tel = {telefon_normallestir(o.get("tel")) for o in dunku if telefon_normallestir(o.get("tel"))}
+            d_isim = {isim_anahtari(o.get("ad")) for o in dunku}
+            if (tel_norm and tel_norm in d_tel) or isim_norm in d_isim:
+                print(f"[{etiket}] CollectAPI kaydi YOK SAYILDI (DUNKU vardiyaya ait, Odasi eski listesinde): {aday['ad']}")
+                reddedilen_log_yaz(zaman_damgasi, etiket, aday["ad"])
+                continue
         if odasi_ref is not None:
             # Odasi REFERANS: Odasi listesinde (telefon ya da isim) olmayan CollectAPI kaydi YOK SAYILIR
             o_tel = {telefon_normallestir(o.get("tel")) for o in odasi_ref if telefon_normallestir(o.get("tel"))}
@@ -724,6 +735,9 @@ def durum_dosyasini_yaz(durumlar, simdi):
 
 ODASI_YOLU = os.path.join(DATA_KLASORU, "odasi-bugun.json")  # scripts/odasi_cek.py yazar
 ODASI_MAX_YAS_DK = 45
+# 31 Aralik 20:55: Odasi dosyasi bayatsa (vardiya bitmis) icindeki liste DUNKU vardiyadir; CollectAPI dunku listeyi
+# bugunkune eklemesin diye burada tutulur (bkz. odasi_referans_oku ve yedegi_listeye_ekle).
+ODASI_ESKI_LISTE = []
 ODASI_SENTETIK_ID_TABANI = 8_000_000  # + Odasi sicil no (tumlistede olmayan eczaneler icin)
 
 
@@ -786,6 +800,7 @@ def odasi_referans_oku(simdi):
         return None
     if _nobet_bitti_mi(veri) or _vardiya_gunu(z) != _vardiya_gunu(simdi.replace(tzinfo=None)):
         print("Odasi referansi baska vardiyaya ait - CollectAPI suzulmeyecek.")
+        ODASI_ESKI_LISTE[:] = veri["eczaneler"]  # 31 Aralik: dunku vardiya listesi (CollectAPI'den gelen dunku kayitlari elemek icin)
         return None
     return veri["eczaneler"]
 
@@ -1008,7 +1023,8 @@ def main():
             kaynak_etiketi = "teknikzeka"
             if yedek_sonuc and (yedek_degisti or not yogun):
                 eklenen = yedegi_listeye_ekle(eczaneler, idler, yedek_sonuc, tumliste_oku(il_slug, ilce_slug), etiket, "teknikzeka'da yoktu",
-                                                odasi_ref if normallestir(api_il) == "ISTANBUL" else None)
+                                                odasi_ref if normallestir(api_il) == "ISTANBUL" else None,
+                                                api_ilce if normallestir(api_il) == "ISTANBUL" else None)
                 if eklenen:
                     kaynak_etiketi = "teknikzeka+collectapi"
             elif yedek_sonuc and yogun and not yedek_degisti:
@@ -1017,7 +1033,8 @@ def main():
             tumliste = tumliste_oku(il_slug, ilce_slug)
             eklenen = yedegi_listeye_ekle(eczaneler, idler, yedek_sonuc, tumliste, etiket,
                                           "teknikzeka guncel degil - ANA KAYNAK olarak",
-                                          odasi_ref if normallestir(api_il) == "ISTANBUL" else None)
+                                          odasi_ref if normallestir(api_il) == "ISTANBUL" else None,
+                                          api_ilce if normallestir(api_il) == "ISTANBUL" else None)
             if eczaneler:
                 kaynak_etiketi = "collectapi"
 
