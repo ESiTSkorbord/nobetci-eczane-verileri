@@ -37,22 +37,26 @@ async ([sablon, telSablon, basliklar, ids, telBilinen, hedefler]) => {
   const norm = m => String(m || "").replace(/İ/g, "I").replace(/ı/g, "I").replace(/i/g, "I")
     .replace(/Ş|ş/g, "S").replace(/Ğ|ğ/g, "G").replace(/Ü|ü/g, "U").replace(/Ö|ö/g, "O").replace(/Ç|ç/g, "C")
     .trim().toUpperCase().replace(/\s+/g, " ");
+  let kota = false;  // 31 Aralik 22:30: bir kez 429 -> kalan ilcelere ISTEK ATMA (hizli vazgec)
   for (const id of ids) {
     const url = sablon.replace(/([?&])id=\d+/, "$1id=" + id);
     let durum = 0, metin = "", tel = {};
+    if (kota) {
+      out.push([id, 429, "[atlandi: onceki ilce 429 verdi]", {}]);
+      continue;
+    }
     try {
-      // 31 Aralik 21:20: Odasi 429 (rate_limited) vermeye basladi -> ilceler arasi bekle, 429'da bekleyip yeniden dene
       let r = null;
-      for (let deneme = 0; deneme < 3; deneme++) {
-        r = await fetch(url, {headers: basliklar});
-        if (r.status !== 429) break;
-        const ra = parseInt(r.headers.get("retry-after") || "0", 10);
+      // 31 Aralik 22:35: Odasi 429 + "retry-after=300" (5 dk) veriyor -> ayni calismada YENIDEN DENEME (bekleme bosuna,
+      // her deneme sayaci uzatabilir); bilgiyi yaz ve vazgec. Bir sonraki tetiklemede tekrar denenir.
+      r = await fetch(url, {headers: basliklar});
+      if (r.status === 429) {
         const bilgi = ["retry-after", "x-ratelimit-limit", "x-ratelimit-remaining", "x-ratelimit-reset", "ratelimit-reset"]
           .map(h => h + "=" + (r.headers.get(h) || "-")).join(";");
         metin = "[" + bilgi + "] ";
-        if (deneme < 2) await bekle(Math.min(ra > 0 ? ra * 1000 + 2000 : 30000 * (deneme + 1), 90000));
       }
       durum = r.status;
+      if (durum === 429) kota = true;
       metin = (durum === 200 ? "" : metin) + await r.text();
       if (durum === 200) {
         let d = null;
@@ -77,7 +81,7 @@ async ([sablon, telSablon, basliklar, ids, telBilinen, hedefler]) => {
       metin = String(e).slice(0, 80);
     }
     out.push([id, durum, metin, tel]);
-    await bekle(8000);
+    await bekle(3000);
   }
   return out;
 }
@@ -211,7 +215,13 @@ def cek():
                                           and not k.startswith(":")}
 
     with sync_playwright() as p:
-        t = p.chromium.launch()
+        # 31 Aralik 23:10: Odasi GIZLI (headless) Chromium'u 429 ile engelliyor; GERCEK Chrome + pencereli mod (sunucuda xvfb) 200 aliyor.
+        try:
+            t = p.chromium.launch(channel="chrome", headless=False,
+                                  args=["--disable-blink-features=AutomationControlled"])
+        except Exception as e:
+            print("[TESHIS] gercek Chrome acilamadi (%s) - gizli Chromium'a donuluyor." % str(e)[:100])
+            t = p.chromium.launch()
         s = t.new_page(viewport={"width": 1300, "height": 1400}, locale="tr-TR")
         s.on("request", istek)
         try:
@@ -334,14 +344,14 @@ def main():
     if not gerek:
         print("Odasi'na SORULMADI: %s" % neden)
         return 0
-    print("Odasi'na sorulacak: %s" % neden)
+    print("Odasi'na sorulacak: %s" % neden, flush=True)
     liste = None
     bayat, hata = 0, 0
     while True:
         # Vardiya penceresinde (09:00 civari) Odasi guncellenene kadar 3 dk arayla en cok 12 kez (~35 dk) bekle;
         # pencere disinda 3 kez, 75 sn arayla. Her bekleme sadece "nobet suresi bitmis" durumunda olur.
         pencere = vardiya_penceresi_mi()
-        limit, aralik = (12, 180) if pencere else (2, 120)
+        limit, aralik = (3, 45) if pencere else (1, 0)
         try:
             liste = cek()
             if liste:
@@ -358,7 +368,7 @@ def main():
         except Exception as e:
             hata += 1
             print("Odasi cekme hatasi (deneme %d): %s" % (hata, str(e)[:200]))
-        if hata >= 2:
+        if hata >= 1:
             break
     if not liste:
         print("Odasi verisi alinamadi/supheli (%s kayit) - dosya degistirilmedi." % (len(liste) if liste else 0))
