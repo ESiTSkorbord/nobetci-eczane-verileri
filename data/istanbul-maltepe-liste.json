@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 42823,
-      "ad": "ALTINTEPE ECZANESİ",
-      "tel": "2163661573",
-      "adres": "Altıntepe Mah. Emin Ali Paşa Cad. No:13B"
+      "id": 60855,
+      "ad": "ADALAR ECZANESİ",
+      "tel": "5324409555",
+      "adres": "Çınar Mah. Kadir Has Cad. No:55EB"
     },
     {
-      "id": 52977,
-      "ad": "HİLAL ECZANESİ",
-      "tel": "5077415125",
-      "adres": "Bağlar Başı Mah. Atatürk Cad. No:26/B"
+      "id": 15621,
+      "ad": "CAN SIFA",
+      "tel": "2163527418",
+      "adres": "FEYZULLAH CAD.NO.26/2 MALTEPE"
     },
     {
-      "id": 27033,
-      "ad": "NESİBE AVŞAR ECZANESİ",
-      "tel": "2164210202",
-      "adres": "Başıbüyük Mah. Başıbüyük Cad. No:31 Maltepe"
+      "id": 59392,
+      "ad": "YENİ GÜLER ECZANESİ",
+      "tel": "5348263075",
+      "adres": "Gülensu Mahallesi,Akar Sokak No:2/A"
     }
   ]
 }

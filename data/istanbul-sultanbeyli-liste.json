@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 52045,
-      "ad": "AHISKALI ECZANESİ",
-      "tel": "2164190025",
-      "adres": "Mehmet Akif Mah. Erdoğan Cad. No:2/A"
+      "id": 51514,
+      "ad": "PAPATYA ECZANESİ",
+      "tel": "",
+      "adres": "Ahmet Yesevi Mahallesi Mücahit Caddesi, 53/1"
     },
     {
-      "id": 15856,
-      "ad": "HALE ECZANESİ",
-      "tel": "2165929096",
-      "adres": "AHMET YESEVI MH.MÜCAHIT CD.NO:51"
+      "id": 59271,
+      "ad": "YILMAZ ECZANESİ",
+      "tel": "2163980930",
+      "adres": "Abdurrahmangazi Mahallesi,Ferah Caddesi No:96"
     },
     {
-      "id": 46450,
-      "ad": "KÜBRA  ECZANESİ",
-      "tel": "2165922948",
-      "adres": "Adil Mah. Pelit Sk. No:34/A"
+      "id": 40881,
+      "ad": "İSTANBUL ECZANESİ",
+      "tel": "2165062626",
+      "adres": "Yavuz Selim Mahallesi Eyyubi Caddesi, 172A"
     }
   ]
 }
