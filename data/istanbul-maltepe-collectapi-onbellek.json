@@ -1,20 +1,20 @@
 {
-  "tarih_iso": "2026-10-22",
+  "tarih_iso": "2026-12-31",
   "collectapi_sonuc": [
     {
-      "ad": "ERGUVAN ECZANESİ",
-      "tel": "02164892174",
-      "adres": "ALTINTEPE MAH. BAĞDAT CAD. NO:79D"
+      "ad": "ALTİNTEPE ECZANESİ",
+      "tel": "02163661573",
+      "adres": "ALTINTEPE MAHALLESİ, EMİN ALİ PAŞA CADDESİ, 13B"
     },
     {
-      "ad": "HİPOKRAT ECZANESİ",
-      "tel": "02164416705",
-      "adres": "BAĞLARBAŞI MAH. FEYZULLAH CAD. NO:28D"
+      "ad": "HİLAL ECZANESİ",
+      "tel": "05077415125",
+      "adres": "BAĞLARBAŞI MAHALLESİ, ATATÜRK CADDESİ, 26/B"
     },
     {
-      "ad": "SEMANUR ECZANESİ",
-      "tel": "02164170099",
-      "adres": "GİRNE MAH. NARLIDERE CAD. NO:24/A"
+      "ad": "NESİBE AVŞAR ECZANESİ",
+      "tel": "02164210202",
+      "adres": "BAŞIBÜYÜK MAHALLESİ, BAŞIBÜYÜK CADDESİ, (ESKİ ATATÜRK CADDESİ), 47"
     }
   ]
 }

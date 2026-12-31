@@ -1,0 +1,20 @@
+{
+  "tarih_iso": "2026-12-31",
+  "collectapi_sonuc": [
+    {
+      "ad": "AHİSKALİ ECZANESİ",
+      "tel": "02164190025",
+      "adres": "MEHMET AKİF MAHALLESİ, ERDOĞAN CADDESİ, 2/A"
+    },
+    {
+      "ad": "HALE ECZANESİ",
+      "tel": "02165929096",
+      "adres": "AHMET YESEVİ MAHALLESİ, MÜCAHİT CADDESİ, 51"
+    },
+    {
+      "ad": "KÜBRA  ECZANESİ",
+      "tel": "02165922948",
+      "adres": "ADİL MAHALLESİ, PELİT SOKAK, 34/A"
+    }
+  ]
+}

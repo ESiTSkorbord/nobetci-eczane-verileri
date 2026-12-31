@@ -1,20 +1,25 @@
 {
-  "tarih_iso": "2026-10-22",
+  "tarih_iso": "2026-12-31",
   "collectapi_sonuc": [
     {
-      "ad": "AYDIN ECZANESİ",
-      "tel": "02166522779",
-      "adres": "YUKARI MAH. KIZILAY BULVARI NO:38/B"
+      "ad": "HALE ECZANESİ",
+      "tel": "02163741413",
+      "adres": "ESENTEPE MAHALLESİ, BULUT SOKAK, 4B"
     },
     {
-      "ad": "YAŞAM ECZANESİ",
-      "tel": "02163053733",
-      "adres": "Orhantepe Mah. Bankalar Cad .No:26B"
+      "ad": "ONUR ECZANESİ",
+      "tel": "02163052202",
+      "adres": "ORHANTEPE MAHALLESİ, BANKALAR CADDESİ, 33/A"
     },
     {
-      "ad": "DEYYAROĞLU ECZANESİ",
-      "tel": "02166710988",
-      "adres": "Yakacık Çarşı Mah. Yakakent Cad. No:15A"
+      "ad": "SOĞANLİK ECZANESİ",
+      "tel": "02163098920",
+      "adres": "ORTA MAHALLESİ, VEZİRKÖPRÜ CADDESİ, 7"
+    },
+    {
+      "ad": "YENİ ŞİFA ECZANESİ",
+      "tel": "02163098344",
+      "adres": "HÜRRİYET MAHALLESİ, ABDİ İPEKÇİ CADDESİ, 19-21/A"
     }
   ]
 }
