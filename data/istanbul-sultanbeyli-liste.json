@@ -1,22 +1,22 @@
 {
   "eczaneler": [
     {
-      "id": 43858,
-      "ad": "AHMET YESEVİ ECZANESİ",
-      "tel": "5416691200",
-      "adres": "Battalgazi Mah. Paşaköy Cad. No:63A"
+      "id": 49521,
+      "ad": "ADİL ECZANESİ",
+      "tel": "5452862899",
+      "adres": "Adil Mah. Yelkenci Sk. No:8/A"
     },
     {
-      "id": 19285,
-      "ad": "BÜŞRA ECZANESİ",
-      "tel": "5337807705",
-      "adres": "ABDURRAHMANGAZI MAH.SANLIURFA CAD.NO:68/B SULTANBEYLI"
+      "id": 55172,
+      "ad": "CEYDA ECZANESİ",
+      "tel": "5056919234",
+      "adres": "Yavuz Selim Mah. Akçay Sok. No:14/A"
     },
     {
-      "id": 40379,
-      "ad": "TÜRKELİ ECZANESİ",
-      "tel": "2163983456",
-      "adres": "Ahmet Yesevi Mah. Fatih Blv., 197/B"
+      "id": 55988,
+      "ad": "SİNEM ECZANESİ",
+      "tel": "2167664095",
+      "adres": "Ahmet Yesevi Mah. Mücahit Cad. No:47-B"
     }
   ]
 }

@@ -1,28 +1,34 @@
 {
   "eczaneler": [
     {
-      "id": 66643,
-      "ad": "ADALET SAĞLIK ECZANESİ",
-      "tel": "5058252730",
-      "adres": "Cevizli Mah.,Mustafa Kemal Cad., No:58/A"
+      "id": 8009283,
+      "ad": "FATİH ECZANESİ",
+      "tel": "2165668822",
+      "adres": "Soğanlık Yeni Mah., Mimar Sinan Cad., 35/A-35/C"
     },
     {
-      "id": 63293,
-      "ad": "NUR ECZANESİ",
-      "tel": "5559972025",
-      "adres": "Orta Mah.,Yalnız Selvi Cad., 16A"
+      "id": 40925,
+      "ad": "GÜRBÜZ ECZANESİ",
+      "tel": "2163522520",
+      "adres": "Cevizli Mah. Cevizli D-100 Güney Yanyol Cad. No:2 Kuriş Kule Dükkan No:14"
     },
     {
-      "id": 64905,
-      "ad": "POLEN ECZANESİ",
-      "tel": "2164883266",
-      "adres": "Hürriyet Mah., Olimpiyat Cad., No:67F"
+      "id": 13335,
+      "ad": "HATİCE ECZANESİ",
+      "tel": "2164521490",
+      "adres": "Çarşı Mah.\r\nTarihi Ayazma Cad., 2J\r\n34876 Yakacık"
     },
     {
-      "id": 31451,
-      "ad": "ŞURUP ECZANESİ",
-      "tel": "2164882629",
-      "adres": "KARLIKTEPE MAH. FAHRİ KORUTÜRK CAD. NO:19/1"
+      "id": 58421,
+      "ad": "MARİN KARTAL ECZANESİ",
+      "tel": "2164885419",
+      "adres": "Petroliş Mah. Üsküdar Cad., 90/B"
+    },
+    {
+      "id": 13253,
+      "ad": "TOPSELVİ YAĞMUR ECZANESİ",
+      "tel": "2164887959",
+      "adres": "YUNUS MH. BOSTAN CD. NO:36/A-B KARTAL ISTANBUL"
     }
   ]
 }
